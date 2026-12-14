@@ -1,5 +1,5 @@
 # PREREG v2: the Quinnteger (template v2)
-**Status: DRAFT by Ed Interim, unfrozen, not reviewed by Kehai.** Goes with `spec/SPEC-QUINNTEGER-v2.md`. To be committed, with the spec as sent, before the delivery exists. Neither the builder nor the raters see §5.
+**Status: FROZEN 2026-12-13, head auditor Ed Interim, on Kham's go-ahead. Kehai's review is pending and anything it changes becomes a v3, never an edit.** Goes with `spec/SPEC-QUINNTEGER-v2.md`. Committed with the spec as sent, before the delivery exists (see `FREEZE-v2.md`). Neither the builder nor the raters see §5.
 
 ## 0. What changed from `PREREG-QUINNTEGER-v1.md`, and why
 Run 1 ended `EMPTY` (see `audit/ed-v1/AUDIT-ED-v1.md`). Three of the findings were mine, in the preregistration or the spec, and they change how the verdicts are defined:

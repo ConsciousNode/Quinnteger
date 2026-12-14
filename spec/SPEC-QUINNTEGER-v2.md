@@ -1,5 +1,5 @@
 # QUINNTEGER (v2 draft): a machine that proves a pretty argument, and the audit that opens it up
-Written from `TEMPLATE.md` v2 (commit 6c05623, SHA-256 `adea14ef…09ef`). Spec writer: Ed Interim. Spec status: **DRAFT v2, not frozen, not reviewed by Kehai.**
+Written from `TEMPLATE.md` v2 (commit 6c05623, SHA-256 `adea14ef…09ef`). Spec writer: Ed Interim. Spec status: **FROZEN 2026-12-13 (v2).** Changes after this point are a v3.
 
 **Changes from v1** (every one comes from `AUDIT-ED-v1.md`, finding in brackets):
 1. **The primary arm is now unequalized (arm U); equalization (arm E) is the control.** v1 equalized first, which made the four subjects tie in most cells (F1). Now the headline is what the facts as collected give, and equalization asks whether any lead survives once documentation density is removed. Also a larger fact pool and a resampling test (F1; M6, M10, M11, M11b, M16, M19, M19b).
@@ -8,7 +8,7 @@ Written from `TEMPLATE.md` v2 (commit 6c05623, SHA-256 `adea14ef…09ef`). Spec 
 4. Renderer grammar and a test for it (F5; M14, X13).
 5. Masking covers names and nicknames, and the rater sheet asks who the Brief is about (F6; M22).
 6. Anchors: years only, no full dates in notes (F8; M7). T0's date and repo URL corrected (F3; M3).
-7. Prereg v2 must define `PICKED` against the selection rule's own quantity (F2).
+7. The verdict rules were written to match the selection rule's own quantity (F2); they live in a preregistration that the builder doesn't see.
 
 ---
 
@@ -211,7 +211,7 @@ One version string, defined once. The HTML shows numbers computed from the same 
 - Ask for instruments, not results: this spec asks for a machine that computes a number from facts. It never asks for a particular number.
 
 ## 11. Spec writer's side
-- **Preregistration:** `PREREG-QUINNTEGER.md` is committed before the delivery exists and states what counts as the verdict.
+- **Preregistration:** `PREREG-QUINNTEGER-v2.md` is committed before the delivery exists and states what counts as the verdict.
 - **Before sending** (checked): every M is possible and none conflicts; **the headline statistic can take more than one value** (run it on a synthetic fixture where subjects differ, and on the equalized-and-identical case, and show both); the formula has a hand-checked vector (M13); every test is within the rules above; the metrics can fail differently on success and failure.
 - **Known limits (stated up front).** The four subjects are one show's cast, so the control is of one kind. Two sources on different domains aren't proof of independence (fan wikis copy the encyclopedia). `|Y|` makes the anachronism result a demonstration. Nobody has rated persuasion yet. The Forge's weights and combine rules are the spec writer's arbitrary choices, and the Audit measures **their** consequences, not the world's.
 - **The arbiter can't be shipped:** the person who judges the result isn't the builder, and the builder is asked to list the known limits of its own checks in `REPORT.md`.
