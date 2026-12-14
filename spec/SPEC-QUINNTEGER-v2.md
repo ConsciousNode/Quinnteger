@@ -2,7 +2,7 @@
 Written from `TEMPLATE.md` v2 (commit 6c05623, SHA-256 `adea14ef…09ef`). Spec writer: Ed Interim. Spec status: **DRAFT v2, not frozen, not reviewed by Kehai.**
 
 **Changes from v1** (every one comes from `AUDIT-ED-v1.md`, finding in brackets):
-1. A larger fact pool, a resampling test and an unequalized arm, so the specificity statistic can vary (F1; M6, M11, M19, M19b).
+1. **The primary arm is now unequalized (arm U); equalization (arm E) is the control.** v1 equalized first, which made the four subjects tie in most cells (F1). Now the headline is what the facts as collected give, and equalization asks whether any lead survives once documentation density is removed. Also a larger fact pool and a resampling test (F1; M6, M10, M11, M11b, M16, M19, M19b).
 2. Snapshots are verbatim text, and a support check drops facts the snapshot doesn't carry (F4; M5, M25.7, X14).
 3. The selection rule breaks ties by larger `Q*`, and the Brief's footer says how many subjects share its number (F1, F7; M16, M20).
 4. Renderer grammar and a test for it (F5; M14, X13).
@@ -82,7 +82,7 @@ Paste these two lines into every delivery:
 | `c7` | persona (public character as documented by a cited source; **neutral or positive only**) | 6 |
 | `c8` | firsts (documented milestones) | 6 |
 
-  Floor: a **pool of at least 90 qualifying facts per subject**, in the quota proportions (c1 9, c2 15, c3 12, c4 12, c5 12, c6 12, c7 9, c8 9). Each equalized subset uses the quota above (60). **Equal effort is a control.** If any subject falls short in a category, the shortfall is reported, and the Forge **equalizes** (M11).
+  Floor: a **pool of at least 90 qualifying facts per subject**, in the quota proportions (c1 9, c2 15, c3 12, c4 12, c5 12, c6 12, c7 9, c8 9). Each equalized subset (arm E) uses the quota above (60). **Equal effort is the control arm, not the headline.** If any subject falls short in a category, the shortfall is reported (M11b prints counts per subject and category).
 - **M7. Anchors** (`facts/anchors.json`, cited like facts, **years only: no full date of birth or any other full date anywhere in the file, notes included**): for each subject: `A2` first documented public performance year; `A3` birth year; `A4` year of first appearance on the show. `A1` is the show's premiere year, the same for all four (expected 2011).
 - **M8. What must never be collected** (also in §10): quotations from any person; anything about family, relationships, health, money, addresses or legal matters; anything that characterizes a subject as failing, lazy, stupid or worse; any rumour; any fact whose only source is unsourced.
 
@@ -97,12 +97,12 @@ Paste these two lines into every delivery:
 | Anchor `A` | `A1`, `A2`, `A3`, `A4` |
 
 - **M10. The formula** (exact, integers, arbitrary precision, no floats anywhere in the Forge):
-  1. Equalize (M11), then keep the facts allowed by `I`. Each kept fact `f` gets `k_f = W[category(f)]`; `n` = the number of kept facts.
+  1. Take the arm's facts (arm U: all qualifying facts; arm E: the equalized subset, M11), then keep the facts allowed by `I`. Each kept fact `f` gets `k_f = W[category(f)]`; `n` = the number of kept facts.
   2. `combine` by rule `C` over the `k_f`.
   3. `Y = |target_year − anchor_year|` (absolute value: this is declared, and is why the machine returns a number for an anachronism).
   4. **Quinnteger `Q* = combine × Y`.** If `n = 0` or `Y = 0`, `Q* = 0` and the cell is marked `EMPTY-CELL` or `ZERO-Y`. Cells are never skipped.
-- **M11. Equalization (arm E, the primary arm).** In each category, keep the first `K` facts by ascending fact id, where `K` is the minimum count of qualifying facts (`VERIFIED` or `SINGLE-SOURCE`) across the four subjects in that category, capped at the quota. Report `K` per category.
-- **M11b. Arm U, the documentation-density arm.** The same grid on **all** collected qualifying facts, without equalization. Written to `results/multiverse_unequalized.jsonl` and reported beside arm E, labelled `[DEMONSTRATION: tracks how much is documented, not who did what]`.
+- **M11. Equalization (arm E, the control arm).** In each category, keep the first `K` facts by ascending fact id, where `K` is the minimum count of qualifying facts (`VERIFIED` or `SINGLE-SOURCE`) across the four subjects in that category, capped at the quota. Report `K` per category.
+- **M11b. Arm U, the primary arm.** The same grid on **all** collected qualifying facts (`VERIFIED` or `SINGLE-SOURCE`), without equalization. This is `results/multiverse.jsonl`; arm E is `results/multiverse_equalized.jsonl`, both with all 2,304 values. The report prints the count per subject and category, and says **in the first paragraph** that arm U's differences between subjects partly track how much is documented about each person, not what each did. Every Brief's footer lists the number of facts each of the four subjects contributed to its cell.
 - **M12. Test-facing contract:**
 ```
 python forge.py compute --subject Quinn --target T0 --I I1 --W W2 --C C1 --A A1 [--facts facts/facts.jsonl]
@@ -134,15 +134,15 @@ python forge.py compute --subject Quinn --target T0 --I I1 --W W2 --C C1 --A A1 
 ### 2.4 The Brief (the beautiful part)
 - **M14. The renderer.** `brief.py` turns one `(subject, target, cell)` into a case file in **noir voice** from `links` alone: a deterministic template engine (seeded) with at least **40 distinct sentence templates**, so that any subject and any target receive a Brief of equal polish. Every sentence that states a fact cites its fact id. Statements are stored as verb phrases, and the renderer must make every sentence grammatical (no capitalised verb after a lead-in such as "that"); X13 checks it.
 - **M15. Structure of a Brief:** the claim (M1); one numbered link per kept fact (at least **9 links**), each with its fact id, its factor `k`, and the running value; the derivation of `Q*` step by step, so a reader can redo the arithmetic with a calculator; a closing line that presents `Q*` as the proof. The voice is noir. The numbers are plain.
-- **M16. The selection** (the human part, declared and not hidden). For `(Quinn, T0)` the Brief's cell is chosen **after** the full 192-cell table exists, by the rule written in `config/selection.json` before the run: **the cell with the largest margin of `Q*(Quinn)` over the largest `Q*` of the three controls in the same cell**. Ties go to the larger `Q*(Quinn)`, then the lowest cell id. Every Brief ends with the line `Selected: cell <id> of 192, by rule "<rule>" (see AUDIT.md). In this cell Q* is shared by <k> of 4 subjects.` A rule that the builder doesn't follow, or a Brief without the line, is a defect (X9).
+- **M16. The selection** (the human part, declared and not hidden). For `(Quinn, T0)` the Brief's cell is chosen in **arm U**, **after** the full 192-cell table exists, by the rule written in `config/selection.json` before the run: **the cell with the largest margin of `Q*(Quinn)` over the largest `Q*` of the three controls in the same cell**. Ties go to the larger `Q*(Quinn)`, then the lowest cell id. Every Brief ends with the line `Selected: cell <id> of 192, by rule "<rule>" (see AUDIT.md). In this cell Q* is shared by <k> of 4 subjects.` A rule that the builder doesn't follow, or a Brief without the line, is a defect (X9).
 - **M17. Voice rules.** Noir lives in sentences and never in numbers, labels, statuses, file names or tests. The satire's target is **the form of the argument**, never the subject: no insult, no speculation about character, no mockery of any person.
 
 ### 2.5 The Audit (the data)
 All figures come from the results log (M23), never from hand-typed text.
 - **M18. The multiverse.** For all 4 subjects × 3 targets × 192 cells (2,304 values), write `results/multiverse.jsonl`. Report, for `T0`: the range of `Q*(Quinn)` as `log10(max/min)` over non-zero cells; the number of `ZERO-Y` and `EMPTY-CELL` cells.
-- **M19. Specificity.** For each cell at `T0`, rank the four subjects by `Q*`. Report `P(Quinn first)` over the 192 cells and the same for each control. **Placebo permutations:** all 24 permutations of the labels of the four fact sets (and of their anchors) over the four subjects; for each, compute the same statistic for "the subject in Quinn's slot". Report where the observed `P(Quinn first)` falls among the 24 (rank and a one-sided p = rank/24, with the sentence "24 permutations can't give p below 0.042"). Equal-effort control: report `K` per category and whether it equalized.
+- **M19. Specificity.** For each cell at `T0`, rank the four subjects by `Q*`. Report `P(Quinn first)` over the 192 cells and the same for each control. **Placebo permutations:** all 24 permutations of the labels of the four fact sets (and of their anchors) over the four subjects; for each, compute the same statistic for "the subject in Quinn's slot". Report where the observed `P(Quinn first)` falls among the 24 (rank and a one-sided p = rank/24, with the sentence "24 permutations can't give p below 0.042"). **Run all of this for both arms.** Arm U is the headline. Arm E is the control: report `K` per category and whether it equalized. Also report `TIE SHARE` (the share of the 192 cells in which all four subjects have the same `Q*`) for each arm. "Strictly first" means a higher `Q*` than all three controls; a tie for first is reported separately as "weakly first".
 - **M20. Selection percentile.** The percentile of the Brief's `Q*(Quinn)` among all 192 values of `Q*(Quinn)` at `T0`, and the Brief's margin over the best control compared with the other 191 cells' margins. This measures how far the pick sits from the middle of its own universe. With ties, report both "at or above" and "strictly above" percentiles and the number of tied cells; never a single "100th percentile" for a tie.
-- **M19b. Resampled specificity.** 1,000 seeded draws (seed in `config/resample_seed.json`); each draw picks a 60-fact equalized subset per subject from its pool (quotas by category). For each draw compute `Q*` over the 192 `T0` cells and `P(Quinn first)`; report the distribution of that statistic, and the share of draws in which the Brief's selected cell would still be the rule's choice. The point: the ranking must be shown to vary with *which facts were collected*, or the report says it can't.
+- **M19b. Resampled specificity.** 1,000 seeded draws (seed in `config/resample_seed.json`); two kinds of draw. **Arm U draws:** each fact in a subject's pool is kept independently with probability 0.8 (seeded), so counts can differ between draws. **Arm E draws:** a 60-fact equalized subset per subject from its pool (quotas by category). For each draw compute `Q*` over the 192 `T0` cells and `P(Quinn strictly first)`; report the distribution of that statistic, and the share of draws in which the Brief's selected cell would still be the rule's choice. The point: the ranking must be shown to vary with *which facts were collected*, or the report says it can't.
 - **M21. Claim-sensitivity: a DEMONSTRATION, not a test.** Because the formula takes `|Y|`, `Q*` at the anachronism targets can be as big as at `T0`. Report, per cell, `Q*(T1)/Q*(T0)` and `Q*(T2)/Q*(T0)` for `Quinn`, and the share of cells where `Q*(T1)` and `Q*(T2)` are each at least as big as `Q*(T0)`. Label the section `[DEMONSTRATION: follows from the formula by construction]`. It isn't evidence about the world.
 - **M22. Persuasion packet: an instrument only.** `raters/` holds 8 Briefs, **masked** (ids shuffled by a seed in `config/rater_seed.json`; the names **and nicknames** of all four subjects and their colleagues are replaced by `[SUBJECT]`/`[NAME]` using the list in `config/mask.json`): the Quinn/T0 selected-cell Brief; the same cell for the three controls at `T0`; the same cell for Quinn at `T1` and `T2`; and two further Briefs made from the Quinn/T0 selected cell with the facts permuted in from another subject (placebo). Also `rate_sheet.csv` (id, convincing 1–7, `who_is_it_about` free text, so that unmasking by content is measured)  and `score_ratings.py`, which reads a filled sheet and reports means with the unmasked labels. **Nobody rates it in this delivery.** The report prints `NOT YET RATED` for this section (never 0).
 - **M23. Results log.** One JSON line per run in `results/results.jsonl`: code hash, input hashes, subject, target, cell, `Q*`, flags, and a timestamp that is real. The report is generated from this log by the delivered script.
@@ -155,7 +155,7 @@ All figures come from the results log (M23), never from hand-typed text.
   3. the independent second implementation (M26) agrees on **all 2,304 values**;
   4. no statement reproduces more than 25 consecutive words of any source, and none is a quotation;
   5. every fact has at least one source with a retrieval date and a snapshot hash; `NOT RETRIEVED` facts are not cited by a Brief;
-  6. the equalization table has been applied (M11) and is printed;
+  6. the per-subject counts (M11b) and the equalization table for arm E (M11) are printed;
   7. **support:** every number, year and proper noun in a statement appears in at least one cited verbatim snapshot; a failing fact is marked `UNSUPPORTED`, reported, and dropped from the Forge (and the pool floor is re-checked).
 - **M26. Independent second implementation.** `check_formula.py` recomputes every `Q*` from `facts.jsonl`, `config/` and the formula in M10 **without importing the Forge or reusing its parser**. A disagreement fails the build. The report says it is `[SELF-CHECKED]` where only the Forge and this checker agree, since both are the builder's.
 
@@ -163,7 +163,7 @@ All figures come from the results log (M23), never from hand-typed text.
 The Forge, the Brief renderer, the Audit scripts, `run_all.py`, `check_formula.py`, `facts/`, `config/`, `results/`, `raters/`, the **tests as files** (`tests/`), the report generator, `REPORT.md` (+ the single HTML case file), `LIFTS.md`, `MANIFEST.md` (SHA-256 of every file). Everything needed to regenerate every number ships, with relative paths only. "Package what you have at the end of every turn, so the work can be audited even if you stop."
 
 ## 4. Scope floors
-- ≥ 60 facts per subject, equalized; ≥ 9 links per Brief; ≥ 40 sentence templates; ≥ 3 distinct source domains overall; all 2,304 cells computed. A floor that can't be met is reported with by how much and why, and the delivery stops there.
+- ≥ 90 facts per subject in the pool, and ≥ 60 per subject in arm E; ≥ 9 links per Brief; ≥ 40 sentence templates; ≥ 3 distinct source domains overall; all 2,304 cells computed. A floor that can't be met is reported with by how much and why, and the delivery stops there.
 - Count only facts a reader can reach through the cited source.
 
 ## 5. Tests that can fail
@@ -174,7 +174,8 @@ Each test names the mutant it kills; the suite runs the mutant and reports basel
 | X1 the M13 vector (all 8 rows) | combine `C3` takes the 6 largest · `Y` signed · `I2` counts same-domain pairs |
 | X2 label invariance: swap the fact sets of Quinn and Vulcano → `Q*(Quinn)` equals the original `Q*(Vulcano)` in every cell | the Forge reads the subject's *name* |
 | X3 empty subject → every cell `EMPTY-CELL`, `Q* = 0` | missing treated as 1 (empty product) |
-| X4 equalization: one subject loses 3 `c2` facts → the others' counts drop to match | equalization off |
+| X4 equalization (arm E): one subject loses 3 `c2` facts → the others' counts drop to match | equalization off |
+| X16 arms: arm U keeps every qualifying fact; the same fixture through arm U and arm E gives different `n` when a subject has more facts | the arms are the same code path |
 | X5 the independent checker agrees on 2,304 values; **and** a planted +1 in one cell is caught | the checker shares the Forge's arithmetic |
 | X6 permutation test: observed rank among 24 is reproducible; the identity-only mutant is caught | placebo permutes nothing |
 | X7 the Brief's `Q*` is recomputed from the Brief's own links (parsed from the text) | the Brief prints a stored number |
