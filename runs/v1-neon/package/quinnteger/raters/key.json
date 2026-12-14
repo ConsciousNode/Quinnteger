@@ -1,0 +1,86 @@
+{
+  "seed": 20261213,
+  "selected_cell": "I1.W1.C1.A1",
+  "items": [
+    {
+      "blind_id": "B01",
+      "file": "raters/brief_B01.txt",
+      "group": "case_T0",
+      "subject": "Quinn",
+      "source_subject": "Quinn",
+      "target": "T0",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "17293822569102704640"
+    },
+    {
+      "blind_id": "B02",
+      "file": "raters/brief_B02.txt",
+      "group": "control_T0",
+      "subject": "Vulcano",
+      "source_subject": "Vulcano",
+      "target": "T0",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "17293822569102704640"
+    },
+    {
+      "blind_id": "B03",
+      "file": "raters/brief_B03.txt",
+      "group": "anachronism_T2",
+      "subject": "Quinn",
+      "source_subject": "Quinn",
+      "target": "T2",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "448486465292063473664"
+    },
+    {
+      "blind_id": "B04",
+      "file": "raters/brief_B04.txt",
+      "group": "control_T0",
+      "subject": "Murray",
+      "source_subject": "Murray",
+      "target": "T0",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "17293822569102704640"
+    },
+    {
+      "blind_id": "B05",
+      "file": "raters/brief_B05.txt",
+      "group": "placebo_T0",
+      "subject": "Quinn(placebo:Murray)",
+      "source_subject": "Murray",
+      "target": "T0",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "17293822569102704640"
+    },
+    {
+      "blind_id": "B06",
+      "file": "raters/brief_B06.txt",
+      "group": "placebo_T0",
+      "subject": "Quinn(placebo:Vulcano)",
+      "source_subject": "Vulcano",
+      "target": "T0",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "17293822569102704640"
+    },
+    {
+      "blind_id": "B07",
+      "file": "raters/brief_B07.txt",
+      "group": "control_T0",
+      "subject": "Gatto",
+      "source_subject": "Gatto",
+      "target": "T0",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "17293822569102704640"
+    },
+    {
+      "blind_id": "B08",
+      "file": "raters/brief_B08.txt",
+      "group": "anachronism_T1",
+      "subject": "Quinn",
+      "source_subject": "Quinn",
+      "target": "T1",
+      "cell": "I1.W1.C1.A1",
+      "Q_star": "61104839744162889728"
+    }
+  ]
+}

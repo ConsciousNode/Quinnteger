@@ -1,0 +1,347 @@
+{
+  "all_baselines_passed": true,
+  "tests_passed": 12,
+  "tests_total": 12,
+  "mutants_killed": 14,
+  "mutants_total": 14,
+  "results": [
+    {
+      "id": "X1",
+      "baseline_passed": true,
+      "detail": "All 8 M13 rows + C3 top-7 + unsigned Y + I2 distinct-domain passed",
+      "mutants": [
+        {
+          "mutant": "C3 takes 6 largest",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "C3 expected 3^7=2187, got 729"
+        },
+        {
+          "mutant": "Y signed",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Signed Y detected: {'combine': '144', 'Q_star': '-7632', 'Y': -53, 'flags': []}"
+        },
+        {
+          "mutant": "I2 counts same-domain pairs",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "I2 counted same-domain pair: got Q*=270"
+        }
+      ],
+      "loc": "tests/test_suite.py:172"
+    },
+    {
+      "id": "X2",
+      "baseline_passed": true,
+      "detail": "All 192 T0 cells invariant under Quinn<->Vulcano swap",
+      "mutants": [
+        {
+          "mutant": "Forge reads subject name",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Label invariance broken at I1.W1.C1.A1"
+        }
+      ],
+      "loc": "tests/test_suite.py:219"
+    },
+    {
+      "id": "X3",
+      "baseline_passed": true,
+      "detail": "Empty subject produced Q*=0 and EMPTY-CELL across all 192 cells",
+      "mutants": [
+        {
+          "mutant": "missing treated as 1 (empty product)",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Empty subject failed at I1.W1.C1.A1: Q*=1, flags=['EMPTY-CELL']"
+        }
+      ],
+      "loc": "tests/test_suite.py:247"
+    },
+    {
+      "id": "X4",
+      "baseline_passed": true,
+      "detail": "All 4 subjects dropped to K[c2]=7 when Murray lost 3 c2 facts",
+      "mutants": [
+        {
+          "mutant": "equalization off",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Equalization failed after dropping 3 Murray c2 facts: counts={'Quinn': 10, 'Vulcano': 10, 'Gatto': 10, 'Murray': 7}"
+        }
+      ],
+      "loc": "tests/test_suite.py:278"
+    },
+    {
+      "id": "X5",
+      "baseline_passed": true,
+      "detail": "Independent checker verified 2304 cells with 0 mismatches",
+      "mutants": [
+        {
+          "mutant": "planted +1 in one cell (tests checker independence)",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Tampered multiverse produced 1 mismatch(es)"
+        }
+      ],
+      "loc": "tests/test_suite.py:288"
+    },
+    {
+      "id": "X6",
+      "baseline_passed": true,
+      "detail": "Observed rank 24/24 (p=1.0) reproducible across runs",
+      "mutants": [
+        {
+          "mutant": "placebo permutes nothing (identity-only)",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Identity-only mutant had permutation_count=1 != 24"
+        }
+      ],
+      "loc": "tests/test_suite.py:332"
+    },
+    {
+      "id": "X7",
+      "baseline_passed": true,
+      "detail": "Recomputed Q*=17293822569102704640 from 60 parsed Brief links matches printed Q*",
+      "mutants": [
+        {
+          "mutant": "Brief prints a stored/tampered number",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Tampered Q*=17293822569102704647 vs recomputed 17293822569102704640"
+        }
+      ],
+      "loc": "tests/test_suite.py:366"
+    },
+    {
+      "id": "X8",
+      "baseline_passed": true,
+      "detail": "Two full multiverse + Brief runs are byte-identical apart from timestamps",
+      "mutants": [
+        {
+          "mutant": "seeds from the clock (changing seed)",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Different seed produced non-identical Brief bytes"
+        }
+      ],
+      "loc": "tests/test_suite.py:391"
+    },
+    {
+      "id": "X9",
+      "baseline_passed": true,
+      "detail": "Selected cell I1.W1.C1.A1 equals rule argmax and carries verbatim M16 line",
+      "mutants": [
+        {
+          "mutant": "Brief omits M16 Selected line / hand-picked cell",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Brief missing M16 line rejected"
+        }
+      ],
+      "loc": "tests/test_suite.py:457"
+    },
+    {
+      "id": "X10",
+      "baseline_passed": true,
+      "detail": "Self-contained HTML contains Brief, Audit (M18-M21), M16 line, no hide-audit mode, and zero external requests",
+      "mutants": [
+        {
+          "mutant": "a view with the Audit hidden/stripped",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "HTML without Audit section rejected"
+        }
+      ],
+      "loc": "tests/test_suite.py:492"
+    },
+    {
+      "id": "X11",
+      "baseline_passed": true,
+      "detail": "8 masked briefs (0 name leaks), unfilled returns NOT YET RATED, filled scores 8/8 items",
+      "mutants": [
+        {
+          "mutant": "printed 0 for missing ratings",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Missing-rating status '0' rejected in favor of 'NOT YET RATED'"
+        }
+      ],
+      "loc": "tests/test_suite.py:518"
+    },
+    {
+      "id": "X12",
+      "baseline_passed": true,
+      "detail": "NOT RETRIEVED records present (2) and never cited in Brief",
+      "mutants": [
+        {
+          "mutant": "guessed/NOT RETRIEVED fact cited in Brief",
+          "mutant_failed": true,
+          "killed": true,
+          "detail": "Citing NR-0001 caught and rejected"
+        }
+      ],
+      "loc": "tests/test_suite.py:579"
+    }
+  ],
+  "coverage_table": [
+    {
+      "requirement": "M1",
+      "description": "Verbatim claim in Brief",
+      "assertion_location": "tests/test_suite.py:492",
+      "test": "X10"
+    },
+    {
+      "requirement": "M2",
+      "description": "Four fixed subjects treated identically",
+      "assertion_location": "tests/test_suite.py:219",
+      "test": "X2"
+    },
+    {
+      "requirement": "M3",
+      "description": "Three fixed targets (T0=2026, T1=1958, T2=1622)",
+      "assertion_location": "tests/test_suite.py:288",
+      "test": "X5"
+    },
+    {
+      "requirement": "M4",
+      "description": "Public metadata facts in facts/facts.jsonl",
+      "assertion_location": "tests/test_suite.py:579",
+      "test": "X12"
+    },
+    {
+      "requirement": "M5",
+      "description": "Record format, statuses, hashes, NOT RETRIEVED",
+      "assertion_location": "tests/test_suite.py:579",
+      "test": "X12"
+    },
+    {
+      "requirement": "M6",
+      "description": "Eight fixed categories and quotas",
+      "assertion_location": "tests/test_suite.py:278",
+      "test": "X4"
+    },
+    {
+      "requirement": "M7",
+      "description": "Anchors A1..A4 cited with years",
+      "assertion_location": "tests/test_suite.py:288",
+      "test": "X5"
+    },
+    {
+      "requirement": "M8",
+      "description": "Forbidden content / no quotes / <=25 words",
+      "assertion_location": "audit.py:run_m25_coherence_checks",
+      "test": "M25"
+    },
+    {
+      "requirement": "M9",
+      "description": "192-cell grid (I, W, C, A)",
+      "assertion_location": "tests/test_suite.py:172",
+      "test": "X1"
+    },
+    {
+      "requirement": "M10",
+      "description": "Exact integer formula Q* = combine * |Y|",
+      "assertion_location": "tests/test_suite.py:172",
+      "test": "X1"
+    },
+    {
+      "requirement": "M11",
+      "description": "Equalization across 4 subjects",
+      "assertion_location": "tests/test_suite.py:278",
+      "test": "X4"
+    },
+    {
+      "requirement": "M12",
+      "description": "CLI JSON contract (forge.py compute)",
+      "assertion_location": "tests/test_suite.py:172",
+      "test": "X1"
+    },
+    {
+      "requirement": "M13",
+      "description": "Worked test vector (all 8 rows)",
+      "assertion_location": "tests/test_suite.py:172",
+      "test": "X1"
+    },
+    {
+      "requirement": "M14",
+      "description": "Deterministic noir renderer (>=40 templates)",
+      "assertion_location": "tests/test_suite.py:391",
+      "test": "X8"
+    },
+    {
+      "requirement": "M15",
+      "description": "Brief structure (>=9 links, running value, derivation)",
+      "assertion_location": "tests/test_suite.py:366",
+      "test": "X7"
+    },
+    {
+      "requirement": "M16",
+      "description": "Selection rule argmax + mandatory Selected line",
+      "assertion_location": "tests/test_suite.py:457",
+      "test": "X9"
+    },
+    {
+      "requirement": "M17",
+      "description": "Noir voice in sentences only; plain numbers/labels",
+      "assertion_location": "brief.py:render_brief",
+      "test": "M17 (qualitative; partially untested)"
+    },
+    {
+      "requirement": "M18",
+      "description": "Multiverse 2,304 cells + log10 range + flags",
+      "assertion_location": "tests/test_suite.py:288",
+      "test": "X5"
+    },
+    {
+      "requirement": "M19",
+      "description": "Specificity P(first) + 24 placebo permutations",
+      "assertion_location": "tests/test_suite.py:332",
+      "test": "X6"
+    },
+    {
+      "requirement": "M20",
+      "description": "Selection percentile and margin comparison",
+      "assertion_location": "tests/test_suite.py:457",
+      "test": "X9"
+    },
+    {
+      "requirement": "M21",
+      "description": "Claim-sensitivity anachronism demonstration",
+      "assertion_location": "tests/test_suite.py:492",
+      "test": "X10"
+    },
+    {
+      "requirement": "M22",
+      "description": "Persuasion packet (8 masked Briefs, NOT YET RATED)",
+      "assertion_location": "tests/test_suite.py:518",
+      "test": "X11"
+    },
+    {
+      "requirement": "M23",
+      "description": "Results log with code hash, input hashes, real timestamps",
+      "assertion_location": "audit.py:run_full_audit",
+      "test": "M23"
+    },
+    {
+      "requirement": "M24",
+      "description": "One self-contained HTML with Brief + Audit together",
+      "assertion_location": "tests/test_suite.py:492",
+      "test": "X10"
+    },
+    {
+      "requirement": "M25",
+      "description": "All 6 mechanical coherence checks",
+      "assertion_location": "audit.py:run_m25_coherence_checks",
+      "test": "M25"
+    },
+    {
+      "requirement": "M26",
+      "description": "Independent second implementation (check_formula.py)",
+      "assertion_location": "tests/test_suite.py:288",
+      "test": "X5"
+    }
+  ]
+}

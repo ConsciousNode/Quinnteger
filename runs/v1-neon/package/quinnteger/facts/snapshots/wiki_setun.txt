@@ -1,0 +1,1 @@
+Setun was a computer developed in 1958 at Moscow State University under Sergei Sobolev and Nikolay Brusentsov. First modern ternary computer using balanced ternary numeral system. Released 1959; 50 units manufactured 1959-1965.

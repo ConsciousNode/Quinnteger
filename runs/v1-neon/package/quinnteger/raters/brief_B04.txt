@@ -1,0 +1,79 @@
+CASE FILE: [SUBJECT] // TARGET T0 (Balanced Murranary, 2026)
+CELL: I1.W1.C1.A1 (I=I1, W=W1, C=C1, A=A1)
+CLAIM: [SUBJECT] failed the world by not making Balanced Murranary before Kham's studio did.
+
+The rain had already washed the chalk off the sidewalk by the time the folder hit the desk. Every link below is drawn straight from the public docket, weighed by the fixed rulebook, and stacked in cold integer arithmetic so any reader with a pocket calculator can follow the chain.
+
+LINKS:
+Link 01 | fact=MU-0001 | k=2 | running=2 | In plain typeface, the catalog registers: Starred in Impractical Jokers starting on its December 15, 2011 TruTV premiere. [MU-0001].
+Link 02 | fact=MU-0002 | k=2 | running=4 | The case file thickens by one verified sheet: Credited in 294 regular episodes of Impractical Jokers across its run. [MU-0002].
+Link 03 | fact=MU-0003 | k=2 | running=8 | The city hums below the third-floor window as the log reads: Appeared across 13 seasons of Impractical Jokers through the July 2026 season premiere. [MU-0003].
+Link 04 | fact=MU-0004 | k=2 | running=16 | The ledger does not blink when it logs that Remained in the main cast when Impractical Jokers transitioned from TruTV to TBS. [MU-0004].
+Link 05 | fact=MU-0005 | k=2 | running=32 | Pin this slip to the corkboard beside the others: Participated in Impractical Jokers episodes produced by NorthSouth Productions since 2011. [MU-0005].
+Link 06 | fact=MU-0006 | k=2 | running=64 | The evidence tray clicks shut around one more fact: Featured in broadcast syndication of Impractical Jokers distributed by Trifecta Entertainment & Media. [MU-0006].
+Link 07 | fact=MU-0007 | k=2 | running=128 | The archive keeps its own hours and records: Credited as an executive producer and producer on Impractical Jokers. [MU-0007].
+Link 08 | fact=MU-0008 | k=2 | running=256 | The night clerk stamped this one twice: Credited as a co-creator of Impractical Jokers on the series wiki listing. [MU-0008].
+Link 09 | fact=MU-0009 | k=2 | running=512 | Every good brief runs on receipts, and receipt 9 states: Credited as a main cast member on Impractical Jokers: After Party for 26 episodes. [MU-0009].
+Link 10 | fact=MU-0010 | k=2 | running=1024 | Every paper trail has a spine, and this vertebra reads: Credited as a main cast member on Impractical Jokers: Dinner Party for 18 episodes. [MU-0010].
+Link 11 | fact=MU-0011 | k=2 | running=2048 | The Venetian blinds cast stripes over the record: Credited as starring cast on the TBS game show The Misery Index for 50 episodes. [MU-0011].
+Link 12 | fact=MU-0012 | k=2 | running=4096 | Nothing fancy, just a public-record line item: Credited as an executive producer on the TBS game show The Misery Index. [MU-0012].
+Link 13 | fact=MU-0013 | k=2 | running=8192 | No guesswork here, just cold docket print: Credited as a writer and producer on Impractical Jokers: The Movie released in 2020. [MU-0013].
+Link 14 | fact=MU-0014 | k=2 | running=16384 | The typewriter keys strike hard on this line: Wrote, directed, and produced the 1998 independent comedy film Damned!. [MU-0014].
+Link 15 | fact=MU-0015 | k=2 | running=32768 | The index card is dog-eared at the corner, yet clear: Authored nine published novels across major publishing houses with co-authors. [MU-0015].
+Link 16 | fact=MU-0016 | k=2 | running=65536 | The filing cabinet creaks open to reveal: Credited as executive producer on Foul Play with Anthony Davis (2025) and producer on Don't Move (2026). [MU-0016].
+Link 17 | fact=MU-0017 | k=2 | running=131072 | Set the coffee down and read the public register: Co-hosted The Tenderloins Podcast beginning in April 2012. [MU-0017].
+Link 18 | fact=MU-0018 | k=2 | running=262144 | The clerk's pencil circles entry 18: Co-released a duo Tenderloins podcast episode alongside [SUBJECT]. [MU-0018].
+Link 19 | fact=MU-0019 | k=2 | running=524288 | Here is another documented tile in the mosaic: Announced the recording of The Tenderloins limited-run SiriusXM radio show in February 2017. [MU-0019].
+Link 20 | fact=MU-0020 | k=2 | running=1048576 | By the book and by the calendar, the listing records: Co-hosted The Tenderloins Radio Show debuting August 17, 2017 on SiriusXM channel 94. [MU-0020].
+Link 21 | fact=MU-0021 | k=2 | running=2097152 | The midnight tally absorbs another documented entry: Performed sketches in the Tenderloins Theatre segment of The Tenderloins Radio Show. [MU-0021].
+Link 22 | fact=MU-0022 | k=2 | running=4194304 | Pull the manila folder and there it sits in black ink: Recorded a voice role across two episodes of the animated series Loafy in 2020. [MU-0022].
+Link 23 | fact=MU-0023 | k=2 | running=8388608 | Straight from the open directory, line 23 reads: Appeared as featured podcast guest on Episode 979 of Off The Vine with Kaitlyn Bristowe in September 2026. [MU-0023].
+Link 24 | fact=MU-0024 | k=2 | running=16777216 | The neon sign buzzes across the alley while the record holds: Appeared as featured podcast guest on The Joe Vulpis Podcast on September 12, 2026. [MU-0024].
+Link 25 | fact=MU-0025 | k=2 | running=33554432 | Rain taps the transom while the record confirms: Participated in the Monsignor Farrell High School Improvisation Club on Staten Island. [MU-0025].
+Link 26 | fact=MU-0026 | k=2 | running=67108864 | Add another brass weight to the scale: Co-founded The Tenderloins live improv and sketch comedy troupe in 1999. [MU-0026].
+Link 27 | fact=MU-0027 | k=2 | running=134217728 | You do not need a wiretap when the public listing says: Performed with The Tenderloins at the San Francisco Sketch Comedy Festival and Miami Improv Festival. [MU-0027].
+Link 28 | fact=MU-0028 | k=2 | running=268435456 | The adding machine clicks once more for this entry: Toured in live Impractical Jokers stage comedy performances beginning in 2012. [MU-0028].
+Link 29 | fact=MU-0029 | k=2 | running=536870912 | Another link snaps into the brass chain: Toured with The Tenderloins on the Where's Larry?, Santiago Sent Us, and Cranjis McBasketball tours. [MU-0029].
+Link 30 | fact=MU-0030 | k=2 | running=1073741824 | From the open stacks comes another clean datum: Performed three sold-out live shows at Radio City Music Hall with The Tenderloins. [MU-0030].
+Link 31 | fact=MU-0031 | k=2 | running=2147483648 | Turn the page of the casebook and find: Performed sold-out live shows at Madison Square Garden and London O2 Arena. [MU-0031].
+Link 32 | fact=MU-0032 | k=2 | running=4294967296 | Steam rises off the radiator while the file confirms: Launched his interactive solo stand-up comedy tour [SUBJECT] Live in 2021. [MU-0032].
+Link 33 | fact=MU-0033 | k=2 | running=8589934592 | A fresh carbon copy enters the folder: Made an uncredited student appearance in the 1997 feature film Private Parts. [MU-0033].
+Link 34 | fact=MU-0034 | k=2 | running=17179869184 | Follow the ink past midnight and you hit a verified line: Played [SUBJECT] in a 2015 episode of the television series Bones. [MU-0034].
+Link 35 | fact=MU-0035 | k=2 | running=34359738368 | Under the desk lamp, the public archive states plainly: Played Desk Clerk in a 2016 episode of the television series 12 Monkeys. [MU-0035].
+Link 36 | fact=MU-0036 | k=2 | running=68719476736 | Keep the pencil sharp; the register logs: Appeared as a storyteller on a 2017 episode of Drunk History: UK. [MU-0036].
+Link 37 | fact=MU-0037 | k=2 | running=137438953472 | The ink is dry and the date is stamped: Played Eastwood in the 2018 television film The Last Sharknado: It's About Time. [MU-0037].
+Link 38 | fact=MU-0038 | k=2 | running=274877906944 | No rumors, no whispers, only the printed credit: Played Todd James across three episodes of Gods of Medicine from 2018 to 2020. [MU-0038].
+Link 39 | fact=MU-0039 | k=2 | running=549755813888 | The public docket leaves no margin of doubt on this line: Appeared in MacGyver (2020), Clerks III (2022), and AEW Rampage (2023). [MU-0039].
+Link 40 | fact=MU-0040 | k=2 | running=1099511627776 | Exhibit 40 lands on the blotter: Made a cameo appearance in the 2026 feature film adaptation Don't Move. [MU-0040].
+Link 41 | fact=MU-0041 | k=2 | running=2199023255552 | Another card slides across the green felt: Won the 2007 NBC It's Your Show competition grand prize with The Tenderloins for Time Thugs. [MU-0041].
+Link 42 | fact=MU-0042 | k=2 | running=4398046511104 | At the bottom of the column sits one more clean entry: Selected officially for the 2009 New York Television Festival with The Tenderloins pilot. [MU-0042].
+Link 43 | fact=MU-0043 | k=2 | running=8796093022208 | Cross-checked under a bare bulb, entry 43 reads: Commissioned as a Kentucky Colonel on June 15, 2016. [MU-0043].
+Link 44 | fact=MU-0044 | k=2 | running=17592186044416 | No shadows hide this line in the public catalog: Earned a 2018 Golden Trailer Award nomination with Impractical Jokers. [MU-0044].
+Link 45 | fact=MU-0045 | k=2 | running=35184372088832 | Slide this exhibit under the magnifying glass: Achieved #1 Sunday Times Best Seller status with his 2018 novel Awakened. [MU-0045].
+Link 46 | fact=MU-0046 | k=2 | running=70368744177664 | Check the timestamp and move down the column: Nominated for Best in Literature at the 2019 Shorty Awards. [MU-0046].
+Link 47 | fact=MU-0047 | k=2 | running=140737488355328 | In the quiet after last call, the credit sheet holds steady: Won the 2021 MTV Movie & TV Award for Best Comedy/Game Show with Impractical Jokers. [MU-0047].
+Link 48 | fact=MU-0048 | k=2 | running=281474976710656 | A streetlamp flickers outside while the dossier notes: Served as Grand Marshal of the 2024 Toyota/Save Mart 350 race on June 9, 2024. [MU-0048].
+Link 49 | fact=MU-0049 | k=2 | running=562949953421312 | In plain typeface, the catalog registers: Billed publicly under the nickname [SUBJECT] as a Staten Island improvisational comedian and author. [MU-0049].
+Link 50 | fact=MU-0050 | k=2 | running=1125899906842624 | The case file thickens by one verified sheet: Graduated from Georgetown University with a Bachelor of Arts degree in English. [MU-0050].
+Link 51 | fact=MU-0051 | k=2 | running=2251799813685248 | The city hums below the third-floor window as the log reads: Served as Senior Vice President of Development at NorthSouth Productions until February 2018. [MU-0051].
+Link 52 | fact=MU-0052 | k=2 | running=4503599627370496 | The ledger does not blink when it logs that Serves as President of the television and film company Impractical Productions. [MU-0052].
+Link 53 | fact=MU-0053 | k=2 | running=9007199254740992 | Pin this slip to the corkboard beside the others: Published three middle-grade science-fiction comedy books in the Area 51 Interns series. [MU-0053].
+Link 54 | fact=MU-0054 | k=2 | running=18014398509481984 | The evidence tray clicks shut around one more fact: Documented as an enthusiast of model railroading, traveling, hiking, and kayaking. [MU-0054].
+Link 55 | fact=MU-0055 | k=2 | running=36028797018963968 | The archive keeps its own hours and records: Made his first documented screen appearance in 1997 in Private Parts. [MU-0055].
+Link 56 | fact=MU-0056 | k=2 | running=72057594037927936 | The night clerk stamped this one twice: Wrote, directed, and produced his first independent feature film Damned! in 1998. [MU-0056].
+Link 57 | fact=MU-0057 | k=2 | running=144115188075855872 | Every good brief runs on receipts, and receipt 57 states: Co-founded The Tenderloins comedy troupe in 1999 after graduating college. [MU-0057].
+Link 58 | fact=MU-0058 | k=2 | running=288230376151711744 | Every paper trail has a spine, and this vertebra reads: Made his Impractical Jokers television series debut on December 15, 2011. [MU-0058].
+Link 59 | fact=MU-0059 | k=2 | running=576460752303423488 | The Venetian blinds cast stripes over the record: Published his debut novel Awakened with Harper Voyager in June 2018. [MU-0059].
+Link 60 | fact=MU-0060 | k=2 | running=1152921504606846976 | Nothing fancy, just a public-record line item: Launched his first solo stand-up comedy tour [SUBJECT] Live in 2021. [MU-0060].
+
+DERIVATION:
+  n = 60
+  combine (C1: product of all k) = 1152921504606846976
+  target_year (T0) = 2026
+  anchor_year (A1) = 2011
+  Y = |2026 - 2011| = 15
+  Q* = combine * Y = 1152921504606846976 * 15 = 17293822569102704640
+
+Close the cover, kill the desk lamp, and let the integer speak for itself: the machine returns Q* = 17293822569102704640 as its formal proof for [SUBJECT] against Balanced Murranary.
+
+Selected: cell I1.W1.C1.A1 of 192, by rule "largest margin of Q*([SUBJECT]) over the largest Q* of the three controls in the same cell; ties to lowest cell id" (see AUDIT.md).

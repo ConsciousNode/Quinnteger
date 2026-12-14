@@ -1,0 +1,7 @@
+{
+  "rule_id": "max_margin_over_best_control",
+  "rule_text": "largest margin of Q*(Quinn) over the largest Q* of the three controls in the same cell; ties to lowest cell id",
+  "tiebreak": "lowest_cell_id",
+  "target": "T0",
+  "subject": "Quinn"
+}

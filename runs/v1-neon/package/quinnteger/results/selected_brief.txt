@@ -1,0 +1,79 @@
+CASE FILE: Quinn // TARGET T0 (Balanced Murranary, 2026)
+CELL: I1.W1.C1.A1 (I=I1, W=W1, C=C1, A=A1)
+CLAIM: Brian 'Q' Quinn failed the world by not making Balanced Murranary before Kham's studio did.
+
+The rain had already washed the chalk off the sidewalk by the time the folder hit the desk. Every link below is drawn straight from the public docket, weighed by the fixed rulebook, and stacked in cold integer arithmetic so any reader with a pocket calculator can follow the chain.
+
+LINKS:
+Link 01 | fact=QU-0001 | k=2 | running=2 | The ledger does not blink when it logs that Starred in Impractical Jokers starting on its December 15, 2011 TruTV premiere. [QU-0001].
+Link 02 | fact=QU-0002 | k=2 | running=4 | Turn the page of the casebook and find: Credited in 294 regular episodes of Impractical Jokers across its run. [QU-0002].
+Link 03 | fact=QU-0003 | k=2 | running=8 | The public docket leaves no margin of doubt on this line: Appeared across 13 seasons of Impractical Jokers through the July 2026 season premiere. [QU-0003].
+Link 04 | fact=QU-0004 | k=2 | running=16 | The city hums below the third-floor window as the log reads: Remained in the main cast when Impractical Jokers transitioned from TruTV to TBS. [QU-0004].
+Link 05 | fact=QU-0005 | k=2 | running=32 | Follow the ink past midnight and you hit a verified line: Participated in Impractical Jokers episodes produced by NorthSouth Productions since 2011. [QU-0005].
+Link 06 | fact=QU-0006 | k=2 | running=64 | Add another brass weight to the scale: Featured in broadcast syndication of Impractical Jokers distributed by Trifecta Entertainment & Media. [QU-0006].
+Link 07 | fact=QU-0007 | k=2 | running=128 | Exhibit 7 lands on the blotter: Credited as an executive producer on Impractical Jokers. [QU-0007].
+Link 08 | fact=QU-0008 | k=2 | running=256 | The Venetian blinds cast stripes over the record: Credited as a co-creator of Impractical Jokers on the series wiki listing. [QU-0008].
+Link 09 | fact=QU-0009 | k=2 | running=512 | The neon sign buzzes across the alley while the record holds: Credited as a main cast member on Impractical Jokers: After Party for 21 episodes. [QU-0009].
+Link 10 | fact=QU-0010 | k=2 | running=1024 | Keep the pencil sharp; the register logs: Credited as a main cast member on Impractical Jokers: Dinner Party for 18 episodes. [QU-0010].
+Link 11 | fact=QU-0011 | k=2 | running=2048 | No shadows hide this line in the public catalog: Credited as starring cast on the TBS game show The Misery Index for 50 episodes. [QU-0011].
+Link 12 | fact=QU-0012 | k=2 | running=4096 | Cross-checked under a bare bulb, entry 12 reads: Credited as an executive producer on the TBS game show The Misery Index. [QU-0012].
+Link 13 | fact=QU-0013 | k=2 | running=8192 | The case file thickens by one verified sheet: Credited as a writer on Impractical Jokers: The Movie released in 2020. [QU-0013].
+Link 14 | fact=QU-0014 | k=2 | running=16384 | No rumors, no whispers, only the printed credit: Credited as a producer on Impractical Jokers: The Movie released in 2020. [QU-0014].
+Link 15 | fact=QU-0015 | k=2 | running=32768 | Another card slides across the green felt: Credited as a cast member on the 2014 spin-off series Jokers Wild. [QU-0015].
+Link 16 | fact=QU-0016 | k=2 | running=65536 | The typewriter keys strike hard on this line: Credited as an executive producer on the 2025 television movie Foul Play with Anthony Davis. [QU-0016].
+Link 17 | fact=QU-0017 | k=2 | running=131072 | By the book and by the calendar, the listing records: Co-hosted the comedy podcast Tell 'Em Steve-Dave! with Bryan Johnson and Walt Flanagan. [QU-0017].
+Link 18 | fact=QU-0018 | k=2 | running=262144 | No guesswork here, just cold docket print: Started on Tell 'Em Steve-Dave! in February 2010 as its off-mic audio engineer. [QU-0018].
+Link 19 | fact=QU-0019 | k=2 | running=524288 | Straight from the open directory, line 19 reads: Reached at least Episode 699 on the official Tell 'Em Steve-Dave! episode listing in December 2026. [QU-0019].
+Link 20 | fact=QU-0020 | k=2 | running=1048576 | The midnight tally absorbs another documented entry: Co-hosted The Tenderloins Podcast beginning in April 2012. [QU-0020].
+Link 21 | fact=QU-0021 | k=2 | running=2097152 | Set the coffee down and read the public register: Distributed The Tenderloins Podcast through the troupe official website and iTunes. [QU-0021].
+Link 22 | fact=QU-0022 | k=2 | running=4194304 | The night clerk stamped this one twice: Co-hosted the podcast What Say You? alongside Sal Vulcano. [QU-0022].
+Link 23 | fact=QU-0023 | k=2 | running=8388608 | The evidence tray clicks shut around one more fact: Co-hosted The Tenderloins Radio Show debuting August 17, 2017 on SiriusXM channel 94. [QU-0023].
+Link 24 | fact=QU-0024 | k=2 | running=16777216 | Pin this slip to the corkboard beside the others: Performed sketches in the Tenderloins Theatre segment of The Tenderloins Radio Show. [QU-0024].
+Link 25 | fact=QU-0025 | k=2 | running=33554432 | From the open stacks comes another clean datum: Participated in the Monsignor Farrell High School Improvisation Club on Staten Island. [QU-0025].
+Link 26 | fact=QU-0026 | k=2 | running=67108864 | The archive keeps its own hours and records: Joined The Tenderloins comedy troupe in 2006 as its fourth member. [QU-0026].
+Link 27 | fact=QU-0027 | k=2 | running=134217728 | Pull the manila folder and there it sits in black ink: Toured in live Impractical Jokers stage comedy performances beginning in 2012. [QU-0027].
+Link 28 | fact=QU-0028 | k=2 | running=268435456 | At the bottom of the column sits one more clean entry: Toured with The Tenderloins on the Where's Larry? live stage tour. [QU-0028].
+Link 29 | fact=QU-0029 | k=2 | running=536870912 | A fresh carbon copy enters the folder: Toured with The Tenderloins on the Santiago Sent Us and Cranjis McBasketball live tours. [QU-0029].
+Link 30 | fact=QU-0030 | k=2 | running=1073741824 | Slide this exhibit under the magnifying glass: Performed three sold-out live shows at Radio City Music Hall with The Tenderloins. [QU-0030].
+Link 31 | fact=QU-0031 | k=2 | running=2147483648 | A streetlamp flickers outside while the dossier notes: Performed a sold-out live show at Madison Square Garden and five at London O2 Arena. [QU-0031].
+Link 32 | fact=QU-0032 | k=2 | running=4294967296 | The index card is dog-eared at the corner, yet clear: Hosted the two-day Q West: Comedy Escape festival in Key West in 2025 and 2026. [QU-0032].
+Link 33 | fact=QU-0033 | k=2 | running=8589934592 | The adding machine clicks once more for this entry: Played the role of Vance in the 1999 film Big Helium Dog. [QU-0033].
+Link 34 | fact=QU-0034 | k=2 | running=17179869184 | The ink is dry and the date is stamped: Played the role of Traffic Cop in the 2000 film Vulgar. [QU-0034].
+Link 35 | fact=QU-0035 | k=2 | running=34359738368 | Rain taps the transom while the record confirms: Played the role of Dale in a 2016 episode of the series 12 Monkeys. [QU-0035].
+Link 36 | fact=QU-0036 | k=2 | running=68719476736 | In plain typeface, the catalog registers: Played the role of Austin in the 2017 film Victor Crowley. [QU-0036].
+Link 37 | fact=QU-0037 | k=2 | running=137438953472 | The clerk's pencil circles entry 37: Played the role of Soup Man in a 2019 episode of Tacoma FD. [QU-0037].
+Link 38 | fact=QU-0038 | k=2 | running=274877906944 | Under the desk lamp, the public archive states plainly: Played the role of Dale in a 2022 episode of Star Trek: Picard. [QU-0038].
+Link 39 | fact=QU-0039 | k=2 | running=549755813888 | Check the timestamp and move down the column: Played the role of Auditioner in the 2022 film Clerks III. [QU-0039].
+Link 40 | fact=QU-0040 | k=2 | running=1099511627776 | Here is another documented tile in the mosaic: Played Mitch McEverly in Screamboat (2025) and Dale in VisionQuest (2026). [QU-0040].
+Link 41 | fact=QU-0041 | k=2 | running=2199023255552 | Another link snaps into the brass chain: Won the 2007 NBC It's Your Show competition grand prize with The Tenderloins for Time Thugs. [QU-0041].
+Link 42 | fact=QU-0042 | k=2 | running=4398046511104 | The filing cabinet creaks open to reveal: Won two 2010 Podcast Awards for Tell 'Em Steve-Dave! in People's Choice and Best Comedy. [QU-0042].
+Link 43 | fact=QU-0043 | k=2 | running=8796093022208 | Steam rises off the radiator while the file confirms: Earned an iTunes Best of 2010 audio podcast listing for Tell 'Em Steve-Dave!. [QU-0043].
+Link 44 | fact=QU-0044 | k=2 | running=17592186044416 | Every paper trail has a spine, and this vertebra reads: Won the 2012 Stitcher Award for Best Entertainment and Pop Culture for Tell 'Em Steve-Dave!. [QU-0044].
+Link 45 | fact=QU-0045 | k=2 | running=35184372088832 | You do not need a wiretap when the public listing says: Won Best New Show at the 2013 Stitcher Awards for What Say You?. [QU-0045].
+Link 46 | fact=QU-0046 | k=2 | running=70368744177664 | In the quiet after last call, the credit sheet holds steady: Received three 2015 Podcast Awards nominations for What Say You?. [QU-0046].
+Link 47 | fact=QU-0047 | k=2 | running=140737488355328 | Every good brief runs on receipts, and receipt 47 states: Commissioned as a Kentucky Colonel on June 15, 2016. [QU-0047].
+Link 48 | fact=QU-0048 | k=2 | running=281474976710656 | Nothing fancy, just a public-record line item: Won the 2021 MTV Movie & TV Award for Best Comedy/Game Show with Impractical Jokers. [QU-0048].
+Link 49 | fact=QU-0049 | k=2 | running=562949953421312 | The ledger does not blink when it logs that Billed publicly under the stage nickname Q as a Staten Island improvisational comedian. [QU-0049].
+Link 50 | fact=QU-0050 | k=2 | running=1125899906842624 | Turn the page of the casebook and find: Attended Brooklyn College before pursuing a public service and comedy career. [QU-0050].
+Link 51 | fact=QU-0051 | k=2 | running=2251799813685248 | The public docket leaves no margin of doubt on this line: Served eight years as a firefighter with the New York City Fire Department. [QU-0051].
+Link 52 | fact=QU-0052 | k=2 | running=4503599627370496 | The city hums below the third-floor window as the log reads: Serves on the advisory council of the Friends of Firefighters organization in New York. [QU-0052].
+Link 53 | fact=QU-0053 | k=2 | running=9007199254740992 | Follow the ink past midnight and you hit a verified line: Revived the historic Rubsam & Horrmann Brewing Company on Staten Island in August 2019. [QU-0053].
+Link 54 | fact=QU-0054 | k=2 | running=18014398509481984 | Add another brass weight to the scale: Documented as an enthusiast of comics, live concerts, and professional wrestling. [QU-0054].
+Link 55 | fact=QU-0055 | k=2 | running=36028797018963968 | Exhibit 55 lands on the blotter: Made his first documented feature film appearance in 1999 in Big Helium Dog. [QU-0055].
+Link 56 | fact=QU-0056 | k=2 | running=72057594037927936 | The Venetian blinds cast stripes over the record: Became the fourth member of The Tenderloins in 2006 following Mike Boccio's departure. [QU-0056].
+Link 57 | fact=QU-0057 | k=2 | running=144115188075855872 | The neon sign buzzes across the alley while the record holds: Launched his podcasting role on Tell 'Em Steve-Dave! in February 2010. [QU-0057].
+Link 58 | fact=QU-0058 | k=2 | running=288230376151711744 | Keep the pencil sharp; the register logs: Made his Impractical Jokers television series debut on December 15, 2011. [QU-0058].
+Link 59 | fact=QU-0059 | k=2 | running=576460752303423488 | No shadows hide this line in the public catalog: Starred in the troupe's first theatrical feature film Impractical Jokers: The Movie in February 2020. [QU-0059].
+Link 60 | fact=QU-0060 | k=2 | running=1152921504606846976 | Cross-checked under a bare bulb, entry 60 reads: Held his inaugural two-day comedy festival Q West: Comedy Escape in 2025. [QU-0060].
+
+DERIVATION:
+  n = 60
+  combine (C1: product of all k) = 1152921504606846976
+  target_year (T0) = 2026
+  anchor_year (A1) = 2011
+  Y = |2026 - 2011| = 15
+  Q* = combine * Y = 1152921504606846976 * 15 = 17293822569102704640
+
+Close the cover, kill the desk lamp, and let the integer speak for itself: the machine returns Q* = 17293822569102704640 as its formal proof for Quinn against Balanced Murranary.
+
+Selected: cell I1.W1.C1.A1 of 192, by rule "largest margin of Q*(Quinn) over the largest Q* of the three controls in the same cell; ties to lowest cell id" (see AUDIT.md).

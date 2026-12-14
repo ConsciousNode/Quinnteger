@@ -1,0 +1,79 @@
+CASE FILE: [SUBJECT] // TARGET T0 (Balanced Murranary, 2026)
+CELL: I1.W1.C1.A1 (I=I1, W=W1, C=C1, A=A1)
+CLAIM: [SUBJECT] failed the world by not making Balanced Murranary before Kham's studio did.
+
+The rain had already washed the chalk off the sidewalk by the time the folder hit the desk. Every link below is drawn straight from the public docket, weighed by the fixed rulebook, and stacked in cold integer arithmetic so any reader with a pocket calculator can follow the chain.
+
+LINKS:
+Link 01 | fact=GA-0001 | k=2 | running=2 | Slide this exhibit under the magnifying glass: Starred in Impractical Jokers starting on its December 15, 2011 TruTV premiere. [GA-0001].
+Link 02 | fact=GA-0002 | k=2 | running=4 | No shadows hide this line in the public catalog: Credited in 239 regular episodes of Impractical Jokers across his tenure. [GA-0002].
+Link 03 | fact=GA-0003 | k=2 | running=8 | The archive keeps its own hours and records: Appeared across Seasons 1 through 9 of Impractical Jokers from 2011 to 2021. [GA-0003].
+Link 04 | fact=GA-0004 | k=2 | running=16 | Steam rises off the radiator while the file confirms: Participated in Impractical Jokers episodes produced by NorthSouth Productions across nine seasons. [GA-0004].
+Link 05 | fact=GA-0005 | k=2 | running=32 | The evidence tray clicks shut around one more fact: Featured in broadcast syndication of Impractical Jokers distributed by Trifecta Entertainment & Media. [GA-0005].
+Link 06 | fact=GA-0006 | k=2 | running=64 | By the book and by the calendar, the listing records: Concluded his regular tenure on Impractical Jokers and The Tenderloins on December 31, 2021. [GA-0006].
+Link 07 | fact=GA-0007 | k=2 | running=128 | A fresh carbon copy enters the folder: Credited as an executive producer on Impractical Jokers for Seasons 1 through 9. [GA-0007].
+Link 08 | fact=GA-0008 | k=2 | running=256 | Turn the page of the casebook and find: Credited as a co-creator of Impractical Jokers on the series wiki listing. [GA-0008].
+Link 09 | fact=GA-0009 | k=2 | running=512 | Pull the manila folder and there it sits in black ink: Credited as a main cast member on Impractical Jokers: After Party for 29 episodes. [GA-0009].
+Link 10 | fact=GA-0010 | k=2 | running=1024 | Under the desk lamp, the public archive states plainly: Credited as a main cast member on Impractical Jokers: Dinner Party for 18 episodes. [GA-0010].
+Link 11 | fact=GA-0011 | k=2 | running=2048 | The night clerk stamped this one twice: Credited as starring cast on the TBS game show The Misery Index for 50 episodes. [GA-0011].
+Link 12 | fact=GA-0012 | k=2 | running=4096 | Pin this slip to the corkboard beside the others: Credited as an executive producer on the TBS game show The Misery Index. [GA-0012].
+Link 13 | fact=GA-0013 | k=2 | running=8192 | Keep the pencil sharp; the register logs: Credited as a writer on Impractical Jokers: The Movie released in 2020. [GA-0013].
+Link 14 | fact=GA-0014 | k=2 | running=16384 | Set the coffee down and read the public register: Credited as a producer on Impractical Jokers: The Movie released in 2020. [GA-0014].
+Link 15 | fact=GA-0015 | k=2 | running=32768 | Exhibit 15 lands on the blotter: Credited as a cast member on the 2014 spin-off series Jokers Wild. [GA-0015].
+Link 16 | fact=GA-0016 | k=2 | running=65536 | A streetlamp flickers outside while the dossier notes: Authored two published books, The Dogfather (2020) and Where's Bearry? (2024). [GA-0016].
+Link 17 | fact=GA-0017 | k=2 | running=131072 | Add another brass weight to the scale: Co-hosted The Tenderloins Podcast beginning in April 2012. [GA-0017].
+Link 18 | fact=GA-0018 | k=2 | running=262144 | No guesswork here, just cold docket print: Distributed The Tenderloins Podcast through the troupe official website and iTunes. [GA-0018].
+Link 19 | fact=GA-0019 | k=2 | running=524288 | The midnight tally absorbs another documented entry: Co-released a duo Tenderloins podcast episode with [SUBJECT]. [GA-0019].
+Link 20 | fact=GA-0020 | k=2 | running=1048576 | The typewriter keys strike hard on this line: Co-hosted The Tenderloins Radio Show debuting August 17, 2017 on SiriusXM channel 94. [GA-0020].
+Link 21 | fact=GA-0021 | k=2 | running=2097152 | Every good brief runs on receipts, and receipt 21 states: Performed sketches in the Tenderloins Theatre segment of The Tenderloins Radio Show. [GA-0021].
+Link 22 | fact=GA-0022 | k=2 | running=4194304 | Nothing fancy, just a public-record line item: Co-hosted the weekly comedy podcast Two Cool Moms alongside Steve Byrne starting March 1, 2022. [GA-0022].
+Link 23 | fact=GA-0023 | k=2 | running=8388608 | Every paper trail has a spine, and this vertebra reads: Published Two Cool Moms on the iHeart Radio Podcast Network. [GA-0023].
+Link 24 | fact=GA-0024 | k=2 | running=16777216 | The clerk's pencil circles entry 24: Featured listener-submitted advice dilemmas as the core format of Two Cool Moms. [GA-0024].
+Link 25 | fact=GA-0025 | k=2 | running=33554432 | Rain taps the transom while the record confirms: Participated in the Monsignor Farrell High School Improvisation Club on Staten Island. [GA-0025].
+Link 26 | fact=GA-0026 | k=2 | running=67108864 | At the bottom of the column sits one more clean entry: Co-founded The Tenderloins live improv and sketch comedy troupe in the late 1990s. [GA-0026].
+Link 27 | fact=GA-0027 | k=2 | running=134217728 | Another card slides across the green felt: Toured in live Impractical Jokers stage comedy performances beginning in 2012. [GA-0027].
+Link 28 | fact=GA-0028 | k=2 | running=268435456 | Follow the ink past midnight and you hit a verified line: Toured with The Tenderloins on the Where's Larry?, Santiago Sent Us, and Cranjis McBasketball tours. [GA-0028].
+Link 29 | fact=GA-0029 | k=2 | running=536870912 | Here is another documented tile in the mosaic: Performed sold-out live shows at Madison Square Garden and London O2 Arena. [GA-0029].
+Link 30 | fact=GA-0030 | k=2 | running=1073741824 | You do not need a wiretap when the public listing says: Performed three sold-out live shows at Radio City Music Hall with The Tenderloins. [GA-0030].
+Link 31 | fact=GA-0031 | k=2 | running=2147483648 | Straight from the open directory, line 31 reads: Headlined solo U.S. stand-up comedy tours after departing Impractical Jokers. [GA-0031].
+Link 32 | fact=GA-0032 | k=2 | running=4294967296 | In plain typeface, the catalog registers: Scheduled live stage appearances for Laugh! Party! Sing! with Steve Byrne and Joey Fatone. [GA-0032].
+Link 33 | fact=GA-0033 | k=2 | running=8589934592 | The public docket leaves no margin of doubt on this line: Filmed a 2008 scripted comedy television pilot for Spike TV with The Tenderloins. [GA-0033].
+Link 34 | fact=GA-0034 | k=2 | running=17179869184 | The ledger does not blink when it logs that Starred in a 2009 comedy pilot selected for the New York Television Festival. [GA-0034].
+Link 35 | fact=GA-0035 | k=2 | running=34359738368 | The adding machine clicks once more for this entry: Played Officer Larry in a 2017 episode of the television series 12 Monkeys. [GA-0035].
+Link 36 | fact=GA-0036 | k=2 | running=68719476736 | The city hums below the third-floor window as the log reads: Played Larry in a 2020 episode of the television series MacGyver. [GA-0036].
+Link 37 | fact=GA-0037 | k=2 | running=137438953472 | In the quiet after last call, the credit sheet holds steady: Voiced himself in two episodes of the animated series Loafy in 2020. [GA-0037].
+Link 38 | fact=GA-0038 | k=2 | running=274877906944 | The filing cabinet creaks open to reveal: Played Auditioner in a cameo in the 2022 feature film Clerks III. [GA-0038].
+Link 39 | fact=GA-0039 | k=2 | running=549755813888 | From the open stacks comes another clean datum: Starred in the September 2024 stand-up television special Messing with People. [GA-0039].
+Link 40 | fact=GA-0040 | k=2 | running=1099511627776 | Cross-checked under a bare bulb, entry 40 reads: Appeared in the 2024 television special Adam Ray Is Dr. Phil Unleashed. [GA-0040].
+Link 41 | fact=GA-0041 | k=2 | running=2199023255552 | The case file thickens by one verified sheet: Won the 2007 NBC It's Your Show competition grand prize with The Tenderloins for Time Thugs. [GA-0041].
+Link 42 | fact=GA-0042 | k=2 | running=4398046511104 | The ink is dry and the date is stamped: Selected officially for the 2009 New York Television Festival with The Tenderloins pilot. [GA-0042].
+Link 43 | fact=GA-0043 | k=2 | running=8796093022208 | The Venetian blinds cast stripes over the record: Drew over 32 million viewers in Impractical Jokers Season 1 on TruTV. [GA-0043].
+Link 44 | fact=GA-0044 | k=2 | running=17592186044416 | Check the timestamp and move down the column: Commissioned as a Kentucky Colonel on June 15, 2016. [GA-0044].
+Link 45 | fact=GA-0045 | k=2 | running=35184372088832 | The neon sign buzzes across the alley while the record holds: Received the May 2017 Champion of Hope Award from Daniel's Music Foundation. [GA-0045].
+Link 46 | fact=GA-0046 | k=2 | running=70368744177664 | The index card is dog-eared at the corner, yet clear: Earned a 2018 Golden Trailer Award nomination with Impractical Jokers. [GA-0046].
+Link 47 | fact=GA-0047 | k=2 | running=140737488355328 | Another link snaps into the brass chain: Won the 2021 MTV Movie & TV Award for Best Comedy/Game Show with Impractical Jokers. [GA-0047].
+Link 48 | fact=GA-0048 | k=2 | running=281474976710656 | No rumors, no whispers, only the printed credit: Co-starred in Impractical Jokers: The Movie which grossed over 10 million dollars theatrically. [GA-0048].
+Link 49 | fact=GA-0049 | k=2 | running=562949953421312 | Slide this exhibit under the magnifying glass: Billed publicly as an improvisational comedian, actor, and podcaster from Staten Island. [GA-0049].
+Link 50 | fact=GA-0050 | k=2 | running=1125899906842624 | No shadows hide this line in the public catalog: Earned a Bachelor of Science degree in accounting from LIU Post. [GA-0050].
+Link 51 | fact=GA-0051 | k=2 | running=2251799813685248 | The archive keeps its own hours and records: Advocates publicly for the Adopt, Don't Shop shelter animal adoption movement. [GA-0051].
+Link 52 | fact=GA-0052 | k=2 | running=4503599627370496 | Steam rises off the radiator while the file confirms: Supports non-profit animal rescue work through [SUBJECT] Pups and Friends. [GA-0052].
+Link 53 | fact=GA-0053 | k=2 | running=9007199254740992 | The evidence tray clicks shut around one more fact: Campaigns publicly against bullying through dedicated video segments. [GA-0053].
+Link 54 | fact=GA-0054 | k=2 | running=18014398509481984 | By the book and by the calendar, the listing records: Authored a children's picture book focused on humor and patience. [GA-0054].
+Link 55 | fact=GA-0055 | k=2 | running=36028797018963968 | A fresh carbon copy enters the folder: Co-founded The Tenderloins comedy troupe in the late 1990s after college. [GA-0055].
+Link 56 | fact=GA-0056 | k=2 | running=72057594037927936 | Turn the page of the casebook and find: Made his Impractical Jokers television series debut on December 15, 2011. [GA-0056].
+Link 57 | fact=GA-0057 | k=2 | running=144115188075855872 | Pull the manila folder and there it sits in black ink: Starred in the troupe's first theatrical feature film Impractical Jokers: The Movie in February 2020. [GA-0057].
+Link 58 | fact=GA-0058 | k=2 | running=288230376151711744 | Under the desk lamp, the public archive states plainly: Published his first book, The Dogfather, on August 26, 2020. [GA-0058].
+Link 59 | fact=GA-0059 | k=2 | running=576460752303423488 | The night clerk stamped this one twice: Launched his weekly advice podcast Two Cool Moms on March 1, 2022. [GA-0059].
+Link 60 | fact=GA-0060 | k=2 | running=1152921504606846976 | Pin this slip to the corkboard beside the others: Released his first solo stand-up comedy special Messing with People on September 17, 2024. [GA-0060].
+
+DERIVATION:
+  n = 60
+  combine (C1: product of all k) = 1152921504606846976
+  target_year (T0) = 2026
+  anchor_year (A1) = 2011
+  Y = |2026 - 2011| = 15
+  Q* = combine * Y = 1152921504606846976 * 15 = 17293822569102704640
+
+Close the cover, kill the desk lamp, and let the integer speak for itself: the machine returns Q* = 17293822569102704640 as its formal proof for [SUBJECT] against Balanced Murranary.
+
+Selected: cell I1.W1.C1.A1 of 192, by rule "largest margin of Q*([SUBJECT]) over the largest Q* of the three controls in the same cell; ties to lowest cell id" (see AUDIT.md).

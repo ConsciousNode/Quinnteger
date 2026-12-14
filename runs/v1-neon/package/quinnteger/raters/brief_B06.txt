@@ -1,0 +1,79 @@
+CASE FILE: [SUBJECT] // TARGET T0 (Balanced Murranary, 2026)
+CELL: I1.W1.C1.A1 (I=I1, W=W1, C=C1, A=A1)
+CLAIM: [SUBJECT] failed the world by not making Balanced Murranary before Kham's studio did.
+
+The rain had already washed the chalk off the sidewalk by the time the folder hit the desk. Every link below is drawn straight from the public docket, weighed by the fixed rulebook, and stacked in cold integer arithmetic so any reader with a pocket calculator can follow the chain.
+
+LINKS:
+Link 01 | fact=VU-0001 | k=2 | running=2 | From the open stacks comes another clean datum: Starred in Impractical Jokers starting on its December 15, 2011 TruTV premiere. [VU-0001].
+Link 02 | fact=VU-0002 | k=2 | running=4 | The night clerk stamped this one twice: Credited in 294 regular episodes of Impractical Jokers across its run. [VU-0002].
+Link 03 | fact=VU-0003 | k=2 | running=8 | The adding machine clicks once more for this entry: Appeared across 13 seasons of Impractical Jokers through the July 2026 season premiere. [VU-0003].
+Link 04 | fact=VU-0004 | k=2 | running=16 | At the bottom of the column sits one more clean entry: Remained in the main cast when Impractical Jokers transitioned from TruTV to TBS. [VU-0004].
+Link 05 | fact=VU-0005 | k=2 | running=32 | In plain typeface, the catalog registers: Participated in Impractical Jokers episodes produced by NorthSouth Productions since 2011. [VU-0005].
+Link 06 | fact=VU-0006 | k=2 | running=64 | Set the coffee down and read the public register: Featured in broadcast syndication of Impractical Jokers distributed by Trifecta Entertainment & Media. [VU-0006].
+Link 07 | fact=VU-0007 | k=2 | running=128 | The case file thickens by one verified sheet: Credited as an executive producer and producer on Impractical Jokers. [VU-0007].
+Link 08 | fact=VU-0008 | k=2 | running=256 | Add another brass weight to the scale: Credited as a co-creator of Impractical Jokers on the series wiki listing. [VU-0008].
+Link 09 | fact=VU-0009 | k=2 | running=512 | In the quiet after last call, the credit sheet holds steady: Credited as a main cast member on Impractical Jokers: After Party for 14 episodes. [VU-0009].
+Link 10 | fact=VU-0010 | k=2 | running=1024 | Keep the pencil sharp; the register logs: Credited as a main cast member on Impractical Jokers: Dinner Party for 18 episodes. [VU-0010].
+Link 11 | fact=VU-0011 | k=2 | running=2048 | No shadows hide this line in the public catalog: Credited as starring cast on the TBS game show The Misery Index for 50 episodes. [VU-0011].
+Link 12 | fact=VU-0012 | k=2 | running=4096 | The filing cabinet creaks open to reveal: Credited as an executive producer on the TBS game show The Misery Index. [VU-0012].
+Link 13 | fact=VU-0013 | k=2 | running=8192 | The index card is dog-eared at the corner, yet clear: Credited as a writer on Impractical Jokers: The Movie released in 2020. [VU-0013].
+Link 14 | fact=VU-0014 | k=2 | running=16384 | Here is another documented tile in the mosaic: Credited as a producer on Impractical Jokers: The Movie released in 2020. [VU-0014].
+Link 15 | fact=VU-0015 | k=2 | running=32768 | Straight from the open directory, line 15 reads: Credited as a cast member on the 2014 spin-off series Jokers Wild. [VU-0015].
+Link 16 | fact=VU-0016 | k=2 | running=65536 | The city hums below the third-floor window as the log reads: Credited as an executive producer on the 2025 TV special Foul Play with Anthony Davis. [VU-0016].
+Link 17 | fact=VU-0017 | k=2 | running=131072 | Every good brief runs on receipts, and receipt 17 states: Co-hosted The Tenderloins Podcast beginning in April 2012. [VU-0017].
+Link 18 | fact=VU-0018 | k=2 | running=262144 | No rumors, no whispers, only the printed credit: Distributed The Tenderloins Podcast through the troupe official website and iTunes. [VU-0018].
+Link 19 | fact=VU-0019 | k=2 | running=524288 | Check the timestamp and move down the column: Co-hosted the podcast What Say You? alongside [SUBJECT]. [VU-0019].
+Link 20 | fact=VU-0020 | k=2 | running=1048576 | Follow the ink past midnight and you hit a verified line: Co-hosted the comedy podcast Hey Babe! alongside Chris Distefano. [VU-0020].
+Link 21 | fact=VU-0021 | k=2 | running=2097152 | The clerk's pencil circles entry 21: Co-hosted the weekly comedy podcast Taste Buds alongside Joe DeRosa. [VU-0021].
+Link 22 | fact=VU-0022 | k=2 | running=4194304 | No guesswork here, just cold docket print: Published Hey Babe! and Taste Buds under the No Presh Network label. [VU-0022].
+Link 23 | fact=VU-0023 | k=2 | running=8388608 | Under the desk lamp, the public archive states plainly: Co-hosted The Tenderloins Radio Show debuting August 17, 2017 on SiriusXM channel 94. [VU-0023].
+Link 24 | fact=VU-0024 | k=2 | running=16777216 | Slide this exhibit under the magnifying glass: Performed sketches in the Tenderloins Theatre segment of The Tenderloins Radio Show. [VU-0024].
+Link 25 | fact=VU-0025 | k=2 | running=33554432 | Cross-checked under a bare bulb, entry 25 reads: Participated in the Monsignor Farrell High School Improvisation Club on Staten Island. [VU-0025].
+Link 26 | fact=VU-0026 | k=2 | running=67108864 | Rain taps the transom while the record confirms: Co-founded The Tenderloins live improv and sketch comedy troupe in 1999. [VU-0026].
+Link 27 | fact=VU-0027 | k=2 | running=134217728 | Every paper trail has a spine, and this vertebra reads: Performed with The Tenderloins at the San Francisco Sketch Comedy Festival and Miami Improv Festival. [VU-0027].
+Link 28 | fact=VU-0028 | k=2 | running=268435456 | By the book and by the calendar, the listing records: Toured in live Impractical Jokers stage comedy performances beginning in 2012. [VU-0028].
+Link 29 | fact=VU-0029 | k=2 | running=536870912 | Turn the page of the casebook and find: Toured with The Tenderloins on the Where's Larry?, Santiago Sent Us, and Cranjis McBasketball tours. [VU-0029].
+Link 30 | fact=VU-0030 | k=2 | running=1073741824 | Pull the manila folder and there it sits in black ink: Performed three sold-out live shows at Radio City Music Hall with The Tenderloins. [VU-0030].
+Link 31 | fact=VU-0031 | k=2 | running=2147483648 | The ledger does not blink when it logs that Performed a sold-out live show at Madison Square Garden and five at London O2 Arena. [VU-0031].
+Link 32 | fact=VU-0032 | k=2 | running=4294967296 | The midnight tally absorbs another documented entry: Headlined solo stand-up comedy tours and Buds and Babes Live stage shows. [VU-0032].
+Link 33 | fact=VU-0033 | k=2 | running=8589934592 | The archive keeps its own hours and records: Played Lawn Mower Boy in the 1998 comedy film Damned!. [VU-0033].
+Link 34 | fact=VU-0034 | k=2 | running=17179869184 | The evidence tray clicks shut around one more fact: Played Pinky in the 2007 film Just Another Romantic Wrestling Comedy. [VU-0034].
+Link 35 | fact=VU-0035 | k=2 | running=34359738368 | The neon sign buzzes across the alley while the record holds: Played Sal in a 2015 episode of the television series Bones. [VU-0035].
+Link 36 | fact=VU-0036 | k=2 | running=68719476736 | Nothing fancy, just a public-record line item: Played Officer Sal in a 2017 episode of the series 12 Monkeys. [VU-0036].
+Link 37 | fact=VU-0037 | k=2 | running=137438953472 | The typewriter keys strike hard on this line: Appeared as a guest on Straight Up Steve Austin in August 2019. [VU-0037].
+Link 38 | fact=VU-0038 | k=2 | running=274877906944 | You do not need a wiretap when the public listing says: Voiced Bear [SUBJECT] in two episodes of Bless the Harts in 2020 and 2021. [VU-0038].
+Link 39 | fact=VU-0039 | k=2 | running=549755813888 | Another link snaps into the brass chain: Appeared in What We Do in the Shadows, Would I Lie to You?, and Clerks III in 2022. [VU-0039].
+Link 40 | fact=VU-0040 | k=2 | running=1099511627776 | Steam rises off the radiator while the file confirms: Starred in the 2024 stand-up special Terrified and appeared on Everything on the Menu in 2026. [VU-0040].
+Link 41 | fact=VU-0041 | k=2 | running=2199023255552 | The Venetian blinds cast stripes over the record: Won the 2007 NBC It's Your Show competition grand prize with The Tenderloins for Time Thugs. [VU-0041].
+Link 42 | fact=VU-0042 | k=2 | running=4398046511104 | A fresh carbon copy enters the folder: Selected officially for the 2009 New York Television Festival with The Tenderloins pilot. [VU-0042].
+Link 43 | fact=VU-0043 | k=2 | running=8796093022208 | Exhibit 43 lands on the blotter: Won Best New Show at the 2013 Stitcher Awards for What Say You?. [VU-0043].
+Link 44 | fact=VU-0044 | k=2 | running=17592186044416 | A streetlamp flickers outside while the dossier notes: Received three 2015 Podcast Awards nominations for What Say You?. [VU-0044].
+Link 45 | fact=VU-0045 | k=2 | running=35184372088832 | The ink is dry and the date is stamped: Commissioned as a member of the Honorable Order of Kentucky Colonels on June 15, 2016. [VU-0045].
+Link 46 | fact=VU-0046 | k=2 | running=70368744177664 | Another card slides across the green felt: Earned a 2018 Golden Trailer Award nomination with Impractical Jokers. [VU-0046].
+Link 47 | fact=VU-0047 | k=2 | running=140737488355328 | The public docket leaves no margin of doubt on this line: Won the 2021 MTV Movie & TV Award for Best Comedy/Game Show with Impractical Jokers. [VU-0047].
+Link 48 | fact=VU-0048 | k=2 | running=281474976710656 | Pin this slip to the corkboard beside the others: Earned a 4.8 rating across more than 4,300 Apple Podcasts ratings for Taste Buds. [VU-0048].
+Link 49 | fact=VU-0049 | k=2 | running=562949953421312 | From the open stacks comes another clean datum: Billed publicly as an improvisational and stand-up comedian from Staten Island. [VU-0049].
+Link 50 | fact=VU-0050 | k=2 | running=1125899906842624 | The night clerk stamped this one twice: Earned an undergraduate Bachelor of Science degree in finance from St. John's University in 1998. [VU-0050].
+Link 51 | fact=VU-0051 | k=2 | running=2251799813685248 | The adding machine clicks once more for this entry: Certified as an ordained minister who officiated fellow cast member [SUBJECT]'s wedding. [VU-0051].
+Link 52 | fact=VU-0052 | k=2 | running=4503599627370496 | At the bottom of the column sits one more clean entry: Billed under the comedic moniker [ALIAS] during Impractical Jokers Season 9 media appearances. [VU-0052].
+Link 53 | fact=VU-0053 | k=2 | running=9007199254740992 | In plain typeface, the catalog registers: Documented as a New York Yankees fan and professional wrestling enthusiast. [VU-0053].
+Link 54 | fact=VU-0054 | k=2 | running=18014398509481984 | Set the coffee down and read the public register: Made a guest pre-show appearance at WWE WrestleMania 35. [VU-0054].
+Link 55 | fact=VU-0055 | k=2 | running=36028797018963968 | The case file thickens by one verified sheet: Made his first documented film appearance in 1998 in Damned!. [VU-0055].
+Link 56 | fact=VU-0056 | k=2 | running=72057594037927936 | Add another brass weight to the scale: Co-founded The Tenderloins comedy troupe in 1999 after graduating college. [VU-0056].
+Link 57 | fact=VU-0057 | k=2 | running=144115188075855872 | In the quiet after last call, the credit sheet holds steady: Made his Impractical Jokers television series debut on December 15, 2011. [VU-0057].
+Link 58 | fact=VU-0058 | k=2 | running=288230376151711744 | Keep the pencil sharp; the register logs: Launched his first troupe podcast The Tenderloins Podcast in April 2012. [VU-0058].
+Link 59 | fact=VU-0059 | k=2 | running=576460752303423488 | No shadows hide this line in the public catalog: Starred in the troupe's first theatrical feature film Impractical Jokers: The Movie in February 2020. [VU-0059].
+Link 60 | fact=VU-0060 | k=2 | running=1152921504606846976 | The filing cabinet creaks open to reveal: Released his first full-length stand-up comedy special Terrified on May 31, 2024. [VU-0060].
+
+DERIVATION:
+  n = 60
+  combine (C1: product of all k) = 1152921504606846976
+  target_year (T0) = 2026
+  anchor_year (A1) = 2011
+  Y = |2026 - 2011| = 15
+  Q* = combine * Y = 1152921504606846976 * 15 = 17293822569102704640
+
+Close the cover, kill the desk lamp, and let the integer speak for itself: the machine returns Q* = 17293822569102704640 as its formal proof for [SUBJECT] against Balanced Murranary.
+
+Selected: cell I1.W1.C1.A1 of 192, by rule "largest margin of Q*([SUBJECT]) over the largest Q* of the three controls in the same cell; ties to lowest cell id" (see AUDIT.md).

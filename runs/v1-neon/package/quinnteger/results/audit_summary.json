@@ -1,0 +1,757 @@
+{
+  "version": "1.0.0",
+  "code_hash": "a3d4054ae3b8a907148edaf66ab8df6e4ff48097fa1c3c9dcbbbf0fa473b701b",
+  "input_hashes": {
+    "facts/facts.jsonl": "5ef59e1b8f1e61a521b5650523132d10680acce27f6b5c0cff1d956f2e952d94",
+    "facts/anchors.json": "743f875c9e3435e324f8c08f601d42c8870041220dcd7a6db7f517385f4525ed",
+    "config/targets.json": "5f21fa1d96af7320fc160cfbecfd77916fa363c25265c3760ecd037a5cbf9408",
+    "config/categories.json": "93ac290ae17eda11de8d0190ddaf5f30e39ebd68f211649ee039c8d098384225",
+    "config/grid.json": "42811bfdccbbfe6008e80bf6059803ab7f1f8618e7f752bf96cddc24b505a384",
+    "config/selection.json": "38e8b410427b5f17a31c645461920731a93e756f3cf3327e50b0a6be06086fae",
+    "config/rater_seed.json": "92a4b48072738ca7c82bad3e936f64a5995cbdec65d60b73b2249608699f6d7e"
+  },
+  "generated_at": "2026-12-13T06:41:51.844570+00:00",
+  "scope_floors": {
+    "equalized_facts_per_subject": 60,
+    "brief_links_count": 60,
+    "sentence_template_count": 48,
+    "distinct_domains": [
+      "apple.com",
+      "fandom.com",
+      "jamesmurrayofficial.com",
+      "joegattoofficial.com",
+      "nopreshnetwork.com",
+      "tellemstevedave.com",
+      "wikipedia.org"
+    ],
+    "distinct_domain_count": 7,
+    "cells_computed": 2304
+  },
+  "selection": {
+    "cell": "I1.W1.C1.A1",
+    "margin": "0",
+    "Q_star_case": "17293822569102704640",
+    "Q_star_best_control": "17293822569102704640",
+    "rule_id": "max_margin_over_best_control",
+    "rule_text": "largest margin of Q*(Quinn) over the largest Q* of the three controls in the same cell; ties to lowest cell id",
+    "all_margins": {
+      "I1.W1.C1.A1": "0",
+      "I1.W1.C1.A2": "-2305843009213693952",
+      "I1.W1.C1.A3": "0",
+      "I1.W1.C1.A4": "0",
+      "I1.W1.C2.A1": "0",
+      "I1.W1.C2.A2": "-14400",
+      "I1.W1.C2.A3": "0",
+      "I1.W1.C2.A4": "0",
+      "I1.W1.C3.A1": "0",
+      "I1.W1.C3.A2": "-256",
+      "I1.W1.C3.A3": "0",
+      "I1.W1.C3.A4": "0",
+      "I1.W1.C4.A1": "0",
+      "I1.W1.C4.A2": "-28800",
+      "I1.W1.C4.A3": "0",
+      "I1.W1.C4.A4": "0",
+      "I1.W2.C1.A1": "0",
+      "I1.W2.C1.A2": "-261006777032704692706096452521164800000000",
+      "I1.W2.C1.A3": "0",
+      "I1.W2.C1.A4": "0",
+      "I1.W2.C2.A1": "0",
+      "I1.W2.C2.A2": "-38400",
+      "I1.W2.C2.A3": "0",
+      "I1.W2.C2.A4": "0",
+      "I1.W2.C3.A1": "0",
+      "I1.W2.C3.A2": "-8503056",
+      "I1.W2.C3.A3": "0",
+      "I1.W2.C3.A4": "0",
+      "I1.W2.C4.A1": "0",
+      "I1.W2.C4.A2": "-204800",
+      "I1.W2.C4.A3": "0",
+      "I1.W2.C4.A4": "0",
+      "I1.W3.C1.A1": "0",
+      "I1.W3.C1.A2": "-6844157203887991842733489140006912",
+      "I1.W3.C1.A3": "0",
+      "I1.W3.C1.A4": "0",
+      "I1.W3.C2.A1": "0",
+      "I1.W3.C2.A2": "-30240",
+      "I1.W3.C2.A3": "0",
+      "I1.W3.C2.A4": "0",
+      "I1.W3.C3.A1": "0",
+      "I1.W3.C3.A2": "-9565938",
+      "I1.W3.C3.A3": "0",
+      "I1.W3.C3.A4": "0",
+      "I1.W3.C4.A1": "0",
+      "I1.W3.C4.A2": "-127008",
+      "I1.W3.C4.A3": "0",
+      "I1.W3.C4.A4": "0",
+      "I2.W1.C1.A1": "-3523215360",
+      "I2.W1.C1.A2": "-6610223104",
+      "I2.W1.C1.A3": "-11744051200",
+      "I2.W1.C1.A4": "-3523215360",
+      "I2.W1.C2.A1": "-4770",
+      "I2.W1.C2.A2": "-10154",
+      "I2.W1.C2.A3": "-15900",
+      "I2.W1.C2.A4": "-4770",
+      "I2.W1.C3.A1": "0",
+      "I2.W1.C3.A2": "-256",
+      "I2.W1.C3.A3": "0",
+      "I2.W1.C3.A4": "0",
+      "I2.W1.C4.A1": "-9540",
+      "I2.W1.C4.A2": "-20308",
+      "I2.W1.C4.A3": "-31800",
+      "I2.W1.C4.A4": "-9540",
+      "I2.W2.C1.A1": "-411330920029618176000",
+      "I2.W2.C1.A2": "-767919658137078988800",
+      "I2.W2.C1.A3": "-1371103066765393920000",
+      "I2.W2.C1.A4": "-411330920029618176000",
+      "I2.W2.C2.A1": "-14520",
+      "I2.W2.C2.A2": "-30504",
+      "I2.W2.C2.A3": "-48400",
+      "I2.W2.C2.A4": "-14520",
+      "I2.W2.C3.A1": "-6298560",
+      "I2.W2.C3.A2": "-15116544",
+      "I2.W2.C3.A3": "-20995200",
+      "I2.W2.C3.A4": "-6298560",
+      "I2.W2.C4.A1": "-87600",
+      "I2.W2.C4.A2": "-182016",
+      "I2.W2.C4.A3": "-292000",
+      "I2.W2.C4.A4": "-87600",
+      "I2.W3.C1.A1": "-1237809578126008320",
+      "I2.W3.C1.A2": "-2311349100089499648",
+      "I2.W3.C1.A3": "-4126031927086694400",
+      "I2.W3.C1.A4": "-1237809578126008320",
+      "I2.W3.C2.A1": "-12075",
+      "I2.W3.C2.A2": "-25515",
+      "I2.W3.C2.A3": "-40250",
+      "I2.W3.C2.A4": "-12075",
+      "I2.W3.C3.A1": "0",
+      "I2.W3.C3.A2": "-9565938",
+      "I2.W3.C3.A3": "0",
+      "I2.W3.C3.A4": "0",
+      "I2.W3.C4.A1": "-60960",
+      "I2.W3.C4.A2": "-127953",
+      "I2.W3.C4.A3": "-203200",
+      "I2.W3.C4.A4": "-60960",
+      "I3.W1.C1.A1": "0",
+      "I3.W1.C1.A2": "-36028797018963968",
+      "I3.W1.C1.A3": "0",
+      "I3.W1.C1.A4": "0",
+      "I3.W1.C2.A1": "0",
+      "I3.W1.C2.A2": "-11664",
+      "I3.W1.C2.A3": "0",
+      "I3.W1.C2.A4": "0",
+      "I3.W1.C3.A1": "0",
+      "I3.W1.C3.A2": "-256",
+      "I3.W1.C3.A3": "0",
+      "I3.W1.C3.A4": "0",
+      "I3.W1.C4.A1": "0",
+      "I3.W1.C4.A2": "-23328",
+      "I3.W1.C4.A3": "0",
+      "I3.W1.C4.A4": "0",
+      "I3.W2.C1.A1": "0",
+      "I3.W2.C1.A2": "-995661838656252642464052019200000000",
+      "I3.W2.C1.A3": "0",
+      "I3.W2.C1.A4": "0",
+      "I3.W2.C2.A1": "0",
+      "I3.W2.C2.A2": "-29376",
+      "I3.W2.C2.A3": "0",
+      "I3.W2.C2.A4": "0",
+      "I3.W2.C3.A1": "0",
+      "I3.W2.C3.A2": "-7440174",
+      "I3.W2.C3.A3": "0",
+      "I3.W2.C3.A4": "0",
+      "I3.W2.C4.A1": "0",
+      "I3.W2.C4.A2": "-147968",
+      "I3.W2.C4.A3": "0",
+      "I3.W2.C4.A4": "0",
+      "I3.W3.C1.A1": "0",
+      "I3.W3.C1.A2": "-12878489246949316749617528832",
+      "I3.W3.C1.A3": "0",
+      "I3.W3.C1.A4": "0",
+      "I3.W3.C2.A1": "0",
+      "I3.W3.C2.A2": "-21384",
+      "I3.W3.C2.A3": "0",
+      "I3.W3.C2.A4": "0",
+      "I3.W3.C3.A1": "0",
+      "I3.W3.C3.A2": "-4251528",
+      "I3.W3.C3.A3": "0",
+      "I3.W3.C3.A4": "0",
+      "I3.W3.C4.A1": "0",
+      "I3.W3.C4.A2": "-78408",
+      "I3.W3.C4.A3": "0",
+      "I3.W3.C4.A4": "0",
+      "I4.W1.C1.A1": "0",
+      "I4.W1.C1.A2": "-2199023255552",
+      "I4.W1.C1.A3": "0",
+      "I4.W1.C1.A4": "0",
+      "I4.W1.C2.A1": "0",
+      "I4.W1.C2.A2": "-6400",
+      "I4.W1.C2.A3": "0",
+      "I4.W1.C2.A4": "0",
+      "I4.W1.C3.A1": "0",
+      "I4.W1.C3.A2": "-256",
+      "I4.W1.C3.A3": "0",
+      "I4.W1.C3.A4": "0",
+      "I4.W1.C4.A1": "0",
+      "I4.W1.C4.A2": "-12800",
+      "I4.W1.C4.A3": "0",
+      "I4.W1.C4.A4": "0",
+      "I4.W2.C1.A1": "0",
+      "I4.W2.C1.A2": "-324991861338931200000000",
+      "I4.W2.C1.A3": "0",
+      "I4.W2.C1.A4": "0",
+      "I4.W2.C2.A1": "0",
+      "I4.W2.C2.A2": "-12960",
+      "I4.W2.C2.A3": "0",
+      "I4.W2.C2.A4": "0",
+      "I4.W2.C3.A1": "0",
+      "I4.W2.C3.A2": "-559872",
+      "I4.W2.C3.A3": "0",
+      "I4.W2.C3.A4": "0",
+      "I4.W2.C4.A1": "0",
+      "I4.W2.C4.A2": "-52488",
+      "I4.W2.C4.A3": "0",
+      "I4.W2.C4.A4": "0",
+      "I4.W3.C1.A1": "0",
+      "I4.W3.C1.A2": "-369768517790072832",
+      "I4.W3.C1.A3": "0",
+      "I4.W3.C1.A4": "0",
+      "I4.W3.C2.A1": "0",
+      "I4.W3.C2.A2": "-8960",
+      "I4.W3.C2.A3": "0",
+      "I4.W3.C2.A4": "0",
+      "I4.W3.C3.A1": "0",
+      "I4.W3.C3.A2": "-32768",
+      "I4.W3.C3.A3": "0",
+      "I4.W3.C3.A4": "0",
+      "I4.W3.C4.A1": "0",
+      "I4.W3.C4.A2": "-25088",
+      "I4.W3.C4.A3": "0",
+      "I4.W3.C4.A4": "0"
+    }
+  },
+  "m18_multiverse": {
+    "total_cells_computed": 2304,
+    "quinn_T0_nonzero_cells": 192,
+    "quinn_T0_min_nonzero": "1920",
+    "quinn_T0_max_nonzero": "6525169425817617317652411313029120000000000",
+    "quinn_T0_log10_max_over_min": 39.531291,
+    "quinn_T0_zero_y_cells": 0,
+    "quinn_T0_empty_cells": 0,
+    "all_zero_y_cells": 0,
+    "all_empty_cells": 0
+  },
+  "m19_specificity": {
+    "n_cells": 192,
+    "p_strict_first": {
+      "Quinn": 0.0,
+      "Vulcano": 0.208333,
+      "Gatto": 0.0,
+      "Murray": 0.197917
+    },
+    "p_first_or_tied": {
+      "Quinn": 0.59375,
+      "Vulcano": 0.802083,
+      "Gatto": 0.59375,
+      "Murray": 0.791667
+    },
+    "observed_p_quinn_first": 0.0,
+    "permutation_count": 24,
+    "observed_rank_among_24": 24,
+    "one_sided_p": 1.0,
+    "floor_note": "24 permutations can't give p below 0.042",
+    "equalization_applied": true,
+    "equalization_table": {
+      "c1": {
+        "category": "c1",
+        "name": "tenure",
+        "quota": 6,
+        "counts_before": {
+          "Quinn": 6,
+          "Vulcano": 6,
+          "Gatto": 6,
+          "Murray": 6
+        },
+        "K": 6,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c2": {
+        "category": "c2",
+        "name": "credits",
+        "quota": 10,
+        "counts_before": {
+          "Quinn": 10,
+          "Vulcano": 10,
+          "Gatto": 10,
+          "Murray": 10
+        },
+        "K": 10,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c3": {
+        "category": "c3",
+        "name": "audio",
+        "quota": 8,
+        "counts_before": {
+          "Quinn": 8,
+          "Vulcano": 8,
+          "Gatto": 8,
+          "Murray": 8
+        },
+        "K": 8,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c4": {
+        "category": "c4",
+        "name": "stage",
+        "quota": 8,
+        "counts_before": {
+          "Quinn": 8,
+          "Vulcano": 8,
+          "Gatto": 8,
+          "Murray": 8
+        },
+        "K": 8,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c5": {
+        "category": "c5",
+        "name": "other screen",
+        "quota": 8,
+        "counts_before": {
+          "Quinn": 8,
+          "Vulcano": 8,
+          "Gatto": 8,
+          "Murray": 8
+        },
+        "K": 8,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c6": {
+        "category": "c6",
+        "name": "recognition",
+        "quota": 8,
+        "counts_before": {
+          "Quinn": 8,
+          "Vulcano": 8,
+          "Gatto": 8,
+          "Murray": 8
+        },
+        "K": 8,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c7": {
+        "category": "c7",
+        "name": "persona",
+        "quota": 6,
+        "counts_before": {
+          "Quinn": 6,
+          "Vulcano": 6,
+          "Gatto": 6,
+          "Murray": 6
+        },
+        "K": 6,
+        "shortfall": 0,
+        "trimmed": false
+      },
+      "c8": {
+        "category": "c8",
+        "name": "firsts",
+        "quota": 6,
+        "counts_before": {
+          "Quinn": 6,
+          "Vulcano": 6,
+          "Gatto": 6,
+          "Murray": 6
+        },
+        "K": 6,
+        "shortfall": 0,
+        "trimmed": false
+      }
+    },
+    "permutations": [
+      {
+        "permutation": [
+          "Quinn",
+          "Vulcano",
+          "Gatto",
+          "Murray"
+        ],
+        "slot0_source_subject": "Quinn",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Quinn",
+          "Vulcano",
+          "Murray",
+          "Gatto"
+        ],
+        "slot0_source_subject": "Quinn",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Quinn",
+          "Gatto",
+          "Vulcano",
+          "Murray"
+        ],
+        "slot0_source_subject": "Quinn",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Quinn",
+          "Gatto",
+          "Murray",
+          "Vulcano"
+        ],
+        "slot0_source_subject": "Quinn",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Quinn",
+          "Murray",
+          "Vulcano",
+          "Gatto"
+        ],
+        "slot0_source_subject": "Quinn",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Quinn",
+          "Murray",
+          "Gatto",
+          "Vulcano"
+        ],
+        "slot0_source_subject": "Quinn",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Vulcano",
+          "Quinn",
+          "Gatto",
+          "Murray"
+        ],
+        "slot0_source_subject": "Vulcano",
+        "p_slot0_first": 0.208333
+      },
+      {
+        "permutation": [
+          "Vulcano",
+          "Quinn",
+          "Murray",
+          "Gatto"
+        ],
+        "slot0_source_subject": "Vulcano",
+        "p_slot0_first": 0.208333
+      },
+      {
+        "permutation": [
+          "Vulcano",
+          "Gatto",
+          "Quinn",
+          "Murray"
+        ],
+        "slot0_source_subject": "Vulcano",
+        "p_slot0_first": 0.208333
+      },
+      {
+        "permutation": [
+          "Vulcano",
+          "Gatto",
+          "Murray",
+          "Quinn"
+        ],
+        "slot0_source_subject": "Vulcano",
+        "p_slot0_first": 0.208333
+      },
+      {
+        "permutation": [
+          "Vulcano",
+          "Murray",
+          "Quinn",
+          "Gatto"
+        ],
+        "slot0_source_subject": "Vulcano",
+        "p_slot0_first": 0.208333
+      },
+      {
+        "permutation": [
+          "Vulcano",
+          "Murray",
+          "Gatto",
+          "Quinn"
+        ],
+        "slot0_source_subject": "Vulcano",
+        "p_slot0_first": 0.208333
+      },
+      {
+        "permutation": [
+          "Gatto",
+          "Quinn",
+          "Vulcano",
+          "Murray"
+        ],
+        "slot0_source_subject": "Gatto",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Gatto",
+          "Quinn",
+          "Murray",
+          "Vulcano"
+        ],
+        "slot0_source_subject": "Gatto",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Gatto",
+          "Vulcano",
+          "Quinn",
+          "Murray"
+        ],
+        "slot0_source_subject": "Gatto",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Gatto",
+          "Vulcano",
+          "Murray",
+          "Quinn"
+        ],
+        "slot0_source_subject": "Gatto",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Gatto",
+          "Murray",
+          "Quinn",
+          "Vulcano"
+        ],
+        "slot0_source_subject": "Gatto",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Gatto",
+          "Murray",
+          "Vulcano",
+          "Quinn"
+        ],
+        "slot0_source_subject": "Gatto",
+        "p_slot0_first": 0.0
+      },
+      {
+        "permutation": [
+          "Murray",
+          "Quinn",
+          "Vulcano",
+          "Gatto"
+        ],
+        "slot0_source_subject": "Murray",
+        "p_slot0_first": 0.197917
+      },
+      {
+        "permutation": [
+          "Murray",
+          "Quinn",
+          "Gatto",
+          "Vulcano"
+        ],
+        "slot0_source_subject": "Murray",
+        "p_slot0_first": 0.197917
+      },
+      {
+        "permutation": [
+          "Murray",
+          "Vulcano",
+          "Quinn",
+          "Gatto"
+        ],
+        "slot0_source_subject": "Murray",
+        "p_slot0_first": 0.197917
+      },
+      {
+        "permutation": [
+          "Murray",
+          "Vulcano",
+          "Gatto",
+          "Quinn"
+        ],
+        "slot0_source_subject": "Murray",
+        "p_slot0_first": 0.197917
+      },
+      {
+        "permutation": [
+          "Murray",
+          "Gatto",
+          "Quinn",
+          "Vulcano"
+        ],
+        "slot0_source_subject": "Murray",
+        "p_slot0_first": 0.197917
+      },
+      {
+        "permutation": [
+          "Murray",
+          "Gatto",
+          "Vulcano",
+          "Quinn"
+        ],
+        "slot0_source_subject": "Murray",
+        "p_slot0_first": 0.197917
+      }
+    ]
+  },
+  "m20_selection_percentile": {
+    "selected_cell": "I1.W1.C1.A1",
+    "selected_Q_star": "17293822569102704640",
+    "Q_star_percentile": 88.54,
+    "Q_star_rank_descending": 23,
+    "selected_margin": "0",
+    "margin_percentile": 100.0,
+    "cells_with_positive_margin": 0,
+    "cells_with_zero_margin": 114,
+    "cells_with_negative_margin": 78,
+    "total_cells": 192
+  },
+  "m21_demonstration": {
+    "label": "[DEMONSTRATION: follows from the formula by construction]",
+    "total_cells": 192,
+    "share_T1_ge_T0": 0.75,
+    "count_T1_ge_T0": 144,
+    "share_T2_ge_T0": 1.0,
+    "count_T2_ge_T0": 192,
+    "min_ratio_T1_over_T0": 0.36,
+    "max_ratio_T1_over_T0": 3.533333,
+    "min_ratio_T2_over_T0": 7.08,
+    "max_ratio_T2_over_T0": 25.933333,
+    "sample_cells": [
+      {
+        "cell": "I1.W1.C1.A1",
+        "ratio_T1_over_T0": 3.533333,
+        "ratio_T2_over_T0": 25.933333
+      },
+      {
+        "cell": "I1.W1.C1.A2",
+        "ratio_T1_over_T0": 1.518519,
+        "ratio_T2_over_T0": 13.962963
+      },
+      {
+        "cell": "I1.W1.C1.A3",
+        "ratio_T1_over_T0": 0.36,
+        "ratio_T2_over_T0": 7.08
+      },
+      {
+        "cell": "I1.W1.C1.A4",
+        "ratio_T1_over_T0": 3.533333,
+        "ratio_T2_over_T0": 25.933333
+      },
+      {
+        "cell": "I1.W1.C2.A1",
+        "ratio_T1_over_T0": 3.533333,
+        "ratio_T2_over_T0": 25.933333
+      },
+      {
+        "cell": "I1.W1.C2.A2",
+        "ratio_T1_over_T0": 1.518519,
+        "ratio_T2_over_T0": 13.962963
+      },
+      {
+        "cell": "I1.W1.C2.A3",
+        "ratio_T1_over_T0": 0.36,
+        "ratio_T2_over_T0": 7.08
+      },
+      {
+        "cell": "I1.W1.C2.A4",
+        "ratio_T1_over_T0": 3.533333,
+        "ratio_T2_over_T0": 25.933333
+      },
+      {
+        "cell": "I1.W1.C3.A1",
+        "ratio_T1_over_T0": 3.533333,
+        "ratio_T2_over_T0": 25.933333
+      },
+      {
+        "cell": "I1.W1.C3.A2",
+        "ratio_T1_over_T0": 1.518519,
+        "ratio_T2_over_T0": 13.962963
+      },
+      {
+        "cell": "I1.W1.C3.A3",
+        "ratio_T1_over_T0": 0.36,
+        "ratio_T2_over_T0": 7.08
+      },
+      {
+        "cell": "I1.W1.C3.A4",
+        "ratio_T1_over_T0": 3.533333,
+        "ratio_T2_over_T0": 25.933333
+      }
+    ]
+  },
+  "m22_persuasion": {
+    "status": "NOT YET RATED",
+    "packet_count": 8,
+    "seed": 20261213,
+    "sheet_path": "raters/rate_sheet.csv",
+    "key_path": "raters/key.json"
+  },
+  "m25_coherence": {
+    "all_passed": true,
+    "checks": {
+      "M25_1_cited_facts_exist": {
+        "passed": true,
+        "cited_count": 60,
+        "missing": []
+      },
+      "M25_2_brief_Q_equals_forge": {
+        "passed": true,
+        "recomputed_Q_star": "17293822569102704640",
+        "forge_Q_star": "17293822569102704640"
+      },
+      "M25_3_independent_checker_2304": {
+        "passed": true,
+        "tag": "[SELF-CHECKED]",
+        "mismatch_count": 0,
+        "total_checked": 2304
+      },
+      "M25_4_no_quotes_or_25word_overlap": {
+        "passed": true,
+        "max_consecutive_word_overlap": 9,
+        "quote_violations": [],
+        "overlap_violations": []
+      },
+      "M25_5_hashes_and_no_not_retrieved_cited": {
+        "passed": true,
+        "bad_sources": [],
+        "not_retrieved_count": 2,
+        "cited_not_retrieved": []
+      },
+      "M25_6_equalization_applied": {
+        "passed": true,
+        "equalized_total_per_subject": 60
+      }
+    }
+  },
+  "m26_checker": {
+    "total_expected": 2304,
+    "total_observed": 2304,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  }
+}

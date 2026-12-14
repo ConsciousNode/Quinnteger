@@ -1,0 +1,38 @@
+{
+  "T0": {
+    "id": "T0",
+    "name": "Balanced Murranary",
+    "year": 2026,
+    "note": "the public preregistration of the Murranary repo was committed 2026-11-29",
+    "verification": {
+      "status": "NOT RETRIEVED",
+      "source_url": null,
+      "source_year": null,
+      "discrepancy": "Public web search on 2026-12-13 did not locate a public Balanced Murranary repository; per M3, the spec year 2026 is used."
+    }
+  },
+  "T1": {
+    "id": "T1",
+    "name": "Setun (the balanced-ternary computer)",
+    "year": 1958,
+    "note": "anachronism control: predates every subject's career",
+    "verification": {
+      "status": "VERIFIED",
+      "source_url": "https://en.wikipedia.org/wiki/Setun",
+      "source_year": 1958,
+      "discrepancy": "Wikipedia confirms Setun was developed in 1958 at Moscow State University (released 1959); spec year 1958 matches development year."
+    }
+  },
+  "T2": {
+    "id": "T2",
+    "name": "the slide rule",
+    "year": 1622,
+    "note": "anachronism control",
+    "verification": {
+      "status": "VERIFIED_WITH_NOTE",
+      "source_url": "https://en.wikipedia.org/wiki/William_Oughtred",
+      "source_year": 1622,
+      "discrepancy": "Wikipedia notes William Oughtred is credited with inventing the slide rule in about 1622, though priority is disputed with Richard Delamain (c. 1632); per M3, spec year 1622 is used."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+# MANIFEST.md — QUINNTEGER v1.0.0
+
+SHA-256 checksums for every file in the package (relative paths).
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `AUDIT.md` | 6908 | `fea50399625edc3699c913eb1940680d033c825889d47bf650a10c10d89ea60c` |
+| `LICENSE` | 1075 | `40e79f74f877eb428cedb6edad5998ab62ceeec26c8bf77030b9238f3fa3c3cb` |
+| `LIFTS.md` | 1618 | `c04ce21083302de8df380b57a35df656209b99ee151549b1dd30af1230e18643` |
+| `REPORT.md` | 11883 | `130da5409e932e1f158e1462fd3c1c91d96fe727c9064212b2f5567294949485` |
+| `audit.py` | 25777 | `d663f7e93a68e19a38ba3d33ef7cc275f0af8f30cd5cda1dbab6da1252d0cb93` |
+| `brief.py` | 13666 | `c51d30604c5d65a14970d8dd5a4468b2a7ff8b98200b7f914febb72b6376ef35` |
+| `case_file.html` | 23967 | `d7deafa75ebd4346dad3b9c439524a92e8e12f75be94f8f5c8da982e7a2224e7` |
+| `check_formula.py` | 7596 | `04e1fea9062409a1c21b3231607f9e9ebd9ca34344f164ff47451381478bbaf7` |
+| `config/categories.json` | 878 | `93ac290ae17eda11de8d0190ddaf5f30e39ebd68f211649ee039c8d098384225` |
+| `config/grid.json` | 367 | `42811bfdccbbfe6008e80bf6059803ab7f1f8618e7f752bf96cddc24b505a384` |
+| `config/rater_seed.json` | 154 | `92a4b48072738ca7c82bad3e936f64a5995cbdec65d60b73b2249608699f6d7e` |
+| `config/selection.json` | 249 | `38e8b410427b5f17a31c645461920731a93e756f3cf3327e50b0a6be06086fae` |
+| `config/targets.json` | 1385 | `5f21fa1d96af7320fc160cfbecfd77916fa363c25265c3760ecd037a5cbf9408` |
+| `facts/anchors.json` | 11099 | `743f875c9e3435e324f8c08f601d42c8870041220dcd7a6db7f517385f4525ed` |
+| `facts/facts.jsonl` | 136907 | `5ef59e1b8f1e61a521b5650523132d10680acce27f6b5c0cff1d956f2e952d94` |
+| `facts/snapshots/apple_murr_otv.txt` | 156 | `58e07827521845880144f69cfbae820f13858570c18c20ecd71e1ff93aa3b3d4` |
+| `facts/snapshots/apple_murr_vulpis.txt` | 200 | `afc028afb2748d996de3dee14c9a7e1fa03316b1bb620ea509f878c062cb8c40` |
+| `facts/snapshots/apple_tastebuds.txt` | 196 | `98b8c73945a39ff42289feef371fc6d82b0d236cd485f5763fbdf769080c9169` |
+| `facts/snapshots/fandom_gatto.txt` | 629 | `51a0be53c52fadc78378c47d748db386b81864423ccdf998c2a6d79db5615378` |
+| `facts/snapshots/fandom_ij.txt` | 508 | `cfd19962d491e3b4a4f482eb05a6521f6b496b276eb9f36e93fddb9a2a59eb86` |
+| `facts/snapshots/fandom_murray.txt` | 649 | `0e9b2e54562bab3407b77853d009d1a0e4b6b0f2a66980b6db28eea8f2e0d990` |
+| `facts/snapshots/fandom_quinn.txt` | 851 | `7f34d35a38b4a9ee768064b45601a119b805650fb393ae6870f6f3289056b52b` |
+| `facts/snapshots/fandom_vulcano.txt` | 790 | `cbf5314fb0d4c7f431e2b80ba69d89d6707cd9c759167031a2761f97dfb25b32` |
+| `facts/snapshots/joe_official.txt` | 463 | `3909a02e2c9781a931d9e6593af5bd068009aeb296b83738cb7f4b68529bd844` |
+| `facts/snapshots/murr_about.txt` | 494 | `ec033645013532725f571041fa2cb9d75f37b740375738da8ba5e4b777cc79f0` |
+| `facts/snapshots/murr_books.txt` | 518 | `e1c5f3ad5397cb1e677e5552932ba64b8e0dae2af3e0cf19a86ce1363d846485` |
+| `facts/snapshots/nopresh_heybabe.txt` | 170 | `b432d039b07e495694904c11b8e7c3fba2af3be1ba94f7ca6dba775baeb352e6` |
+| `facts/snapshots/tesd_official.txt` | 259 | `9f7be79fcc377531e77e7712d6a1e338ee29a88c46ca8f6048cc78169db8a1b1` |
+| `facts/snapshots/wiki_gatto.txt` | 1497 | `7c940118f88282c68dd5e005ba1eba1a15d88235e97cb289df2d39ca903cad81` |
+| `facts/snapshots/wiki_ij.txt` | 791 | `f2de006083eccda0fe161aa1002e5a78a080bf371ec5a0b48028d1b3388b2089` |
+| `facts/snapshots/wiki_misery.txt` | 314 | `bfd8c58d4fddfa030a05c7dd96926ed3aae414c11be62f45c4c237340641458a` |
+| `facts/snapshots/wiki_movie.txt` | 413 | `a83aae435a81f4829f55067344339510105e0efe1fd022056c4adaf5add08ac4` |
+| `facts/snapshots/wiki_murray.txt` | 1858 | `10328af96a6a0bd4a11a0dc0ef02113661ca3cd52f6017bc7f185c58f0d93b9d` |
+| `facts/snapshots/wiki_oughtred.txt` | 206 | `b50fe136587f60096b34be3eb526dbdae0aa73df12dbb3bc439ec5a435124eb1` |
+| `facts/snapshots/wiki_quinn.txt` | 2028 | `ddf81871677ad402a2000530a74882a33e6b527fdef722f8265c8a3ffdd8f6a1` |
+| `facts/snapshots/wiki_setun.txt` | 227 | `9deb6c649bb449d8c48d2c1c76d8d01194b66960c6f5c83d8d0b1f0fa292c1b8` |
+| `facts/snapshots/wiki_tenderloins.txt` | 1170 | `6a3a044f839f10a4638c02c5ba46bce33347e69e6653ae8154334ddffec95e8c` |
+| `facts/snapshots/wiki_vulcano.txt` | 1690 | `40f92342b6973eed0f3175a47e47e3a5d92929cd78964eed5c814ee6e1b6b837` |
+| `forge.py` | 10130 | `cf8e585ffe5953f0c9792060c0356bbbbe14a6d00a29e27fe54e3de284253e37` |
+| `raters/brief_B01.txt` | 12424 | `dd60735173b83f4b7e968e5fd6b3ae0ea49e2dbf514a7838713c5b9c9fd2cc95` |
+| `raters/brief_B02.txt` | 12468 | `ce4e418bf72a20ffb6dca874997516354d007c653a4a9043a1dc8e57fea0c065` |
+| `raters/brief_B03.txt` | 12429 | `a684de3a79fcb592f5fccba22745f866dc16764253d604c6ff1627a8458e29b8` |
+| `raters/brief_B04.txt` | 12584 | `524b92a4741b3bd871fec3a0c6dca258c8bd369b4895aba1a40adeef6eba9122` |
+| `raters/brief_B05.txt` | 12617 | `0d0a7b1751950034f7b3810017ef613e550f5f1e74fdf4b259a93636f0293e79` |
+| `raters/brief_B06.txt` | 12451 | `24cd9fa9d4517608976c0cf1c7367afb2c3a0fa5131a96527ed5c5d1b5b1fc74` |
+| `raters/brief_B07.txt` | 12481 | `78c013ddc70820240cd01d403de577eae9fbd7c34ab5b3fa560a532728e176da` |
+| `raters/brief_B08.txt` | 12463 | `d3a2afcb1c5781a9f2686c62a429a579ebb761283691e88f35973366ab541288` |
+| `raters/key.json` | 2154 | `ff8fe55e422e3bbf39a44e98dbdaf57db376dd1312a1c9b67543f78f1f0b2b47` |
+| `raters/rate_sheet.csv` | 63 | `80a20ff08f73c3d66b29f40705d3d65a45a1923c49b5af0669dbecdc9fedcab5` |
+| `raters/score_ratings.py` | 3448 | `7402d294204aed52264dfd920048fe8b5eefa23d0802205f6d5f911425d164ae` |
+| `render_report.py` | 35083 | `7650a9ad3b7def9191ea385dddd069cb18159473d882b122db26c49dfb3b89dd` |
+| `results/audit_summary.json` | 19097 | `a28c151f463740a237f2633cd1007ca852ca068a7e5372df69aec6eb17c1a837` |
+| `results/multiverse.jsonl` | 2910182 | `4081712d30409932bf40e852a1dcd6c507a097385a6982dd53d22e6764198454` |
+| `results/results.jsonl` | 2017922 | `3b6c5e07f354b024db0bdb0d0c4b4e07b15ea71fcc4e1a474feb12a611bca421` |
+| `results/selected_brief.txt` | 12412 | `92c1826ba4e25b3dfb4836ff003033aae8b2389ff5f585be38b067d32e282bd8` |
+| `results/test_results.json` | 10514 | `0339f81880823b996158165f10e630879a87a2ded666ae3502911adc1f01ce19` |
+| `run_all.py` | 3585 | `329458d104dc7a203c8325ac8bf5b1d4d2a172ce1f4d05b01ec37a520b9fce52` |
+| `tests/test_suite.py` | 31349 | `ce322b4164aa8addfed61fe5e7e5023184f457770b0ad044c13fa4fa288e155d` |
+| `version.py` | 315 | `5148f7b8a3d542d90275c31a31516ea086385fc716d1e19077ad0ebfc7dca7ce` |

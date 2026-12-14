@@ -1,0 +1,5 @@
+{
+  "seed": 20261213,
+  "brief_seed": 20261129,
+  "note": "Deterministic seeds for rater packet ID shuffling (M22) and Brief template selection (M14)."
+}

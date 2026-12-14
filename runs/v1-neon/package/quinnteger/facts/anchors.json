@@ -1,0 +1,309 @@
+{
+  "Quinn": {
+    "A1": {
+      "year": 2011,
+      "note": "Impractical Jokers premiere year",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "f2de006083eccda0fe161aa1002e5a78a080bf371ec5a0b48028d1b3388b2089",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Impractical_Jokers",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cfd19962d491e3b4a4f482eb05a6521f6b496b276eb9f36e93fddb9a2a59eb86",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A2": {
+      "year": 1999,
+      "note": "First documented public screen performance (Big Helium Dog, 1999)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "ddf81871677ad402a2000530a74882a33e6b527fdef722f8265c8a3ffdd8f6a1",
+          "locator": "section 'Filmography'"
+        }
+      ]
+    },
+    "A3": {
+      "year": 1976,
+      "note": "Birth year (March 14, 1976)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "ddf81871677ad402a2000530a74882a33e6b527fdef722f8265c8a3ffdd8f6a1",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Brian_Quinn",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "7f34d35a38b4a9ee768064b45601a119b805650fb393ae6870f6f3289056b52b",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A4": {
+      "year": 2011,
+      "note": "First appearance on Impractical Jokers (December 15, 2011)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "ddf81871677ad402a2000530a74882a33e6b527fdef722f8265c8a3ffdd8f6a1",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Brian_Quinn",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "7f34d35a38b4a9ee768064b45601a119b805650fb393ae6870f6f3289056b52b",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        }
+      ]
+    }
+  },
+  "Vulcano": {
+    "A1": {
+      "year": 2011,
+      "note": "Impractical Jokers premiere year",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "f2de006083eccda0fe161aa1002e5a78a080bf371ec5a0b48028d1b3388b2089",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Impractical_Jokers",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cfd19962d491e3b4a4f482eb05a6521f6b496b276eb9f36e93fddb9a2a59eb86",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A2": {
+      "year": 1998,
+      "note": "First documented public performance (Damned!, 1998)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "40f92342b6973eed0f3175a47e47e3a5d92929cd78964eed5c814ee6e1b6b837",
+          "locator": "section 'Filmography'"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Sal_Vulcano",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cbf5314fb0d4c7f431e2b80ba69d89d6707cd9c759167031a2761f97dfb25b32",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A3": {
+      "year": 1976,
+      "note": "Birth year (November 6, 1976)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "40f92342b6973eed0f3175a47e47e3a5d92929cd78964eed5c814ee6e1b6b837",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Sal_Vulcano",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cbf5314fb0d4c7f431e2b80ba69d89d6707cd9c759167031a2761f97dfb25b32",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A4": {
+      "year": 2011,
+      "note": "First appearance on Impractical Jokers (December 15, 2011)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "40f92342b6973eed0f3175a47e47e3a5d92929cd78964eed5c814ee6e1b6b837",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Sal_Vulcano",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cbf5314fb0d4c7f431e2b80ba69d89d6707cd9c759167031a2761f97dfb25b32",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        }
+      ]
+    }
+  },
+  "Gatto": {
+    "A1": {
+      "year": 2011,
+      "note": "Impractical Jokers premiere year",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "f2de006083eccda0fe161aa1002e5a78a080bf371ec5a0b48028d1b3388b2089",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Impractical_Jokers",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cfd19962d491e3b4a4f482eb05a6521f6b496b276eb9f36e93fddb9a2a59eb86",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A2": {
+      "year": 1998,
+      "note": "First documented public touring year with The Tenderloins (1998 per Wikipedia; 1999 per troupe page)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "7c940118f88282c68dd5e005ba1eba1a15d88235e97cb289df2d39ca903cad81",
+          "locator": "section 'Early career'"
+        }
+      ]
+    },
+    "A3": {
+      "year": 1976,
+      "note": "Birth year (June 5, 1976)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "7c940118f88282c68dd5e005ba1eba1a15d88235e97cb289df2d39ca903cad81",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Joe_Gatto",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "51a0be53c52fadc78378c47d748db386b81864423ccdf998c2a6d79db5615378",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A4": {
+      "year": 2011,
+      "note": "First appearance on Impractical Jokers (December 15, 2011)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "7c940118f88282c68dd5e005ba1eba1a15d88235e97cb289df2d39ca903cad81",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Joe_Gatto",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "51a0be53c52fadc78378c47d748db386b81864423ccdf998c2a6d79db5615378",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        }
+      ]
+    }
+  },
+  "Murray": {
+    "A1": {
+      "year": 2011,
+      "note": "Impractical Jokers premiere year",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "f2de006083eccda0fe161aa1002e5a78a080bf371ec5a0b48028d1b3388b2089",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/Impractical_Jokers",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "cfd19962d491e3b4a4f482eb05a6521f6b496b276eb9f36e93fddb9a2a59eb86",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A2": {
+      "year": 1997,
+      "note": "First documented public screen appearance (Private Parts, 1997)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "10328af96a6a0bd4a11a0dc0ef02113661ca3cd52f6017bc7f185c58f0d93b9d",
+          "locator": "section 'Filmography'"
+        }
+      ]
+    },
+    "A3": {
+      "year": 1976,
+      "note": "Birth year (May 1, 1976)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "10328af96a6a0bd4a11a0dc0ef02113661ca3cd52f6017bc7f185c58f0d93b9d",
+          "locator": "infobox"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/James_Murray",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "0e9b2e54562bab3407b77853d009d1a0e4b6b0f2a66980b6db28eea8f2e0d990",
+          "locator": "infobox"
+        }
+      ]
+    },
+    "A4": {
+      "year": 2011,
+      "note": "First appearance on Impractical Jokers (December 15, 2011)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+          "domain": "wikipedia.org",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "10328af96a6a0bd4a11a0dc0ef02113661ca3cd52f6017bc7f185c58f0d93b9d",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        },
+        {
+          "url": "https://impractical-jokers.fandom.com/wiki/James_Murray",
+          "domain": "fandom.com",
+          "retrieved": "2026-12-13",
+          "snapshot_sha256": "0e9b2e54562bab3407b77853d009d1a0e4b6b0f2a66980b6db28eea8f2e0d990",
+          "locator": "section 'Impractical Jokers and other television shows'"
+        }
+      ]
+    }
+  }
+}
