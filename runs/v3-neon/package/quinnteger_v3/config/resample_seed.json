@@ -1,0 +1,7 @@
+{
+  "seed": 20261213,
+  "draws": 1000,
+  "arm_u_keep_prob": 0.8,
+  "arm_e_size": 60,
+  "time_budget_seconds": 120
+}

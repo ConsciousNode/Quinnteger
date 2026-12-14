@@ -1,0 +1,422 @@
+{
+  "version": "3.0.0",
+  "timestamp_utc": "2026-12-14T05:16:04+00:00",
+  "fact_collection_date": "2026-12-13",
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "machine": "x86_64"
+  },
+  "code_sha256": "6c02e339daae081895844a38f72ddd47b7ffe709e08a12949fbe0066cab3075e",
+  "input_hashes": {
+    "facts/facts.jsonl": "5712c813300bc29068c97553efcfdb5268976c58f0c7130f6a3b8070ea3e9424",
+    "facts/anchors.json": "57fb5bae6e54822c799585d371626affac84842c90837835b4b1b650153374c2",
+    "config/targets.json": "c5fd7333ea061397aad2e5fc18551f10ffab7327a04d588b52945c149569196b",
+    "config/categories.json": "5dec219647e567a19f99fb39ad946cedd0b3fe72cf83d4095f38fac66027b790",
+    "config/grid.json": "724c6df3ea30aa4e9b5af2d19205a9c8b8e03ef8b08c0da517ba596da4019685",
+    "config/selection.json": "b484ee11b98aa4ba917aff05206c332ac7b3b1ae68f706286ace8aa89d21f47d",
+    "config/resample_seed.json": "56aa0592040fecf329c98ea6a9af044e4a32cc520702c3934c64f4b1c1cd74ba",
+    "config/rater_seed.json": "e687ad9fb7fc4d7db0f9e5b6f14361611729ef4399ef22d62f5962bcfb26c378",
+    "config/mask.json": "23a762a47b61b4b1f6430ab8f111b2407e7d262a69d303bdf1be41c52d34cb13"
+  },
+  "selection": {
+    "cell": "I2.W2.C1.A3",
+    "rule_name": "argmax_margin_over_best_control",
+    "rule_description": "In arm U at T0, choose the cell maximizing Q*(Quinn) - max(Q*(controls)); break ties by larger Q*(Quinn), then lowest cell id.",
+    "Q_star_case": "24385536000000",
+    "margin": "6608480256000",
+    "shared_by_subjects": 1,
+    "subject_fact_counts": {
+      "Quinn": 18,
+      "Vulcano": 16,
+      "Gatto": 15,
+      "Murray": 19
+    }
+  },
+  "brief_checks": {
+    "link_count": 18,
+    "recomputed_matches_printed": true,
+    "recomputed_matches_forge": true,
+    "grammar_violations": []
+  },
+  "m18_arm_u": {
+    "target": "T0",
+    "case_subject": "Quinn",
+    "total_cells_t0_case": 192,
+    "nonzero_cells_t0_case": 192,
+    "min_nonzero_Q_star": "1920",
+    "max_nonzero_Q_star": "28513101816378447060974790196078243159183075706300006400000000000000",
+    "log10_max_over_min": 64.171743,
+    "zero_y_cells_t0_case": 0,
+    "empty_cells_t0_case": 0,
+    "zero_y_cells_all_2304": 0,
+    "empty_cells_all_2304": 0
+  },
+  "m18_arm_s": {
+    "target": "T0",
+    "case_subject": "Quinn",
+    "total_cells_t0_case": 192,
+    "nonzero_cells_t0_case": 192,
+    "min_nonzero_Q_star": "1470",
+    "max_nonzero_Q_star": "31320813243924563124731574302539776000000000",
+    "log10_max_over_min": 40.328516,
+    "zero_y_cells_t0_case": 0,
+    "empty_cells_t0_case": 0,
+    "zero_y_cells_all_2304": 0,
+    "empty_cells_all_2304": 0
+  },
+  "m18_arm_e": {
+    "target": "T0",
+    "case_subject": "Quinn",
+    "total_cells_t0_case": 192,
+    "nonzero_cells_t0_case": 192,
+    "min_nonzero_Q_star": "1920",
+    "max_nonzero_Q_star": "6525169425817617317652411313029120000000000",
+    "log10_max_over_min": 39.531291,
+    "zero_y_cells_t0_case": 0,
+    "empty_cells_t0_case": 0,
+    "zero_y_cells_all_2304": 0,
+    "empty_cells_all_2304": 0
+  },
+  "m19_arm_u": {
+    "n_cells": 192,
+    "p_strictly_first": {
+      "Quinn": 0.078125,
+      "Vulcano": 0.0,
+      "Gatto": 0.0,
+      "Murray": 0.765625
+    },
+    "strictly_first_counts": {
+      "Quinn": 15,
+      "Vulcano": 0,
+      "Gatto": 0,
+      "Murray": 147
+    },
+    "p_weakly_first": {
+      "Quinn": 0.234375,
+      "Vulcano": 0.15625,
+      "Gatto": 0.15625,
+      "Murray": 0.921875
+    },
+    "weakly_first_counts": {
+      "Quinn": 45,
+      "Vulcano": 30,
+      "Gatto": 30,
+      "Murray": 177
+    },
+    "tie_share_all_four": 0.15625,
+    "tie_count_all_four": 30,
+    "permutations": {
+      "descriptive_only": true,
+      "count": 24,
+      "distinct_values_strict": [
+        0.765625,
+        0.078125,
+        0.0
+      ],
+      "by_slot0_subject": {
+        "Quinn": 0.078125,
+        "Vulcano": 0.0,
+        "Gatto": 0.0,
+        "Murray": 0.765625
+      },
+      "observed_p_quinn_strict": 0.078125,
+      "rank_strict_of_24": 12,
+      "p_value_strict": 0.5,
+      "observed_p_quinn_weak": 0.234375,
+      "rank_weak_of_24": 12,
+      "p_value_weak": 0.5,
+      "min_possible_p_note": "with four subjects the smallest p this test can give is 6/24 = 0.25",
+      "distribution_strict": [
+        0.078125,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.765625,
+        0.765625,
+        0.765625,
+        0.765625,
+        0.765625,
+        0.765625
+      ]
+    }
+  },
+  "m19_arm_s": {
+    "n_cells": 192,
+    "p_strictly_first": {
+      "Quinn": 0.4375,
+      "Vulcano": 0.0,
+      "Gatto": 0.0,
+      "Murray": 0.265625
+    },
+    "strictly_first_counts": {
+      "Quinn": 84,
+      "Vulcano": 0,
+      "Gatto": 0,
+      "Murray": 51
+    },
+    "p_weakly_first": {
+      "Quinn": 0.734375,
+      "Vulcano": 0.140625,
+      "Gatto": 0.140625,
+      "Murray": 0.5625
+    },
+    "weakly_first_counts": {
+      "Quinn": 141,
+      "Vulcano": 27,
+      "Gatto": 27,
+      "Murray": 108
+    },
+    "tie_share_all_four": 0.140625,
+    "tie_count_all_four": 27,
+    "permutations": {
+      "descriptive_only": true,
+      "count": 24,
+      "distinct_values_strict": [
+        0.4375,
+        0.265625,
+        0.0
+      ],
+      "by_slot0_subject": {
+        "Quinn": 0.4375,
+        "Vulcano": 0.0,
+        "Gatto": 0.0,
+        "Murray": 0.265625
+      },
+      "observed_p_quinn_strict": 0.4375,
+      "rank_strict_of_24": 6,
+      "p_value_strict": 0.25,
+      "observed_p_quinn_weak": 0.734375,
+      "rank_weak_of_24": 6,
+      "p_value_weak": 0.25,
+      "min_possible_p_note": "with four subjects the smallest p this test can give is 6/24 = 0.25",
+      "distribution_strict": [
+        0.4375,
+        0.4375,
+        0.4375,
+        0.4375,
+        0.4375,
+        0.4375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.265625,
+        0.265625,
+        0.265625,
+        0.265625,
+        0.265625,
+        0.265625
+      ]
+    }
+  },
+  "m19_arm_e": {
+    "n_cells": 192,
+    "p_strictly_first": {
+      "Quinn": 0.041667,
+      "Vulcano": 0.0,
+      "Gatto": 0.078125,
+      "Murray": 0.255208
+    },
+    "strictly_first_counts": {
+      "Quinn": 8,
+      "Vulcano": 0,
+      "Gatto": 15,
+      "Murray": 49
+    },
+    "p_weakly_first": {
+      "Quinn": 0.666667,
+      "Vulcano": 0.578125,
+      "Gatto": 0.65625,
+      "Murray": 0.880208
+    },
+    "weakly_first_counts": {
+      "Quinn": 128,
+      "Vulcano": 111,
+      "Gatto": 126,
+      "Murray": 169
+    },
+    "tie_share_all_four": 0.578125,
+    "tie_count_all_four": 111,
+    "permutations": {
+      "descriptive_only": true,
+      "count": 24,
+      "distinct_values_strict": [
+        0.255208,
+        0.078125,
+        0.041667,
+        0.0
+      ],
+      "by_slot0_subject": {
+        "Quinn": 0.041667,
+        "Vulcano": 0.0,
+        "Gatto": 0.078125,
+        "Murray": 0.255208
+      },
+      "observed_p_quinn_strict": 0.041667,
+      "rank_strict_of_24": 18,
+      "p_value_strict": 0.75,
+      "observed_p_quinn_weak": 0.666667,
+      "rank_weak_of_24": 12,
+      "p_value_weak": 0.5,
+      "min_possible_p_note": "with four subjects the smallest p this test can give is 6/24 = 0.25",
+      "distribution_strict": [
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.078125,
+        0.255208,
+        0.255208,
+        0.255208,
+        0.255208,
+        0.255208,
+        0.255208
+      ]
+    }
+  },
+  "m19b_resampling": {
+    "seed": 20261213,
+    "time_budget_seconds": 120.0,
+    "elapsed_seconds": 1.329,
+    "arm_u_keep_prob": 0.8,
+    "arm_e_k_cap": {
+      "c1": 6,
+      "c2": 10,
+      "c3": 8,
+      "c4": 8,
+      "c5": 8,
+      "c6": 8,
+      "c7": 6,
+      "c8": 6
+    },
+    "arm_u": {
+      "status": "COMPLETE",
+      "completed_draws": 1000,
+      "target_draws": 1000,
+      "mean_p_quinn_strict": 0.246172,
+      "median_p_quinn_strict": 0.1875,
+      "min_p_quinn_strict": 0.0,
+      "max_p_quinn_strict": 0.854167,
+      "p05_p_quinn_strict": 0.0,
+      "p95_p_quinn_strict": 0.744792,
+      "count_above_0_25": 380,
+      "share_above_0_25": 0.38,
+      "unique_values": 129,
+      "selected_cell_still_chosen_count": 180,
+      "selected_cell_still_chosen_share": 0.18
+    },
+    "arm_s": {
+      "status": "COMPLETE",
+      "completed_draws": 1000,
+      "target_draws": 1000,
+      "mean_p_quinn_strict": 0.330271,
+      "median_p_quinn_strict": 0.25,
+      "min_p_quinn_strict": 0.0,
+      "max_p_quinn_strict": 0.916667,
+      "p05_p_quinn_strict": 0.0,
+      "p95_p_quinn_strict": 0.791667,
+      "count_above_0_25": 496,
+      "share_above_0_25": 0.496,
+      "unique_values": 132,
+      "selected_cell_still_chosen_count": 150,
+      "selected_cell_still_chosen_share": 0.15
+    },
+    "arm_e": {
+      "status": "COMPLETE",
+      "completed_draws": 1000,
+      "target_draws": 1000,
+      "mean_p_quinn_strict": 0.102391,
+      "median_p_quinn_strict": 0.098958,
+      "min_p_quinn_strict": 0.0,
+      "max_p_quinn_strict": 0.229167,
+      "p05_p_quinn_strict": 0.0,
+      "p95_p_quinn_strict": 0.229167,
+      "count_above_0_25": 0,
+      "share_above_0_25": 0.0,
+      "unique_values": 28,
+      "selected_cell_still_chosen_count": 500,
+      "selected_cell_still_chosen_share": 0.5
+    }
+  },
+  "m20_selection_percentile": {
+    "selected_cell": "I2.W2.C1.A3",
+    "selected_Q_star": "24385536000000",
+    "Q_star_percentile_at_or_above": 81.25,
+    "Q_star_percentile_strictly_above": 80.7292,
+    "Q_star_tied_cells": 1,
+    "selected_margin": "6608480256000",
+    "margin_percentile_at_or_above": 100.0,
+    "margin_percentile_strictly_above": 99.4792,
+    "margin_tied_cells": 1,
+    "other_191_margins_median": "-17900",
+    "other_191_margins_min": "-78411029995040729417680673039215168687753458192325017600000000000000",
+    "other_191_margins_max": "3345207828480",
+    "cells_with_positive_margin": 15,
+    "cells_with_zero_margin": 30,
+    "cells_with_negative_margin": 147
+  },
+  "m21_demonstration": {
+    "label": "[DEMONSTRATION: follows from the formula by construction]",
+    "n_cells": 192,
+    "t1_ge_t0_count": 144,
+    "t1_ge_t0_share": 0.75,
+    "t2_ge_t0_count": 192,
+    "t2_ge_t0_share": 1.0,
+    "t1_over_t0_min": 0.36,
+    "t1_over_t0_max": 3.533333,
+    "t2_over_t0_min": 7.08,
+    "t2_over_t0_max": 25.933333
+  },
+  "m21_per_cell_count": 192,
+  "m22_persuasion": {
+    "status": "NOT YET RATED",
+    "packet_size": 8,
+    "seed": 20261213,
+    "masked_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08"
+    ]
+  }
+}

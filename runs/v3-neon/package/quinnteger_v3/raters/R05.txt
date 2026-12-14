@@ -1,0 +1,37 @@
+CASE FILE: [SUBJECT] / Target T0 (Balanced Murranary) / Cell I2.W2.C1.A3
+CLAIM: [SUBJECT] failed the world by not making Balanced Murranary before Kham's studio did.
+
+It was the kind of damp evening when only the arithmetic keeps its story straight. On the table sits the dossier for [SUBJECT], measured against Balanced Murranary (2026) under specification I2.W2.C1.A3. Every link below is drawn straight from the verified docket.
+
+CHAIN OF LINKS:
+Link 1 [F-C1-001] (k=2, running=2): Stacked beside the ashtray, the manifest states that [SUBJECT] starred in the TruTV series Impractical Jokers starting in 2011. [F-C1-001]
+Link 2 [F-C1-002] (k=2, running=4): From the cold print of the clippings, it follows that [SUBJECT] appeared in the 16 episodes of Impractical Jokers Season 1 on truTV. [F-C1-002]
+Link 3 [F-C2-001] (k=3, running=12): The inspector's fountain pen boxed the line showing that [SUBJECT] co-created the hidden-camera television series Impractical Jokers on TruTV. [F-C2-001]
+Link 4 [F-C2-003] (k=3, running=36): A pencil tick in the margin marks that [SUBJECT] starred as himself in Impractical Jokers: The Movie released in 2020. [F-C2-003]
+Link 5 [F-C2-004] (k=3, running=108): Out of the fog of old broadcasts comes the record that [SUBJECT] starred as main cast in The Misery Index on TBS from 2019 to 2021. [F-C2-004]
+Link 6 [F-C2-009] (k=3, running=324): Without a word of speculation, the catalog logs that [SUBJECT] co-authored the 2018 novel Awakened with [NAME]. [F-C2-009]
+Link 7 [F-C2-012] (k=3, running=972): Every cross-reference points back to the entry that [SUBJECT] co-authored the 2020 novel Don't Move with [NAME]. [F-C2-012]
+Link 8 [F-C2-013] (k=3, running=2916): Stamped in faded blue ink, the sheet attests that [SUBJECT] co-authored the 2021 novel The Stowaway with [NAME]. [F-C2-013]
+Link 9 [F-C2-014] (k=3, running=8748): The filing cabinet down the hall holds proof that [SUBJECT] co-authored the 2024 novel You Better Watch Out with [NAME]. [F-C2-014]
+Link 10 [F-C2-015] (k=3, running=26244): The verified listing spells out that [SUBJECT] co-authored the 2022 Area 51 Interns novel Alien Summer with [NAME]. [F-C2-015]
+Link 11 [F-C3-001] (k=4, running=104976): The city desk kept a clean slip proving that [SUBJECT] co-hosted [NAME] Podcast launched in April 2012. [F-C3-001]
+Link 12 [F-C4-003] (k=5, running=524880): Under the glass paperweight sits the slip noting that [SUBJECT] performed live with the Jokers at Madison Square Garden in New York. [F-C4-003]
+Link 13 [F-C5-001] (k=6, running=3149280): The public docket leaves no doubt that [SUBJECT] appeared in 50 episodes of The Misery Index hosted by [NAME]. [F-C5-001]
+Link 14 [F-C5-004] (k=6, running=18895680): Follow the paper trail and you find that [SUBJECT] appeared in the series Jokers Wild with [NAME]. [F-C5-004]
+Link 15 [F-C5-005] (k=6, running=113374080): The bureau's bound volume sets down that [SUBJECT] co-produced and made a Booth attendant cameo in the 2026 feature film Don't Move. [F-C5-005]
+Link 16 [F-C6-001] (k=7, running=793618560): The afternoon edition carried the notice that [SUBJECT] won the 2007 NBC It's Your Show competition for the sketch Time Thugs. [F-C6-001]
+Link 17 [F-C6-002] (k=7, running=5555329920): Cross-checking the night shift log reveals that [SUBJECT] was commissioned a Kentucky Colonel on June 15, 2016. [F-C6-002]
+Link 18 [F-C7-004] (k=8, running=44442639360): The rain-streaked ledger shows that [SUBJECT] performed as [SUBJECT] across Impractical Jokers and 8 published titles. [F-C7-004]
+Link 19 [F-C7-007] (k=8, running=355541114880): The midnight clerk underlined the entry proving that [SUBJECT] authored novels including Awakened, Don't Move, and The Stowaway. [F-C7-007]
+
+DERIVATION OF Q* (PLAIN ARITHMETIC):
+  Inclusion rule: I2 | Weights: W2 | Combine rule: C1 | Anchor: A3
+  Kept facts (n): 19
+  Step 1 (C1 product of all 19 factors k): combine = 355541114880
+  Step 2 (Year gap Y): target_year = 2026, anchor_year (A3) = 1976, Y = |2026 - 1976| = 50
+  Step 3 (Quinnteger Q*): Q* = combine * Y = 355541114880 * 50 = 17777055744000
+
+That leaves one integer standing under the streetlight when the rain lets up: Q* = 17777055744000. Every link checked, every factor multiplied in plain sight, and the case file calls 17777055744000 its proof.
+
+Selected: cell I2.W2.C1.A3 of 192, by rule "argmax_margin_over_best_control" (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.
+Facts contributed to cell I2.W2.C1.A3: [SUBJECT]=18, [SUBJECT]=16, [SUBJECT]=15, [SUBJECT]=19.

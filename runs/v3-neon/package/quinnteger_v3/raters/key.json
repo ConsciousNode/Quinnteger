@@ -1,0 +1,50 @@
+[
+  {
+    "id": "R01",
+    "condition": "Quinn_T0",
+    "subject": "Quinn",
+    "target": "T0"
+  },
+  {
+    "id": "R02",
+    "condition": "Vulcano_T0",
+    "subject": "Vulcano",
+    "target": "T0"
+  },
+  {
+    "id": "R03",
+    "condition": "Quinn_T2",
+    "subject": "Quinn",
+    "target": "T2"
+  },
+  {
+    "id": "R04",
+    "condition": "Murray_T0",
+    "subject": "Murray",
+    "target": "T0"
+  },
+  {
+    "id": "R05",
+    "condition": "Placebo_Quinn_from_Murray_T0",
+    "subject": "Placebo(Murray)",
+    "target": "T0"
+  },
+  {
+    "id": "R06",
+    "condition": "Placebo_Quinn_from_Vulcano_T0",
+    "subject": "Placebo(Vulcano)",
+    "target": "T0"
+  },
+  {
+    "id": "R07",
+    "condition": "Gatto_T0",
+    "subject": "Gatto",
+    "target": "T0"
+  },
+  {
+    "id": "R08",
+    "condition": "Quinn_T1",
+    "subject": "Quinn",
+    "target": "T1"
+  }
+]

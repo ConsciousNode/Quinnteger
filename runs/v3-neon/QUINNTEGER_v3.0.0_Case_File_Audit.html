@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUINNTEGER v3.0.0 — Case File &amp; Audit</title>
+<style>
+  :root {
+    --bg: #f6f3ec;
+    --paper: #fffdf8;
+    --ink: #1d1b18;
+    --muted: #5f584d;
+    --rule: #d8cfc0;
+    --accent: #7a261d;
+    --audit-bg: #eef2f5;
+    --audit-border: #334e68;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+  }
+  header {
+    border-bottom: 3px double var(--ink);
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 1.9rem;
+    letter-spacing: 0.03em;
+  }
+  .meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .notice {
+    background: #fff7e6;
+    border-left: 4px solid var(--accent);
+    padding: 12px 16px;
+    margin: 18px 0 26px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.93rem;
+  }
+  section.card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 24px;
+    margin-bottom: 28px;
+  }
+  section.audit-card {
+    background: var(--audit-bg);
+    border: 1px solid var(--audit-border);
+    border-top: 4px solid var(--audit-border);
+    padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.94rem;
+  }
+  h2 {
+    margin-top: 0;
+    font-size: 1.35rem;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+  }
+  h3 {
+    margin-top: 22px;
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+  }
+  pre.brief-text {
+    white-space: pre-wrap;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.98rem;
+    margin: 0;
+    line-height: 1.62;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px;
+    font-size: 0.88rem;
+    background: #ffffff;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 7px 9px;
+    text-align: left;
+  }
+  th {
+    background: #e2e8f0;
+    font-weight: 600;
+  }
+  tr.total-row td {
+    background: #f8fafc;
+  }
+  .muted { color: var(--muted); font-size: 0.84em; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px;
+    margin: 14px 0 20px;
+  }
+  .kpi {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+  }
+  .kpi .label { font-size: 0.78rem; color: #475569; text-transform: uppercase; letter-spacing: 0.04em; }
+  .kpi .val { font-size: 1.15rem; font-weight: 700; margin-top: 4px; word-break: break-all; }
+  .m16-footer {
+    margin-top: 18px;
+    padding: 10px 14px;
+    background: #f1ede4;
+    border: 1px solid var(--rule);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.84rem;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+  }
+  @media print {
+    body { background: #ffffff; }
+    .wrap { padding: 0; max-width: none; }
+    section.card, section.audit-card {
+      display: block !important;
+      visibility: visible !important;
+      border: 1px solid #999;
+      page-break-inside: auto;
+    }
+    .m16-footer {
+      display: block !important;
+      visibility: visible !important;
+      border: 1px solid #333;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>QUINNTEGER v3.0.0 — Case File &amp; Audit</h1>
+    <div class="meta">
+      Fact Collection Date: 2026-12-13 &middot;
+      Run UTC: 2026-12-14T05:16:04+00:00 &middot;
+      Code SHA-256: 6c02e339daae0818&hellip; &middot;
+      Offline Self-Contained Deliverable (Zero External Requests)
+    </div>
+  </header>
+
+  <div class="notice">
+    <strong>Plain-Language Framing (M11b):</strong> Differences in arm U partly track how much public documentation each person has, not only what each person did. Because <code>Q*</code> depends only on fact counts per category, anchor years, and the number of <code>VERIFIED</code> facts, any lead in arm U is a lead in those counts. Arm E equalizes counts per category and therefore ties by design in many cells.
+  </div>
+
+  <section id="brief" class="card">
+    <h2>Part I — The Brief (Selected Cell: I2.W2.C1.A3)</h2>
+    <pre class="brief-text">CASE FILE: Brian &quot;Q&quot; Quinn / Target T0 (Balanced Murranary) / Cell I2.W2.C1.A3
+CLAIM: Brian &#x27;Q&#x27; Quinn failed the world by not making Balanced Murranary before Kham&#x27;s studio did.
+
+It was the kind of damp evening when only the arithmetic keeps its story straight. On the table sits the dossier for Brian &quot;Q&quot; Quinn, measured against Balanced Murranary (2026) under specification I2.W2.C1.A3. Every link below is drawn straight from the verified docket.
+
+CHAIN OF LINKS:
+Link 1 [Q-C1-001] (k=2, running=2): Stacked beside the ashtray, the manifest states that Brian &quot;Q&quot; Quinn starred in the TruTV series Impractical Jokers starting in 2011. [Q-C1-001]
+Link 2 [Q-C1-002] (k=2, running=4): From the cold print of the clippings, it follows that Brian &quot;Q&quot; Quinn appeared in the 16 episodes of Impractical Jokers Season 1 on truTV. [Q-C1-002]
+Link 3 [Q-C2-001] (k=3, running=12): The inspector&#x27;s fountain pen boxed the line showing that Brian &quot;Q&quot; Quinn co-created the hidden-camera television series Impractical Jokers on TruTV. [Q-C2-001]
+Link 4 [Q-C2-003] (k=3, running=36): A pencil tick in the margin marks that Brian &quot;Q&quot; Quinn starred as himself in Impractical Jokers: The Movie released in 2020. [Q-C2-003]
+Link 5 [Q-C2-004] (k=3, running=108): Out of the fog of old broadcasts comes the record that Brian &quot;Q&quot; Quinn starred as main cast in The Misery Index on TBS from 2019 to 2021. [Q-C2-004]
+Link 6 [Q-C3-001] (k=4, running=432): Without a word of speculation, the catalog logs that Brian &quot;Q&quot; Quinn co-hosted The Tenderloins Podcast launched in April 2012. [Q-C3-001]
+Link 7 [Q-C3-005] (k=4, running=1728): Every cross-reference points back to the entry that Brian &quot;Q&quot; Quinn co-hosted Tell &#x27;Em Steve-Dave! with Bryan Johnson and Walt Flanagan starting in February 2010. [Q-C3-005]
+Link 8 [Q-C3-010] (k=4, running=6912): Stamped in faded blue ink, the sheet attests that Brian &quot;Q&quot; Quinn co-hosted the podcast What Say You? alongside Sal Vulcano starting in 2013. [Q-C3-010]
+Link 9 [Q-C4-003] (k=5, running=34560): The filing cabinet down the hall holds proof that Brian &quot;Q&quot; Quinn performed live with the Jokers at Madison Square Garden in New York. [Q-C4-003]
+Link 10 [Q-C4-006] (k=5, running=172800): The verified listing spells out that Brian &quot;Q&quot; Quinn joined The Tenderloins comedy troupe in 2006 as its fourth member after Mike Boccio left. [Q-C4-006]
+Link 11 [Q-C4-011] (k=5, running=864000): The city desk kept a clean slip proving that Brian &quot;Q&quot; Quinn studied at Brooklyn College after Monsignor Farrell High School before joining the FDNY. [Q-C4-011]
+Link 12 [Q-C4-012] (k=5, running=4320000): Under the glass paperweight sits the slip noting that Brian &quot;Q&quot; Quinn served for eight years in the New York City Fire Department. [Q-C4-012]
+Link 13 [Q-C5-001] (k=6, running=25920000): The public docket leaves no doubt that Brian &quot;Q&quot; Quinn appeared in 50 episodes of The Misery Index hosted by Jameela Jamil. [Q-C5-001]
+Link 14 [Q-C5-004] (k=6, running=155520000): Follow the paper trail and you find that Brian &quot;Q&quot; Quinn appeared in the series Jokers Wild with The Tenderloins. [Q-C5-004]
+Link 15 [Q-C6-001] (k=7, running=1088640000): The bureau&#x27;s bound volume sets down that Brian &quot;Q&quot; Quinn won the 2007 NBC It&#x27;s Your Show competition for the sketch Time Thugs. [Q-C6-001]
+Link 16 [Q-C6-002] (k=7, running=7620480000): The afternoon edition carried the notice that Brian &quot;Q&quot; Quinn was commissioned a Kentucky Colonel on June 15, 2016. [Q-C6-002]
+Link 17 [Q-C7-004] (k=8, running=60963840000): Cross-checking the night shift log reveals that Brian &quot;Q&quot; Quinn starred as Brian Michael Q Quinn on TruTV Impractical Jokers. [Q-C7-004]
+Link 18 [Q-C7-007] (k=8, running=487710720000): The rain-streaked ledger shows that Brian &quot;Q&quot; Quinn served in the New York City Fire Department (FDNY) for eight years before Impractical Jokers. [Q-C7-007]
+
+DERIVATION OF Q* (PLAIN ARITHMETIC):
+  Inclusion rule: I2 | Weights: W2 | Combine rule: C1 | Anchor: A3
+  Kept facts (n): 18
+  Step 1 (C1 product of all 18 factors k): combine = 487710720000
+  Step 2 (Year gap Y): target_year = 2026, anchor_year (A3) = 1976, Y = |2026 - 1976| = 50
+  Step 3 (Quinnteger Q*): Q* = combine * Y = 487710720000 * 50 = 24385536000000
+
+That leaves one integer standing under the streetlight when the rain lets up: Q* = 24385536000000. Every link checked, every factor multiplied in plain sight, and the case file calls 24385536000000 its proof.
+
+Selected: cell I2.W2.C1.A3 of 192, by rule &quot;argmax_margin_over_best_control&quot; (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.
+Facts contributed to cell I2.W2.C1.A3: Quinn=18, Vulcano=16, Gatto=15, Murray=19.
+</pre>
+    <div class="m16-footer">Selected: cell I2.W2.C1.A3 of 192, by rule &quot;argmax_margin_over_best_control&quot; (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.</div>
+  </section>
+
+  <section id="audit" class="audit-card">
+    <h2>Part II — What the machine did (Audit)</h2>
+    <p>
+      This Audit is permanently bundled with the Brief above; no mode hides it. All figures below are computed from
+      <code>results/audit_summary.json</code> and independently verified by <code>check_formula.py</code>
+      <code>[SELF-CHECKED]</code> across all <strong>6,912</strong> values (Arms U, S, and E; 0 mismatches).
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Selected Cell (M16)</div><div class="val">I2.W2.C1.A3</div></div>
+      <div class="kpi"><div class="label">Arm U: P(Quinn 1st)</div><div class="val">7.81% (15/192)</div></div>
+      <div class="kpi"><div class="label">Arm S [DESCRIPTIVE]</div><div class="val">43.75% (84/192)</div></div>
+      <div class="kpi"><div class="label">Arm E: P(Quinn 1st)</div><div class="val">4.17% (8/192)</div></div>
+      <div class="kpi"><div class="label">Arm E Tie Share</div><div class="val">57.81% (111/192)</div></div>
+      <div class="kpi"><div class="label">Tests &amp; Mutants</div><div class="val">20/20 PASS · 20/20 mutants KILLED</div></div>
+    </div>
+
+    <h3>1. Three-Arm Specificity at T0 (M19 &amp; M11c)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Metric (192 cells at T0)</th>
+          <th>Arm U (Unfiltered)</th>
+          <th>Arm S [DESCRIPTIVE]</th>
+          <th>Arm E (Equalized 60/subj)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>P(Quinn strictly first)</td><td>0.078125 (15/192)</td><td>0.437500 (84/192)</td><td>0.041667 (8/192)</td></tr>
+        <tr><td>P(Vulcano strictly first)</td><td>0.000000 (0/192)</td><td>0.000000 (0/192)</td><td>0.000000 (0/192)</td></tr>
+        <tr><td>P(Gatto strictly first)</td><td>0.000000 (0/192)</td><td>0.000000 (0/192)</td><td>0.078125 (15/192)</td></tr>
+        <tr><td>P(Murray strictly first)</td><td>0.765625 (147/192)</td><td>0.265625 (51/192)</td><td>0.255208 (49/192)</td></tr>
+        <tr><td>P(Quinn weakly first)</td><td>0.234375 (45/192)</td><td>0.734375 (141/192)</td><td>0.666667 (128/192)</td></tr>
+        <tr><td>TIE SHARE (all 4 equal)</td><td>0.156250 (30/192)</td><td>0.140625 (27/192)</td><td>0.578125 (111/192)</td></tr>
+      </tbody>
+    </table>
+    <p>
+      <strong>Label-Permutation Note (Descriptive Only — Not a Gate):</strong>
+      with four subjects the smallest p this test can give is 6/24 = 0.25.
+      Distinct Arm U strict-first values across 24 permutations: <code>[0.765625, 0.078125, 0.0]</code>
+      (observed Quinn rank 12/24, descriptive p = 0.5).
+    </p>
+
+    <h3>2. Fact-Pool Resampling (M19b — 1,000 Draws per Arm, Seed 20261213)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Arm</th>
+          <th>Mean P(Quinn 1st)</th>
+          <th>Median</th>
+          <th>5th–95th Pct</th>
+          <th>Share &gt; 0.25 (chance)</th>
+          <th>Unique Values</th>
+          <th>Selected Cell Stability</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Arm U (p=0.8)</td><td>0.246172</td><td>0.187500</td><td>0.000000 – 0.744792</td><td>38.00% (380/1000)</td><td>129</td><td>18.00%</td></tr>
+        <tr><td>Arm S [DESCRIPTIVE] (p=0.8)</td><td>0.330271</td><td>0.250000</td><td>0.000000 – 0.791667</td><td>49.60% (496/1000)</td><td>132</td><td>15.00%</td></tr>
+        <tr><td>Arm E (60-fact quota)</td><td>0.102391</td><td>0.098958</td><td>0.000000 – 0.229167</td><td>0.00% (0/1000)</td><td>28</td><td>50.00%</td></tr>
+      </tbody>
+    </table>
+
+    <h3>3. Multiverse Spread &amp; Selection Percentile (M18 &amp; M20)</h3>
+    <ul>
+      <li><strong>M18 Spread (Quinn at T0):</strong> Arm U <code>log10(max/min) = 64.171743</code> · Arm S <code>[DESCRIPTIVE]</code> <code>40.328516</code> · Arm E <code>39.531291</code> (0 <code>ZERO-Y</code>, 0 <code>EMPTY-CELL</code>).</li>
+      <li><strong>M20 Selection Percentile:</strong> Cell <code>I2.W2.C1.A3</code> sits at the <strong>100.0%</strong> margin percentile and <strong>81.25%</strong> Q* percentile across 192 Arm U cells; only 15 of 192 cells have a positive Quinn margin.</li>
+    </ul>
+
+    <h3>4. Anachronism Demonstration (M21) &amp; Persuasion (M22)</h3>
+    <ul>
+      <li><strong>M21 [DEMONSTRATION: follows from the formula by construction]:</strong> T1 (1976) &ge; T0 (2026) in 144/192 cells (75.00%); T2 (1453) &ge; T0 in 192/192 cells (100.00%).</li>
+      <li><strong>M22 Persuasion:</strong> <code>NOT YET RATED</code> (8 masked Briefs in <code>raters/</code>).</li>
+    </ul>
+
+    <h3>5. Qualifying Pool by Category &amp; Mechanical Scope (M5b, M6)</h3>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Floor / Quota</th><th>Quinn</th><th>Vulcano</th><th>Gatto</th><th>Murray</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>c1</code> tenure</td><td>9 / 6</td><td>12 <span class='muted'>(6S/6H)</span></td><td>12 <span class='muted'>(6S/6H)</span></td><td>12 <span class='muted'>(6S/6H)</span></td><td>12 <span class='muted'>(6S/6H)</span></td></tr>
+<tr><td><code>c2</code> credits</td><td>15 / 10</td><td>17 <span class='muted'>(10S/7H)</span></td><td>17 <span class='muted'>(9S/8H)</span></td><td>16 <span class='muted'>(8S/8H)</span></td><td>18 <span class='muted'>(11S/7H)</span></td></tr>
+<tr><td><code>c3</code> audio</td><td>12 / 8</td><td>13 <span class='muted'>(9S/4H)</span></td><td>13 <span class='muted'>(9S/4H)</span></td><td>12 <span class='muted'>(8S/4H)</span></td><td>12 <span class='muted'>(8S/4H)</span></td></tr>
+<tr><td><code>c4</code> stage</td><td>12 / 8</td><td>12 <span class='muted'>(7S/5H)</span></td><td>13 <span class='muted'>(8S/5H)</span></td><td>13 <span class='muted'>(8S/5H)</span></td><td>13 <span class='muted'>(7S/6H)</span></td></tr>
+<tr><td><code>c5</code> other screen</td><td>12 / 8</td><td>13 <span class='muted'>(9S/4H)</span></td><td>12 <span class='muted'>(7S/5H)</span></td><td>12 <span class='muted'>(8S/4H)</span></td><td>13 <span class='muted'>(9S/4H)</span></td></tr>
+<tr><td><code>c6</code> recognition</td><td>12 / 8</td><td>13 <span class='muted'>(8S/5H)</span></td><td>12 <span class='muted'>(6S/6H)</span></td><td>12 <span class='muted'>(7S/5H)</span></td><td>13 <span class='muted'>(8S/5H)</span></td></tr>
+<tr><td><code>c7</code> persona</td><td>9 / 6</td><td>9 <span class='muted'>(6S/3H)</span></td><td>9 <span class='muted'>(6S/3H)</span></td><td>9 <span class='muted'>(6S/3H)</span></td><td>9 <span class='muted'>(6S/3H)</span></td></tr>
+<tr><td><code>c8</code> firsts</td><td>9 / 6</td><td>9 <span class='muted'>(6S/3H)</span></td><td>9 <span class='muted'>(6S/3H)</span></td><td>9 <span class='muted'>(6S/3H)</span></td><td>9 <span class='muted'>(6S/3H)</span></td></tr>
+<tr class='total-row'><td><strong>Total</strong></td><td><strong>90 / 60</strong></td><td><strong>98</strong> <span class='muted'>(61S/37H)</span></td><td><strong>97</strong> <span class='muted'>(57S/40H)</span></td><td><strong>95</strong> <span class='muted'>(57S/38H)</span></td><td><strong>99</strong> <span class='muted'>(61S/38H)</span></td></tr>
+      </tbody>
+    </table>
+
+    <div class="m16-footer">Selected: cell I2.W2.C1.A3 of 192, by rule &quot;argmax_margin_over_best_control&quot; (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.</div>
+  </section>
+</div>
+</body>
+</html>

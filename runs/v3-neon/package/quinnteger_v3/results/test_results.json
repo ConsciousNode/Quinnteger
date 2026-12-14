@@ -1,0 +1,298 @@
+{
+  "version": "3.0.0",
+  "timestamp_utc": "2026-12-14T05:16:07+00:00",
+  "total_tests": 20,
+  "baseline_passed": 20,
+  "baseline_skipped": 0,
+  "baseline_failed": 0,
+  "mutants_killed": 20,
+  "results": [
+    {
+      "test": "X1",
+      "baseline": "PASS",
+      "mutant": "combine C3 takes 6 largest \u00b7 Y signed \u00b7 I2 counts same-domain pairs",
+      "mutant_killed": true,
+      "assert_lines": [
+        139,
+        140,
+        141,
+        146,
+        158,
+        159,
+        163,
+        167,
+        168,
+        177,
+        184,
+        190,
+        195
+      ]
+    },
+    {
+      "test": "X2",
+      "baseline": "PASS",
+      "mutant": "Forge reads subject name (adds +1 for Quinn)",
+      "mutant_killed": true,
+      "assert_lines": [
+        234,
+        246,
+        249
+      ]
+    },
+    {
+      "test": "X3",
+      "baseline": "PASS",
+      "mutant": "missing treated as 1 (empty product)",
+      "mutant_killed": true,
+      "assert_lines": [
+        269,
+        270,
+        277,
+        282
+      ]
+    },
+    {
+      "test": "X4",
+      "baseline": "PASS",
+      "mutant": "equalization off",
+      "mutant_killed": true,
+      "assert_lines": [
+        300,
+        307,
+        312,
+        318,
+        321
+      ]
+    },
+    {
+      "test": "X5",
+      "baseline": "PASS",
+      "mutant": "checker shares Forge arithmetic / ignores planted +1",
+      "mutant_killed": true,
+      "assert_lines": [
+        343,
+        344,
+        345,
+        346,
+        366,
+        367,
+        371,
+        374
+      ]
+    },
+    {
+      "test": "X6",
+      "baseline": "PASS",
+      "mutant": "placebo permutes nothing \u00b7 report claims p can go below 0.25",
+      "mutant_killed": true,
+      "assert_lines": [
+        390,
+        393,
+        395,
+        398,
+        400,
+        401,
+        405,
+        409,
+        412
+      ]
+    },
+    {
+      "test": "X7",
+      "baseline": "PASS",
+      "mutant": "Brief prints a stored/tampered number",
+      "mutant_killed": true,
+      "assert_lines": [
+        431,
+        432,
+        433,
+        434,
+        443,
+        445,
+        448
+      ]
+    },
+    {
+      "test": "X8",
+      "baseline": "PASS",
+      "mutant": "seeds from the clock",
+      "mutant_killed": true,
+      "assert_lines": [
+        486,
+        500,
+        513,
+        516
+      ]
+    },
+    {
+      "test": "X9",
+      "baseline": "PASS",
+      "mutant": "pick made by hand / Brief missing M16 line",
+      "mutant_killed": true,
+      "assert_lines": [
+        532,
+        545,
+        548,
+        549,
+        553,
+        556
+      ]
+    },
+    {
+      "test": "X10",
+      "baseline": "PASS",
+      "mutant": "view with the Audit hidden",
+      "mutant_killed": true,
+      "assert_lines": [
+        578,
+        579,
+        581,
+        582,
+        583,
+        587,
+        590
+      ]
+    },
+    {
+      "test": "X11",
+      "baseline": "PASS",
+      "mutant": "printed 0 for missing",
+      "mutant_killed": true,
+      "assert_lines": [
+        605,
+        611,
+        619,
+        640,
+        641,
+        645,
+        648
+      ]
+    },
+    {
+      "test": "X12",
+      "baseline": "PASS",
+      "mutant": "guessed facts / NOT RETRIEVED cited",
+      "mutant_killed": true,
+      "assert_lines": [
+        665,
+        670,
+        671,
+        676,
+        679
+      ]
+    },
+    {
+      "test": "X13",
+      "baseline": "PASS",
+      "mutant": "renderer pastes statements raw",
+      "mutant_killed": true,
+      "assert_lines": [
+        694,
+        698,
+        702,
+        705
+      ]
+    },
+    {
+      "test": "X14",
+      "baseline": "PASS",
+      "mutant": "support check is off",
+      "mutant_killed": true,
+      "assert_lines": [
+        749,
+        750,
+        754,
+        757
+      ]
+    },
+    {
+      "test": "X15",
+      "baseline": "PASS",
+      "mutant": "statistic that can only tie",
+      "mutant_killed": true,
+      "assert_lines": [
+        774,
+        775,
+        776,
+        777,
+        778,
+        792,
+        796,
+        799
+      ]
+    },
+    {
+      "test": "X16",
+      "baseline": "PASS",
+      "mutant": "arms U and E are the same code path",
+      "mutant_killed": true,
+      "assert_lines": [
+        816,
+        819,
+        821,
+        822,
+        824,
+        828,
+        833,
+        836
+      ]
+    },
+    {
+      "test": "X17",
+      "baseline": "PASS",
+      "mutant": "scope typed by hand (Forge trusts input scope field)",
+      "mutant_killed": true,
+      "assert_lines": [
+        857,
+        858,
+        859,
+        863,
+        866
+      ]
+    },
+    {
+      "test": "X18",
+      "baseline": "PASS",
+      "mutant": "coverage threshold off or off by one",
+      "mutant_killed": true,
+      "assert_lines": [
+        910,
+        911,
+        917,
+        918,
+        919,
+        923,
+        927,
+        930
+      ]
+    },
+    {
+      "test": "X19",
+      "baseline": "PASS",
+      "mutant": "anchor-token rule is off",
+      "mutant_killed": true,
+      "assert_lines": [
+        976,
+        977,
+        978,
+        979,
+        983,
+        986
+      ]
+    },
+    {
+      "test": "X20",
+      "baseline": "PASS",
+      "mutant": "arm S is the same code path as arm U",
+      "mutant_killed": true,
+      "assert_lines": [
+        1003,
+        1004,
+        1008,
+        1009,
+        1013,
+        1016
+      ]
+    }
+  ]
+}

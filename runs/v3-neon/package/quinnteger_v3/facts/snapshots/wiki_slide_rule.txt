@@ -1,0 +1,8 @@
+Slide rule - Wikipedia
+URL: https://en.wikipedia.org/wiki/Slide_rule
+Retrieved: 2026-12-13
+
+English mathematician and clergyman Reverend William Oughtred and others developed the slide rule in the 17th century based on the emerging work on logarithms by John Napier.
+
+History
+The slide rule was invented around 1620–1630, shortly after John Napier's publication of the concept of the logarithm. In 1620 Edmund Gunter of Oxford developed a calculating device with a single logarithmic scale; with additional measuring tools it could be used to multiply and divide. In c. 1622, William Oughtred of Cambridge combined two handheld Gunter rules to make a device that is recognizably the modern slide rule. Oughtred's ideas were only made public in publications of his student William Forster in 1632 and 1653.

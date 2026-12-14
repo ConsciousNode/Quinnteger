@@ -1,0 +1,26 @@
+{
+  "facts_path": "facts/facts.jsonl",
+  "total_records": 391,
+  "qualifying_count": 389,
+  "specific_count": 236,
+  "shared_count": 153,
+  "unsupported_count": 0,
+  "generic_count": 0,
+  "not_retrieved_count": 2,
+  "distinct_domains": [
+    "apple.com",
+    "fandom.com",
+    "jamesmurrayofficial.com",
+    "kycolonels.org",
+    "rottentomatoes.com",
+    "ticketmaster.com",
+    "tubitv.com",
+    "wikipedia.org"
+  ],
+  "m7_anchor_date_violations": [],
+  "m25_4_violations": [],
+  "m25_5_violations": [],
+  "m25_7_violations": [],
+  "m25_8_violations": [],
+  "m25_9_violations": []
+}

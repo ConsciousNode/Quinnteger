@@ -1,0 +1,36 @@
+CASE FILE: [SUBJECT] / Target T1 (Setun (the balanced-ternary computer)) / Cell I2.W2.C1.A3
+CLAIM: [SUBJECT] failed the world by not making Balanced Murranary before Kham's studio did.
+
+It was the kind of damp evening when only the arithmetic keeps its story straight. On the table sits the dossier for [SUBJECT], measured against Setun (the balanced-ternary computer) (1958) under specification I2.W2.C1.A3. Every link below is drawn straight from the verified docket.
+
+CHAIN OF LINKS:
+Link 1 [F-C1-001] (k=2, running=2): Follow the paper trail and you find that [SUBJECT] starred in the TruTV series Impractical Jokers starting in 2011. [F-C1-001]
+Link 2 [F-C1-002] (k=2, running=4): Between the coffee ring and the staple, the memo notes that [SUBJECT] appeared in the 16 episodes of Impractical Jokers Season 1 on truTV. [F-C1-002]
+Link 3 [F-C2-001] (k=3, running=12): Pull the drawer far enough and the card reads that [SUBJECT] co-created the hidden-camera television series Impractical Jokers on TruTV. [F-C2-001]
+Link 4 [F-C2-003] (k=3, running=36): Every cross-reference points back to the entry that [SUBJECT] starred as himself in Impractical Jokers: The Movie released in 2020. [F-C2-003]
+Link 5 [F-C2-004] (k=3, running=108): At the bottom of the third column, the table confirms that [SUBJECT] starred as main cast in The Misery Index on TBS from 2019 to 2021. [F-C2-004]
+Link 6 [F-C3-001] (k=4, running=432): Even the quietest clerk had to log that [SUBJECT] co-hosted [NAME] Podcast launched in April 2012. [F-C3-001]
+Link 7 [F-C3-005] (k=4, running=1728): A pencil tick in the margin marks that [SUBJECT] co-hosted Tell 'Em Steve-Dave! with [NAME] and [NAME] starting in February 2010. [F-C3-005]
+Link 8 [F-C3-010] (k=4, running=6912): The precinct wire carried the straight fact that [SUBJECT] co-hosted the podcast What Say You? alongside [SUBJECT] starting in 2013. [F-C3-010]
+Link 9 [F-C4-003] (k=5, running=34560): Stamped in faded blue ink, the sheet attests that [SUBJECT] performed live with the Jokers at Madison Square Garden in New York. [F-C4-003]
+Link 10 [F-C4-006] (k=5, running=172800): Through the static of the old reel, the credits confirm that [SUBJECT] joined [NAME] comedy troupe in 2006 as its fourth member after [NAME] left. [F-C4-006]
+Link 11 [F-C4-011] (k=5, running=864000): The rain-streaked ledger shows that [SUBJECT] studied at Brooklyn College after Monsignor Farrell High School before joining the FDNY. [F-C4-011]
+Link 12 [F-C4-012] (k=5, running=4320000): The archive's ironclad index specifies that [SUBJECT] served for eight years in the New York City Fire Department. [F-C4-012]
+Link 13 [F-C5-001] (k=6, running=25920000): The night auditor circled the proof that [SUBJECT] appeared in 50 episodes of The Misery Index hosted by [NAME]. [F-C5-001]
+Link 14 [F-C5-004] (k=6, running=155520000): Nothing in the margins contradicts the record that [SUBJECT] appeared in the series Jokers Wild with [NAME]. [F-C5-004]
+Link 15 [F-C6-001] (k=7, running=1088640000): On line after line of the roster, the entry shows that [SUBJECT] won the 2007 NBC It's Your Show competition for the sketch Time Thugs. [F-C6-001]
+Link 16 [F-C6-002] (k=7, running=7620480000): Nobody tampers with the master sheet showing that [SUBJECT] was commissioned a Kentucky Colonel on June 15, 2016. [F-C6-002]
+Link 17 [F-C7-004] (k=8, running=60963840000): A clean strip of ticker tape certifies that [SUBJECT] starred as Brian Michael [SUBJECT] [SUBJECT] on TruTV Impractical Jokers. [F-C7-004]
+Link 18 [F-C7-007] (k=8, running=487710720000): Stacked beside the ashtray, the manifest states that [SUBJECT] served in the New York City Fire Department (FDNY) for eight years before Impractical Jokers. [F-C7-007]
+
+DERIVATION OF Q* (PLAIN ARITHMETIC):
+  Inclusion rule: I2 | Weights: W2 | Combine rule: C1 | Anchor: A3
+  Kept facts (n): 18
+  Step 1 (C1 product of all 18 factors k): combine = 487710720000
+  Step 2 (Year gap Y): target_year = 1958, anchor_year (A3) = 1976, Y = |1958 - 1976| = 18
+  Step 3 (Quinnteger Q*): Q* = combine * Y = 487710720000 * 18 = 8778792960000
+
+That leaves one integer standing under the streetlight when the rain lets up: Q* = 8778792960000. Every link checked, every factor multiplied in plain sight, and the case file calls 8778792960000 its proof.
+
+Selected: cell I2.W2.C1.A3 of 192, by rule "argmax_margin_over_best_control" (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.
+Facts contributed to cell I2.W2.C1.A3: [SUBJECT]=18, [SUBJECT]=16, [SUBJECT]=15, [SUBJECT]=19.

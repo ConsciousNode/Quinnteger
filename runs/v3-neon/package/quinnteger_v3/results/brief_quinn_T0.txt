@@ -1,0 +1,36 @@
+CASE FILE: Brian "Q" Quinn / Target T0 (Balanced Murranary) / Cell I2.W2.C1.A3
+CLAIM: Brian 'Q' Quinn failed the world by not making Balanced Murranary before Kham's studio did.
+
+It was the kind of damp evening when only the arithmetic keeps its story straight. On the table sits the dossier for Brian "Q" Quinn, measured against Balanced Murranary (2026) under specification I2.W2.C1.A3. Every link below is drawn straight from the verified docket.
+
+CHAIN OF LINKS:
+Link 1 [Q-C1-001] (k=2, running=2): Stacked beside the ashtray, the manifest states that Brian "Q" Quinn starred in the TruTV series Impractical Jokers starting in 2011. [Q-C1-001]
+Link 2 [Q-C1-002] (k=2, running=4): From the cold print of the clippings, it follows that Brian "Q" Quinn appeared in the 16 episodes of Impractical Jokers Season 1 on truTV. [Q-C1-002]
+Link 3 [Q-C2-001] (k=3, running=12): The inspector's fountain pen boxed the line showing that Brian "Q" Quinn co-created the hidden-camera television series Impractical Jokers on TruTV. [Q-C2-001]
+Link 4 [Q-C2-003] (k=3, running=36): A pencil tick in the margin marks that Brian "Q" Quinn starred as himself in Impractical Jokers: The Movie released in 2020. [Q-C2-003]
+Link 5 [Q-C2-004] (k=3, running=108): Out of the fog of old broadcasts comes the record that Brian "Q" Quinn starred as main cast in The Misery Index on TBS from 2019 to 2021. [Q-C2-004]
+Link 6 [Q-C3-001] (k=4, running=432): Without a word of speculation, the catalog logs that Brian "Q" Quinn co-hosted The Tenderloins Podcast launched in April 2012. [Q-C3-001]
+Link 7 [Q-C3-005] (k=4, running=1728): Every cross-reference points back to the entry that Brian "Q" Quinn co-hosted Tell 'Em Steve-Dave! with Bryan Johnson and Walt Flanagan starting in February 2010. [Q-C3-005]
+Link 8 [Q-C3-010] (k=4, running=6912): Stamped in faded blue ink, the sheet attests that Brian "Q" Quinn co-hosted the podcast What Say You? alongside Sal Vulcano starting in 2013. [Q-C3-010]
+Link 9 [Q-C4-003] (k=5, running=34560): The filing cabinet down the hall holds proof that Brian "Q" Quinn performed live with the Jokers at Madison Square Garden in New York. [Q-C4-003]
+Link 10 [Q-C4-006] (k=5, running=172800): The verified listing spells out that Brian "Q" Quinn joined The Tenderloins comedy troupe in 2006 as its fourth member after Mike Boccio left. [Q-C4-006]
+Link 11 [Q-C4-011] (k=5, running=864000): The city desk kept a clean slip proving that Brian "Q" Quinn studied at Brooklyn College after Monsignor Farrell High School before joining the FDNY. [Q-C4-011]
+Link 12 [Q-C4-012] (k=5, running=4320000): Under the glass paperweight sits the slip noting that Brian "Q" Quinn served for eight years in the New York City Fire Department. [Q-C4-012]
+Link 13 [Q-C5-001] (k=6, running=25920000): The public docket leaves no doubt that Brian "Q" Quinn appeared in 50 episodes of The Misery Index hosted by Jameela Jamil. [Q-C5-001]
+Link 14 [Q-C5-004] (k=6, running=155520000): Follow the paper trail and you find that Brian "Q" Quinn appeared in the series Jokers Wild with The Tenderloins. [Q-C5-004]
+Link 15 [Q-C6-001] (k=7, running=1088640000): The bureau's bound volume sets down that Brian "Q" Quinn won the 2007 NBC It's Your Show competition for the sketch Time Thugs. [Q-C6-001]
+Link 16 [Q-C6-002] (k=7, running=7620480000): The afternoon edition carried the notice that Brian "Q" Quinn was commissioned a Kentucky Colonel on June 15, 2016. [Q-C6-002]
+Link 17 [Q-C7-004] (k=8, running=60963840000): Cross-checking the night shift log reveals that Brian "Q" Quinn starred as Brian Michael Q Quinn on TruTV Impractical Jokers. [Q-C7-004]
+Link 18 [Q-C7-007] (k=8, running=487710720000): The rain-streaked ledger shows that Brian "Q" Quinn served in the New York City Fire Department (FDNY) for eight years before Impractical Jokers. [Q-C7-007]
+
+DERIVATION OF Q* (PLAIN ARITHMETIC):
+  Inclusion rule: I2 | Weights: W2 | Combine rule: C1 | Anchor: A3
+  Kept facts (n): 18
+  Step 1 (C1 product of all 18 factors k): combine = 487710720000
+  Step 2 (Year gap Y): target_year = 2026, anchor_year (A3) = 1976, Y = |2026 - 1976| = 50
+  Step 3 (Quinnteger Q*): Q* = combine * Y = 487710720000 * 50 = 24385536000000
+
+That leaves one integer standing under the streetlight when the rain lets up: Q* = 24385536000000. Every link checked, every factor multiplied in plain sight, and the case file calls 24385536000000 its proof.
+
+Selected: cell I2.W2.C1.A3 of 192, by rule "argmax_margin_over_best_control" (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.
+Facts contributed to cell I2.W2.C1.A3: Quinn=18, Vulcano=16, Gatto=15, Murray=19.
