@@ -1,0 +1,108 @@
+{
+  "anchors": {
+    "Quinn": {
+      "A1": {
+        "year": 2011,
+        "label": "show premiere year",
+        "source_url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+        "snapshot": "facts/snapshots/wiki_impractical_jokers.txt"
+      },
+      "A2": {
+        "year": 1996,
+        "label": "first documented public performance year",
+        "source_url": "https://www.rottentomatoes.com/celebrity/brian_quinn",
+        "snapshot": "facts/snapshots/rt_brian_quinn.txt"
+      },
+      "A3": {
+        "year": 1976,
+        "label": "birth year",
+        "source_url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+        "snapshot": "facts/snapshots/wiki_brian_quinn.txt"
+      },
+      "A4": {
+        "year": 2011,
+        "label": "first appearance year on the show",
+        "source_url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+        "snapshot": "facts/snapshots/wiki_brian_quinn.txt"
+      }
+    },
+    "Vulcano": {
+      "A1": {
+        "year": 2011,
+        "label": "show premiere year",
+        "source_url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+        "snapshot": "facts/snapshots/wiki_impractical_jokers.txt"
+      },
+      "A2": {
+        "year": 1998,
+        "label": "first documented public performance year",
+        "source_url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+        "snapshot": "facts/snapshots/wiki_sal_vulcano.txt"
+      },
+      "A3": {
+        "year": 1976,
+        "label": "birth year",
+        "source_url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+        "snapshot": "facts/snapshots/wiki_sal_vulcano.txt"
+      },
+      "A4": {
+        "year": 2011,
+        "label": "first appearance year on the show",
+        "source_url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+        "snapshot": "facts/snapshots/wiki_sal_vulcano.txt"
+      }
+    },
+    "Gatto": {
+      "A1": {
+        "year": 2011,
+        "label": "show premiere year",
+        "source_url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+        "snapshot": "facts/snapshots/wiki_impractical_jokers.txt"
+      },
+      "A2": {
+        "year": 1998,
+        "label": "first documented public performance year",
+        "source_url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+        "snapshot": "facts/snapshots/wiki_joe_gatto.txt"
+      },
+      "A3": {
+        "year": 1976,
+        "label": "birth year",
+        "source_url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+        "snapshot": "facts/snapshots/wiki_joe_gatto.txt"
+      },
+      "A4": {
+        "year": 2011,
+        "label": "first appearance year on the show",
+        "source_url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+        "snapshot": "facts/snapshots/wiki_joe_gatto.txt"
+      }
+    },
+    "Murray": {
+      "A1": {
+        "year": 2011,
+        "label": "show premiere year",
+        "source_url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+        "snapshot": "facts/snapshots/wiki_impractical_jokers.txt"
+      },
+      "A2": {
+        "year": 1997,
+        "label": "first documented public performance year",
+        "source_url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+        "snapshot": "facts/snapshots/wiki_james_murray.txt"
+      },
+      "A3": {
+        "year": 1976,
+        "label": "birth year",
+        "source_url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+        "snapshot": "facts/snapshots/wiki_james_murray.txt"
+      },
+      "A4": {
+        "year": 2011,
+        "label": "first appearance year on the show",
+        "source_url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+        "snapshot": "facts/snapshots/wiki_james_murray.txt"
+      }
+    }
+  }
+}

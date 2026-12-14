@@ -1,0 +1,31 @@
+{
+  "T0": {
+    "id": "T0",
+    "name": "Balanced Murranary",
+    "year": 2026,
+    "role": "primary",
+    "source_url": "https://github.com/ConsciousNode/Murranary",
+    "source_status": "NOT RETRIEVED",
+    "note": "Preregistration signed off 2026-11-29 and first committed 2026-11-30 per spec M3; repo URL blocked by automated browse policy, so spec year 2026 is used."
+  },
+  "T1": {
+    "id": "T1",
+    "name": "Setun (the balanced-ternary computer)",
+    "year": 1958,
+    "role": "anachronism_control",
+    "source_url": "https://en.wikipedia.org/wiki/Setun",
+    "source_status": "RETRIEVED",
+    "snapshot": "facts/snapshots/wiki_setun.txt",
+    "note": "Developed in 1958 at Moscow State University under Sergei Sobolev and Nikolay Brusentsov (verified against wiki_setun.txt)."
+  },
+  "T2": {
+    "id": "T2",
+    "name": "the slide rule",
+    "year": 1622,
+    "role": "anachronism_control",
+    "source_url": "https://en.wikipedia.org/wiki/Slide_rule",
+    "source_status": "RETRIEVED",
+    "snapshot": "facts/snapshots/wiki_slide_rule.txt",
+    "note": "William Oughtred of Cambridge combined two handheld Gunter rules in c. 1622 (verified against wiki_slide_rule.txt)."
+  }
+}

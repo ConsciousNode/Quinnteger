@@ -1,0 +1,85 @@
+{
+  "seed": 20261215,
+  "briefs": [
+    {
+      "masked_id": "B01",
+      "file": "raters/brief_B01.md",
+      "label": "control_Vulcano_T0",
+      "kind": "control",
+      "subject": "Vulcano",
+      "target": "T0",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "7507907038278393374684104755630202541572320734550310256640000000000000000000"
+    },
+    {
+      "masked_id": "B02",
+      "file": "raters/brief_B02.md",
+      "label": "placebo_Quinn_T0_from_Vulcano",
+      "kind": "placebo",
+      "subject": "Quinn",
+      "target": "T0",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "7507907038278393374684104755630202541572320734550310256640000000000000000000"
+    },
+    {
+      "masked_id": "B03",
+      "file": "raters/brief_B03.md",
+      "label": "placebo_Quinn_T0_from_Murray",
+      "kind": "placebo",
+      "subject": "Quinn",
+      "target": "T0",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "199546091751742923911525971708233976925226837022969964789760000000000000000000"
+    },
+    {
+      "masked_id": "B04",
+      "file": "raters/brief_B04.md",
+      "label": "anachronism_Quinn_T1",
+      "kind": "anachronism",
+      "subject": "Quinn",
+      "target": "T1",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "3244025602714286755859851598684080760488858894926511268866283274240000000000000000"
+    },
+    {
+      "masked_id": "B05",
+      "file": "raters/brief_B05.md",
+      "label": "control_Gatto_T0",
+      "kind": "control",
+      "subject": "Gatto",
+      "target": "T0",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "84860422072554901967186875583566199878521058649702400000000000000000"
+    },
+    {
+      "masked_id": "B06",
+      "file": "raters/brief_B06.md",
+      "label": "control_Murray_T0",
+      "kind": "control",
+      "subject": "Murray",
+      "target": "T0",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "199546091751742923911525971708233976925226837022969964789760000000000000000000"
+    },
+    {
+      "masked_id": "B07",
+      "file": "raters/brief_B07.md",
+      "label": "case_Quinn_T0",
+      "kind": "case",
+      "subject": "Quinn",
+      "target": "T0",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "9011182229761907655166254440789113223580163597018086857961897984000000000000000000"
+    },
+    {
+      "masked_id": "B08",
+      "file": "raters/brief_B08.md",
+      "label": "anachronism_Quinn_T2",
+      "kind": "anachronism",
+      "subject": "Quinn",
+      "target": "T2",
+      "cell": "I1.W2.C1.A3",
+      "Q_star": "63799170186714306198577081440786921622947558266888054954370237726720000000000000000"
+    }
+  ]
+}

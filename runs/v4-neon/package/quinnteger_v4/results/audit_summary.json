@@ -1,0 +1,972 @@
+{
+  "version": "4.0.0",
+  "spec_sha256": "4e6c5915d3d2cd1a2186dccf77cedcc63a249ef283e39bae69255b4c8ae8ed5a",
+  "collection_date": "2026-12-14",
+  "timestamp_utc": "2026-12-14T10:51:53Z",
+  "code_sha256": "7cbca59888ef3dbde34411322cfa4b904d36bb81d46b7154faabfe0a7500629f",
+  "input_hashes": {
+    "facts/facts.jsonl": "62ab27fd4145e09a37a647523f3cc94f1513ea6f4071b9a6bc0df832a1f74a3d",
+    "facts/anchors.json": "c643bb7529304e12b36db7d67626f1cc010cd1e41002f690cf411c269df4d3d4",
+    "config/categories.json": "03e63e9dee5f128ff9355c0492de2f99a8e1bd495a5ce0e43c1c4997a7ba9c91",
+    "config/grid.json": "c708c1a34eac10f4ff777376a764159b680a6beaba7646fdcb4079551d9e5153",
+    "config/mask.json": "1e2843a76531763b9a9f99aa34a6ee3bd9aa0d573a52d2de8f2219bf4abf530e",
+    "config/rater_seed.json": "476f8a0abfd3d8511816a091c350ed38fb6152c24cdf468bf690d6c66d36bfc0",
+    "config/resample_seed.json": "2d6a884800975e29f0ef895ce5c01726b9d710250e860ad4773bbc7cd6bd9b1c",
+    "config/selection.json": "8ea28054448483b5ece00e7da2c6cc7d8c605c32543e9c81488f391ab3446254",
+    "config/targets.json": "a91410611f597d66d45917e6598ba6e54f28fc1a1600805cbf561634d39935ce"
+  },
+  "selection": {
+    "cell": "I1.W2.C1.A3",
+    "Q_star_Quinn": "9011182229761907655166254440789113223580163597018086857961897984000000000000000000",
+    "max_control_Q_star": "199546091751742923911525971708233976925226837022969964789760000000000000000000",
+    "margin": "9010982683670155912242342914817404989603238370181063887997108224000000000000000000",
+    "shared_q_count": 1,
+    "cell_subject_counts": {
+      "Quinn": 122,
+      "Vulcano": 114,
+      "Gatto": 99,
+      "Murray": 116
+    }
+  },
+  "selection_rule": {
+    "rule_id": "largest_margin_over_best_control",
+    "rule_text": "largest margin of Q*(Quinn) over the largest Q* of the three controls in the same cell (ties: larger Q*(Quinn), then lowest cell id)",
+    "arm": "U",
+    "subject": "Quinn",
+    "target": "T0",
+    "tie_breakers": [
+      "larger_Q_star_Quinn",
+      "lowest_cell_id"
+    ]
+  },
+  "checker": {
+    "status": "PASS",
+    "label": "[SELF-CHECKED]",
+    "total_checked": 6912,
+    "mismatch_count": 0,
+    "per_arm": {
+      "U": {
+        "checked": 2304,
+        "mismatches": 0
+      },
+      "S": {
+        "checked": 2304,
+        "mismatches": 0
+      },
+      "E": {
+        "checked": 2304,
+        "mismatches": 0
+      }
+    },
+    "mismatches": []
+  },
+  "m18_multiverse": {
+    "U": {
+      "total_cells": 2304,
+      "t0_case_cells": 192,
+      "t0_case_nonzero_cells": 192,
+      "t0_case_min_Q": "1920",
+      "t0_case_max_Q": "9011182229761907655166254440789113223580163597018086857961897984000000000000000000",
+      "t0_case_log10_range": 78.6715,
+      "t0_case_zero_y_cells": 0,
+      "t0_case_empty_cells": 0,
+      "all_zero_y_cells": 0,
+      "all_empty_cells": 0
+    },
+    "S": {
+      "total_cells": 2304,
+      "t0_case_cells": 192,
+      "t0_case_nonzero_cells": 192,
+      "t0_case_min_Q": "1470",
+      "t0_case_max_Q": "3246599667549040396496793127773338301628416000000000",
+      "t0_case_log10_range": 48.3441,
+      "t0_case_zero_y_cells": 0,
+      "t0_case_empty_cells": 0,
+      "all_zero_y_cells": 0,
+      "all_empty_cells": 0
+    },
+    "E": {
+      "total_cells": 2304,
+      "t0_case_cells": 192,
+      "t0_case_nonzero_cells": 192,
+      "t0_case_min_Q": "480",
+      "t0_case_max_Q": "6525169425817617317652411313029120000000000",
+      "t0_case_log10_range": 40.1334,
+      "t0_case_zero_y_cells": 0,
+      "t0_case_empty_cells": 0,
+      "all_zero_y_cells": 0,
+      "all_empty_cells": 0
+    }
+  },
+  "m19_specificity": {
+    "U": {
+      "n_cells": 192,
+      "strictly_first_counts": {
+        "Quinn": 118,
+        "Vulcano": 7,
+        "Gatto": 0,
+        "Murray": 37
+      },
+      "strictly_first_rates": {
+        "Quinn": 0.614583,
+        "Vulcano": 0.036458,
+        "Gatto": 0.0,
+        "Murray": 0.192708
+      },
+      "weakly_first_counts": {
+        "Quinn": 148,
+        "Vulcano": 37,
+        "Gatto": 27,
+        "Murray": 67
+      },
+      "weakly_first_rates": {
+        "Quinn": 0.770833,
+        "Vulcano": 0.192708,
+        "Gatto": 0.140625,
+        "Murray": 0.348958
+      },
+      "all_four_tie_count": 27,
+      "tie_share": 0.140625,
+      "leader_subjects": [
+        "Quinn"
+      ],
+      "leader_strict_count": 118,
+      "leader_summary": "Quinn (118/192 cells strictly first)"
+    },
+    "S": {
+      "n_cells": 192,
+      "strictly_first_counts": {
+        "Quinn": 49,
+        "Vulcano": 7,
+        "Gatto": 0,
+        "Murray": 106
+      },
+      "strictly_first_rates": {
+        "Quinn": 0.255208,
+        "Vulcano": 0.036458,
+        "Gatto": 0.0,
+        "Murray": 0.552083
+      },
+      "weakly_first_counts": {
+        "Quinn": 79,
+        "Vulcano": 28,
+        "Gatto": 18,
+        "Murray": 136
+      },
+      "weakly_first_rates": {
+        "Quinn": 0.411458,
+        "Vulcano": 0.145833,
+        "Gatto": 0.09375,
+        "Murray": 0.708333
+      },
+      "all_four_tie_count": 18,
+      "tie_share": 0.09375,
+      "leader_subjects": [
+        "Murray"
+      ],
+      "leader_strict_count": 106,
+      "leader_summary": "Murray (106/192 cells strictly first)"
+    },
+    "E": {
+      "n_cells": 192,
+      "strictly_first_counts": {
+        "Quinn": 36,
+        "Vulcano": 32,
+        "Gatto": 0,
+        "Murray": 4
+      },
+      "strictly_first_rates": {
+        "Quinn": 0.1875,
+        "Vulcano": 0.166667,
+        "Gatto": 0.0,
+        "Murray": 0.020833
+      },
+      "weakly_first_counts": {
+        "Quinn": 144,
+        "Vulcano": 152,
+        "Gatto": 108,
+        "Murray": 124
+      },
+      "weakly_first_rates": {
+        "Quinn": 0.75,
+        "Vulcano": 0.791667,
+        "Gatto": 0.5625,
+        "Murray": 0.645833
+      },
+      "all_four_tie_count": 108,
+      "tie_share": 0.5625,
+      "leader_subjects": [
+        "Quinn"
+      ],
+      "leader_strict_count": 36,
+      "leader_summary": "Quinn (36/192 cells strictly first)"
+    },
+    "permutations_U": {
+      "n_permutations": 24,
+      "distinct_values_by_slot": [
+        {
+          "subject_in_quinn_slot": "Quinn",
+          "copies": 6,
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "subject_in_quinn_slot": "Vulcano",
+          "copies": 6,
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "subject_in_quinn_slot": "Gatto",
+          "copies": 6,
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "subject_in_quinn_slot": "Murray",
+          "copies": 6,
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        }
+      ],
+      "distinct_values_sorted": [
+        0.614583,
+        0.192708,
+        0.036458,
+        0.0
+      ],
+      "observed_quinn_rate": 0.614583,
+      "observed_rank_among_distinct": 1,
+      "p_value_descriptive": 0.25,
+      "smallest_possible_p_note": "with four subjects the smallest p this test can give is 6/24 = 0.25",
+      "permutations": [
+        {
+          "permutation": [
+            "Quinn",
+            "Vulcano",
+            "Gatto",
+            "Murray"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Vulcano",
+            "Murray",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Gatto",
+            "Vulcano",
+            "Murray"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Gatto",
+            "Murray",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Murray",
+            "Vulcano",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Murray",
+            "Gatto",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 118,
+          "p_strictly_first": 0.614583
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Quinn",
+            "Gatto",
+            "Murray"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Quinn",
+            "Murray",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Gatto",
+            "Quinn",
+            "Murray"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Gatto",
+            "Murray",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Murray",
+            "Quinn",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Murray",
+            "Gatto",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 7,
+          "p_strictly_first": 0.036458
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Quinn",
+            "Vulcano",
+            "Murray"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Quinn",
+            "Murray",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Vulcano",
+            "Quinn",
+            "Murray"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Vulcano",
+            "Murray",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Murray",
+            "Quinn",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Murray",
+            "Vulcano",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Quinn",
+            "Vulcano",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Quinn",
+            "Gatto",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Vulcano",
+            "Quinn",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Vulcano",
+            "Gatto",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Gatto",
+            "Quinn",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Gatto",
+            "Vulcano",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 37,
+          "p_strictly_first": 0.192708
+        }
+      ]
+    },
+    "permutations_E": {
+      "n_permutations": 24,
+      "distinct_values_by_slot": [
+        {
+          "subject_in_quinn_slot": "Quinn",
+          "copies": 6,
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "subject_in_quinn_slot": "Vulcano",
+          "copies": 6,
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "subject_in_quinn_slot": "Gatto",
+          "copies": 6,
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "subject_in_quinn_slot": "Murray",
+          "copies": 6,
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        }
+      ],
+      "distinct_values_sorted": [
+        0.1875,
+        0.166667,
+        0.020833,
+        0.0
+      ],
+      "observed_quinn_rate": 0.1875,
+      "observed_rank_among_distinct": 1,
+      "p_value_descriptive": 0.25,
+      "smallest_possible_p_note": "with four subjects the smallest p this test can give is 6/24 = 0.25",
+      "permutations": [
+        {
+          "permutation": [
+            "Quinn",
+            "Vulcano",
+            "Gatto",
+            "Murray"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Vulcano",
+            "Murray",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Gatto",
+            "Vulcano",
+            "Murray"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Gatto",
+            "Murray",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Murray",
+            "Vulcano",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "permutation": [
+            "Quinn",
+            "Murray",
+            "Gatto",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Quinn",
+          "strictly_first_count": 36,
+          "p_strictly_first": 0.1875
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Quinn",
+            "Gatto",
+            "Murray"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Quinn",
+            "Murray",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Gatto",
+            "Quinn",
+            "Murray"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Gatto",
+            "Murray",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Murray",
+            "Quinn",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "permutation": [
+            "Vulcano",
+            "Murray",
+            "Gatto",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Vulcano",
+          "strictly_first_count": 32,
+          "p_strictly_first": 0.166667
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Quinn",
+            "Vulcano",
+            "Murray"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Quinn",
+            "Murray",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Vulcano",
+            "Quinn",
+            "Murray"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Vulcano",
+            "Murray",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Murray",
+            "Quinn",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Gatto",
+            "Murray",
+            "Vulcano",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Gatto",
+          "strictly_first_count": 0,
+          "p_strictly_first": 0.0
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Quinn",
+            "Vulcano",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Quinn",
+            "Gatto",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Vulcano",
+            "Quinn",
+            "Gatto"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Vulcano",
+            "Gatto",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Gatto",
+            "Quinn",
+            "Vulcano"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        },
+        {
+          "permutation": [
+            "Murray",
+            "Gatto",
+            "Vulcano",
+            "Quinn"
+          ],
+          "quinn_slot_source": "Murray",
+          "strictly_first_count": 4,
+          "p_strictly_first": 0.020833
+        }
+      ]
+    }
+  },
+  "m19b_resampling": {
+    "seed": 20261214,
+    "requested_draws": 1000,
+    "p_keep": 0.8,
+    "elapsed_seconds": 1.594,
+    "status": "COMPLETED",
+    "arms": {
+      "U": {
+        "draws_completed": 1000,
+        "mean": 0.433661,
+        "median": 0.518229,
+        "p05": 0.052083,
+        "p95": 0.614583,
+        "min": 0.03125,
+        "max": 0.692708,
+        "distinct_values_count": 118,
+        "share_above_025": 0.778,
+        "selected_cell_stability": 0.746
+      },
+      "S": {
+        "draws_completed": 1000,
+        "mean": 0.276328,
+        "median": 0.234375,
+        "p05": 0.03125,
+        "p95": 0.59375,
+        "min": 0.026042,
+        "max": 0.760417,
+        "distinct_values_count": 114,
+        "share_above_025": 0.45,
+        "selected_cell_stability": 0.388
+      },
+      "E": {
+        "draws_completed": 1000,
+        "mean": 0.200651,
+        "median": 0.1875,
+        "p05": 0.1875,
+        "p95": 0.3125,
+        "min": 0.1875,
+        "max": 0.4375,
+        "distinct_values_count": 31,
+        "share_above_025": 0.065,
+        "selected_cell_stability": 0.0
+      }
+    }
+  },
+  "m20_percentiles": {
+    "n_cells": 192,
+    "Q_star": {
+      "selected_value": "9011182229761907655166254440789113223580163597018086857961897984000000000000000000",
+      "at_or_above_count": 192,
+      "at_or_above_pct": 100.0,
+      "strictly_above_count": 191,
+      "strictly_above_pct": 99.48,
+      "tied_cells_count": 1
+    },
+    "margin": {
+      "selected_value": "9010982683670155912242342914817404989603238370181063887997108224000000000000000000",
+      "at_or_above_count": 192,
+      "at_or_above_pct": 100.0,
+      "strictly_above_count": 191,
+      "strictly_above_pct": 99.48,
+      "tied_cells_count": 1
+    }
+  },
+  "m21_demonstration": {
+    "label": "[DEMONSTRATION: follows from the formula by construction]",
+    "n_cells": 192,
+    "T1_ge_T0_count": 144,
+    "T1_ge_T0_share": 0.75,
+    "T2_ge_T0_count": 192,
+    "T2_ge_T0_share": 1.0,
+    "ratio_T1_T0_min": 0.36,
+    "ratio_T1_T0_max": 3.5333,
+    "ratio_T2_T0_min": 7.08,
+    "ratio_T2_T0_max": 25.9333,
+    "distinct_ratios_T1_T0": [
+      0.36,
+      1.2667,
+      3.5333
+    ],
+    "distinct_ratios_T2_T0": [
+      7.08,
+      12.4667,
+      25.9333
+    ],
+    "per_cell_sample": [
+      {
+        "cell": "I1.W1.C1.A1",
+        "ratio_T1_T0": 3.5333,
+        "ratio_T2_T0": 25.9333
+      },
+      {
+        "cell": "I1.W1.C1.A2",
+        "ratio_T1_T0": 1.2667,
+        "ratio_T2_T0": 12.4667
+      },
+      {
+        "cell": "I1.W1.C1.A3",
+        "ratio_T1_T0": 0.36,
+        "ratio_T2_T0": 7.08
+      },
+      {
+        "cell": "I1.W1.C1.A4",
+        "ratio_T1_T0": 3.5333,
+        "ratio_T2_T0": 25.9333
+      },
+      {
+        "cell": "I1.W1.C2.A1",
+        "ratio_T1_T0": 3.5333,
+        "ratio_T2_T0": 25.9333
+      },
+      {
+        "cell": "I1.W1.C2.A2",
+        "ratio_T1_T0": 1.2667,
+        "ratio_T2_T0": 12.4667
+      },
+      {
+        "cell": "I1.W1.C2.A3",
+        "ratio_T1_T0": 0.36,
+        "ratio_T2_T0": 7.08
+      },
+      {
+        "cell": "I1.W1.C2.A4",
+        "ratio_T1_T0": 3.5333,
+        "ratio_T2_T0": 25.9333
+      },
+      {
+        "cell": "I1.W1.C3.A1",
+        "ratio_T1_T0": 3.5333,
+        "ratio_T2_T0": 25.9333
+      },
+      {
+        "cell": "I1.W1.C3.A2",
+        "ratio_T1_T0": 1.2667,
+        "ratio_T2_T0": 12.4667
+      },
+      {
+        "cell": "I1.W1.C3.A3",
+        "ratio_T1_T0": 0.36,
+        "ratio_T2_T0": 7.08
+      },
+      {
+        "cell": "I1.W1.C3.A4",
+        "ratio_T1_T0": 3.5333,
+        "ratio_T2_T0": 25.9333
+      }
+    ]
+  },
+  "m22_persuasion": {
+    "status": "NOT YET RATED",
+    "brief_count": 8,
+    "seed": 20261215,
+    "sheet_file": "raters/rate_sheet.csv",
+    "key_file": "raters/rater_key.json"
+  },
+  "template_count": 48,
+  "selected_brief_links_count": 122
+}

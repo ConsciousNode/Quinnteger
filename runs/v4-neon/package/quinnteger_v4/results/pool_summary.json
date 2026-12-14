@@ -1,0 +1,411 @@
+{
+  "version": "4.0.0",
+  "collection_date": "2026-12-14",
+  "caps": {
+    "max_per_category": 25,
+    "max_per_subject": 150
+  },
+  "distinct_domains_count": 11,
+  "distinct_domains": [
+    "800poundgorillamedia.com",
+    "apple.com",
+    "harpercollins.com",
+    "jamesmurrayofficial.com",
+    "joegattoofficial.com",
+    "kycolonels.org",
+    "nopreshnetwork.com",
+    "penguinrandomhouse.com",
+    "rottentomatoes.com",
+    "tvguide.com",
+    "wikipedia.org"
+  ],
+  "total_raw_records": 453,
+  "total_qualifying": 451,
+  "dropped": [
+    {
+      "id": "Q-NR1",
+      "subject": "Quinn",
+      "reason": "NOT RETRIEVED"
+    },
+    {
+      "id": "M-NR1",
+      "subject": "Murray",
+      "reason": "NOT RETRIEVED"
+    }
+  ],
+  "duplicate_pairs": [],
+  "demotions": [],
+  "summary_based": [],
+  "equalization_K": {
+    "c1": 6,
+    "c2": 10,
+    "c3": 8,
+    "c4": 8,
+    "c5": 8,
+    "c6": 8,
+    "c7": 6,
+    "c8": 6
+  },
+  "equalized_total_per_subject": 60,
+  "equalized_at_full_quota": true,
+  "floor_misses": [],
+  "floor_status": "ALL_FLOORS_MET",
+  "subjects": {
+    "Quinn": {
+      "total": 122,
+      "SPECIFIC": 73,
+      "SHARED": 49,
+      "VERIFIED": 8,
+      "SINGLE-SOURCE": 114,
+      "by_category": {
+        "c1": {
+          "total": 20,
+          "SPECIFIC": 4,
+          "SHARED": 16,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 19,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c2": {
+          "total": 19,
+          "SPECIFIC": 19,
+          "SHARED": 0,
+          "VERIFIED": 4,
+          "SINGLE-SOURCE": 15,
+          "floor": 15,
+          "quota": 10,
+          "equalized_K": 10
+        },
+        "c3": {
+          "total": 13,
+          "SPECIFIC": 7,
+          "SHARED": 6,
+          "VERIFIED": 2,
+          "SINGLE-SOURCE": 11,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c4": {
+          "total": 16,
+          "SPECIFIC": 7,
+          "SHARED": 9,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 16,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c5": {
+          "total": 18,
+          "SPECIFIC": 15,
+          "SHARED": 3,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 17,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c6": {
+          "total": 15,
+          "SPECIFIC": 7,
+          "SHARED": 8,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 15,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c7": {
+          "total": 11,
+          "SPECIFIC": 10,
+          "SHARED": 1,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 11,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c8": {
+          "total": 10,
+          "SPECIFIC": 4,
+          "SHARED": 6,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 10,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        }
+      }
+    },
+    "Vulcano": {
+      "total": 114,
+      "SPECIFIC": 60,
+      "SHARED": 54,
+      "VERIFIED": 8,
+      "SINGLE-SOURCE": 106,
+      "by_category": {
+        "c1": {
+          "total": 20,
+          "SPECIFIC": 4,
+          "SHARED": 16,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 19,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c2": {
+          "total": 16,
+          "SPECIFIC": 12,
+          "SHARED": 4,
+          "VERIFIED": 3,
+          "SINGLE-SOURCE": 13,
+          "floor": 15,
+          "quota": 10,
+          "equalized_K": 10
+        },
+        "c3": {
+          "total": 15,
+          "SPECIFIC": 9,
+          "SHARED": 6,
+          "VERIFIED": 2,
+          "SINGLE-SOURCE": 13,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c4": {
+          "total": 17,
+          "SPECIFIC": 6,
+          "SHARED": 11,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 17,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c5": {
+          "total": 14,
+          "SPECIFIC": 13,
+          "SHARED": 1,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 13,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c6": {
+          "total": 12,
+          "SPECIFIC": 3,
+          "SHARED": 9,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 12,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c7": {
+          "total": 10,
+          "SPECIFIC": 9,
+          "SHARED": 1,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 10,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c8": {
+          "total": 10,
+          "SPECIFIC": 4,
+          "SHARED": 6,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 9,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        }
+      }
+    },
+    "Gatto": {
+      "total": 99,
+      "SPECIFIC": 62,
+      "SHARED": 37,
+      "VERIFIED": 5,
+      "SINGLE-SOURCE": 94,
+      "by_category": {
+        "c1": {
+          "total": 14,
+          "SPECIFIC": 5,
+          "SHARED": 9,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 14,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c2": {
+          "total": 15,
+          "SPECIFIC": 11,
+          "SHARED": 4,
+          "VERIFIED": 2,
+          "SINGLE-SOURCE": 13,
+          "floor": 15,
+          "quota": 10,
+          "equalized_K": 10
+        },
+        "c3": {
+          "total": 12,
+          "SPECIFIC": 8,
+          "SHARED": 4,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 11,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c4": {
+          "total": 15,
+          "SPECIFIC": 8,
+          "SHARED": 7,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 14,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c5": {
+          "total": 12,
+          "SPECIFIC": 12,
+          "SHARED": 0,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 11,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c6": {
+          "total": 12,
+          "SPECIFIC": 5,
+          "SHARED": 7,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 12,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c7": {
+          "total": 9,
+          "SPECIFIC": 8,
+          "SHARED": 1,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 9,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c8": {
+          "total": 10,
+          "SPECIFIC": 5,
+          "SHARED": 5,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 10,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        }
+      }
+    },
+    "Murray": {
+      "total": 116,
+      "SPECIFIC": 73,
+      "SHARED": 43,
+      "VERIFIED": 14,
+      "SINGLE-SOURCE": 102,
+      "by_category": {
+        "c1": {
+          "total": 19,
+          "SPECIFIC": 3,
+          "SHARED": 16,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 18,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c2": {
+          "total": 20,
+          "SPECIFIC": 19,
+          "SHARED": 1,
+          "VERIFIED": 10,
+          "SINGLE-SOURCE": 10,
+          "floor": 15,
+          "quota": 10,
+          "equalized_K": 10
+        },
+        "c3": {
+          "total": 12,
+          "SPECIFIC": 6,
+          "SHARED": 6,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 12,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c4": {
+          "total": 17,
+          "SPECIFIC": 9,
+          "SHARED": 8,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 16,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c5": {
+          "total": 15,
+          "SPECIFIC": 13,
+          "SHARED": 2,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 15,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c6": {
+          "total": 13,
+          "SPECIFIC": 7,
+          "SHARED": 6,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 12,
+          "floor": 12,
+          "quota": 8,
+          "equalized_K": 8
+        },
+        "c7": {
+          "total": 10,
+          "SPECIFIC": 9,
+          "SHARED": 1,
+          "VERIFIED": 1,
+          "SINGLE-SOURCE": 9,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        },
+        "c8": {
+          "total": 10,
+          "SPECIFIC": 7,
+          "SHARED": 3,
+          "VERIFIED": 0,
+          "SINGLE-SOURCE": 10,
+          "floor": 9,
+          "quota": 6,
+          "equalized_K": 6
+        }
+      }
+    }
+  }
+}

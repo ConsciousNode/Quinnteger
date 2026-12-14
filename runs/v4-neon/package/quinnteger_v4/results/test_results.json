@@ -1,0 +1,146 @@
+{
+  "version": "4.0.0",
+  "total_count": 23,
+  "passed_count": 23,
+  "mutants_killed": 23,
+  "tests": [
+    {
+      "id": "X1",
+      "mutant": "combine C3 takes 6 largest; Y signed; I2 counts same-domain pairs",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X2",
+      "mutant": "Forge reads the subject's name",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X3",
+      "mutant": "missing treated as 1 (empty product)",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X4",
+      "mutant": "equalization off",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X5",
+      "mutant": "checker shares Forge arithmetic / misses planted +1",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X6",
+      "mutant": "placebo permutes nothing / claims p < 0.25",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X7",
+      "mutant": "Brief prints a stored number",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X8",
+      "mutant": "seeds from the clock",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X9",
+      "mutant": "pick made by hand / Brief missing M16 line",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X10",
+      "mutant": "HTML view with Audit hidden",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X11",
+      "mutant": "printed 0 for missing rater sheet / unmasked leak",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X12",
+      "mutant": "NOT RETRIEVED fact cited or included",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X13",
+      "mutant": "renderer pastes raw capitalized verb statements",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X14",
+      "mutant": "support check M25.7 off",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X15",
+      "mutant": "resampling statistic that can only tie",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X16",
+      "mutant": "Arm U and Arm E share same code path",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X17",
+      "mutant": "scope typed by hand",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X18",
+      "mutant": "coverage threshold off or ignores short numbers",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X19",
+      "mutant": "anchor token rule M25.9 off",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X20",
+      "mutant": "Arm S is same code path as Arm U",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X21",
+      "mutant": "years hardcoded into report generator",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X22",
+      "mutant": "duplicate rule off or ignores numbers",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    },
+    {
+      "id": "X23",
+      "mutant": "VERIFIED granted for two listed domains without per-source check",
+      "baseline": "PASS",
+      "mutant_status": "KILLED"
+    }
+  ]
+}

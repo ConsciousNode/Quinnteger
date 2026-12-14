@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUINNTEGER v4.0.0 — Case File &amp; Audit</title>
+<style>
+  :root {
+    --bg: #121417;
+    --panel: #1b1f24;
+    --audit-bg: #f6f7f9;
+    --audit-ink: #1a202c;
+    --ink: #e8e6e1;
+    --muted: #9aa3ad;
+    --accent: #d4a359;
+    --border: #2e343d;
+    --audit-border: #d5dbe3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-bottom: 1px solid var(--border); padding-bottom: 0.75rem; margin-bottom: 1.5rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; color: var(--muted);
+  }
+  .brief-section {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+    padding: 2rem 2.25rem; margin-bottom: 2.5rem;
+  }
+  .brief-section h1 { margin-top: 0; color: var(--accent); font-size: 1.7rem; letter-spacing: 0.02em; }
+  .brief-section h2 { color: #e2c289; font-size: 1.15rem; margin-top: 1.8rem; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
+  .claim-box {
+    background: #14171c; border-left: 4px solid var(--accent); padding: 0.9rem 1.1rem;
+    font-size: 1.05rem; margin: 1.2rem 0;
+  }
+  .evidence-list li { margin-bottom: 0.55rem; font-size: 0.95rem; }
+  .deriv-list { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88rem; word-break: break-all; }
+  .m11b-footer, .m16-footer {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.85rem; color: #f0d7a8; background: #14171c; padding: 0.65rem 0.9rem;
+    border: 1px solid var(--border); border-radius: 4px; margin-top: 0.75rem;
+  }
+  .audit-section {
+    background: var(--audit-bg); color: var(--audit-ink);
+    border: 2px solid var(--audit-border); border-radius: 8px;
+    padding: 2rem 2.25rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .audit-section h2 { margin-top: 0; font-size: 1.5rem; border-bottom: 2px solid #cbd5e1; padding-bottom: 0.4rem; }
+  .audit-section h3 { margin-top: 1.6rem; font-size: 1.1rem; color: #0f172a; }
+  .notice {
+    background: #fff8e6; border-left: 4px solid #b45309; padding: 0.85rem 1rem;
+    font-size: 0.92rem; margin: 1rem 0 1.4rem;
+  }
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.85rem; margin: 1rem 0 1.5rem;
+  }
+  .kpi {
+    background: #ffffff; border: 1px solid var(--audit-border); border-radius: 6px; padding: 0.85rem 1rem;
+  }
+  .kpi .lbl { font-size: 0.78rem; text-transform: uppercase; color: #475569; letter-spacing: 0.04em; }
+  .kpi .val { font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-top: 0.25rem; word-break: break-all; }
+  table { width: 100%; border-collapse: collapse; margin: 0.85rem 0 1.35rem; font-size: 0.86rem; background: #fff; }
+  th, td { border: 1px solid var(--audit-border); padding: 0.45rem 0.55rem; text-align: left; }
+  th { background: #e9eef5; font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85em; }
+  @media print {
+    body { background: #fff; color: #000; }
+    .brief-section, .audit-section { display: block !important; visibility: visible !important; background: #fff; color: #000; border: 1px solid #999; }
+    .m16-footer { display: block !important; color: #000; background: #eee; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span>QUINNTEGER v4.0.0 &middot; Collection 2026-12-14</span>
+    <span>Code SHA-256: 7cbca59888ef3dbd… &middot; 2026-12-14T10:51:53Z</span>
+  </div>
+
+  <section id="brief" class="brief-section">
+    <h1>CASE FILE: Brian &quot;Q&quot; Quinn — Balanced Murranary (2026)</h1>
+<p class='claim-box'><strong>Claim:</strong> Brian &#x27;Q&#x27; Quinn failed the world by not making Balanced Murranary before Kham&#x27;s studio did.</p>
+<p>It was the kind of late-autumn evening when numbers start talking back. We opened the docket on Brian &quot;Q&quot; Quinn, ran 122 documented public credits through cell `I1.W2.C1.A3`, and let the iron arithmetic speak for itself.</p>
+<h2>Numbered Evidence Links</h2>
+<ol class='evidence-list'>
+<li>[Q-001] (k=2, running_product=2) The binder tab opens directly to the entry where Brian &quot;Q&quot; Quinn starred as main cast on Impractical Jokers across 294 episodes starting in 2011 [Q-001].</li>
+<li>[Q-002] (k=2, running_product=4) Set the dossier on the mahogany desk—it records that Brian &quot;Q&quot; Quinn starred on Impractical Jokers across 13 seasons from 2011 to 2026 [Q-002].</li>
+<li>[Q-003] (k=2, running_product=8) Every clerk on the beat can verify that Brian &quot;Q&quot; Quinn starred in Season 1 of Impractical Jokers which aired 16 episodes on truTV from 2011 to 2012 [Q-003].</li>
+<li>[Q-004] (k=2, running_product=16) Under a flickering desk lamp, the record notes that Brian &quot;Q&quot; Quinn continued in Season 2 of Impractical Jokers which ran 28 episodes on truTV from 2012 to 2013 [Q-004].</li>
+<li>[Q-005] (k=2, running_product=32) The typed carbon copy confirms that Brian &quot;Q&quot; Quinn appeared across Season 3 of Impractical Jokers with 31 episodes on truTV in 2014 [Q-005].</li>
+<li>[Q-006] (k=2, running_product=64) Slip the exhibit under the glass and it confirms that Brian &quot;Q&quot; Quinn continued in Season 4 of Impractical Jokers with 26 episodes on truTV in 2015 [Q-006].</li>
+<li>[Q-007] (k=2, running_product=128) In the margin of the midnight ledger, the entry notes that Brian &quot;Q&quot; Quinn remained in Season 5 of Impractical Jokers with 26 episodes on truTV in 2016 [Q-007].</li>
+<li>[Q-008] (k=2, running_product=256) The reference shelf holds a plain entry showing that Brian &quot;Q&quot; Quinn starred in Season 6 of Impractical Jokers with 26 episodes on truTV in 2017 [Q-008].</li>
+<li>[Q-009] (k=2, running_product=512) Down in the public archive, the ink confirms that Brian &quot;Q&quot; Quinn continued in Season 7 of Impractical Jokers with 26 episodes on truTV in 2018 [Q-009].</li>
+<li>[Q-010] (k=2, running_product=1024) A cold look at the credits proves that Brian &quot;Q&quot; Quinn starred in Season 8 of Impractical Jokers with 26 episodes on truTV from 2019 to 2020 [Q-010].</li>
+<li>[Q-011] (k=2, running_product=2048) Every line of the schedule checks out: Brian &quot;Q&quot; Quinn continued in Season 9 of Impractical Jokers with 26 episodes on truTV from 2021 to 2022 [Q-011].</li>
+<li>[Q-012] (k=2, running_product=4096) Check the midnight manifest and you will find that Brian &quot;Q&quot; Quinn starred in Season 10 of Impractical Jokers with 21 episodes across truTV and TBS from 2023 to 2024 [Q-012].</li>
+<li>[Q-013] (k=2, running_product=8192) The stamped exhibit leaves no ambiguity: Brian &quot;Q&quot; Quinn continued in Season 11 of Impractical Jokers with 19 episodes on TBS from 2024 to 2025 [Q-013].</li>
+<li>[Q-014] (k=2, running_product=16384) Every public directory in the stack agrees that Brian &quot;Q&quot; Quinn starred in Season 12 of Impractical Jokers with 18 episodes on TBS from 2025 to 2026 [Q-014].</li>
+<li>[Q-015] (k=2, running_product=32768) Read the fine print in the catalog and you learn that Brian &quot;Q&quot; Quinn returned for Season 13 of Impractical Jokers which premiered on TBS in July 2026 [Q-015].</li>
+<li>[Q-016] (k=2, running_product=65536) Under the green banker&#x27;s shade, the tally records that Brian &quot;Q&quot; Quinn appeared in 21 episodes of Impractical Jokers: After Party from 2017 to 2021 [Q-016].</li>
+<li>[Q-017] (k=2, running_product=131072) No alibi erases the docket entry showing that Brian &quot;Q&quot; Quinn appeared in 18 episodes of Impractical Jokers: Dinner Party from 2020 to 2021 [Q-017].</li>
+<li>[Q-018] (k=2, running_product=262144) Pull the ticker tape from the archive—it confirms that Brian &quot;Q&quot; Quinn balanced working as a New York City firefighter during the first two seasons of Impractical Jokers until 2013 [Q-018].</li>
+<li>[Q-019] (k=2, running_product=524288) Even the night watchman could read the stamp saying Brian &quot;Q&quot; Quinn featured in Impractical Jokers episode 144 The Q-Pay on August 3, 2017 [Q-019].</li>
+<li>[Q-020] (k=2, running_product=1048576) Turn the page of the case binder and see that Brian &quot;Q&quot; Quinn featured in Impractical Jokers episode 153 G.I. Jokers on November 2, 2017 [Q-020].</li>
+<li>[Q-021] (k=3, running_product=3145728) The rain-slicked ledger shows that Brian &quot;Q&quot; Quinn served as executive producer on the TruTV series Impractical Jokers [Q-021].</li>
+<li>[Q-022] (k=3, running_product=9437184) Cross-file the clippings and you see that Brian &quot;Q&quot; Quinn served as producer on Impractical Jokers: The Movie [Q-022].</li>
+<li>[Q-023] (k=3, running_product=28311552) A second pass through the clippings shows that Brian &quot;Q&quot; Quinn received a series creator credit on Impractical Jokers: The Movie [Q-023].</li>
+<li>[Q-024] (k=3, running_product=84934656) The final drawer of the archive holds the receipt that Brian &quot;Q&quot; Quinn served as executive producer on Impractical Jokers: After Party [Q-024].</li>
+<li>[Q-025] (k=3, running_product=254803968) The public registry keeps a straight face and logs that Brian &quot;Q&quot; Quinn served as executive producer on The Misery Index [Q-025].</li>
+<li>[Q-026] (k=3, running_product=764411904) The clerk&#x27;s rubber stamp seals the line showing that Brian &quot;Q&quot; Quinn served as executive producer on Impractical Jokers: Inside Jokes [Q-026].</li>
+<li>[Q-028] (k=3, running_product=2293235712) The chronological log enters a clean line noting that Brian &quot;Q&quot; Quinn served as executive producer on Jokers Wild [Q-028].</li>
+<li>[Q-029] (k=3, running_product=6879707136) The documented timeline places it on record that Brian &quot;Q&quot; Quinn served as executive producer of the 2025 TV movie Foul Play with Anthony Davis [Q-029].</li>
+<li>[Q-030] (k=3, running_product=20639121408) Open the manila folder and the first line reads that Brian &quot;Q&quot; Quinn worked in casting on the 1999 film Big Helium Dog [Q-030].</li>
+<li>[Q-031] (k=3, running_product=61917364224) No guesswork on the wire—the listing states that Brian &quot;Q&quot; Quinn played the role of Vance in the 1999 film Big Helium Dog [Q-031].</li>
+<li>[Q-032] (k=3, running_product=185752092672) There is no smoke in the margin—only the fact that Brian &quot;Q&quot; Quinn played a Private in the 1996 film Warshots [Q-032].</li>
+<li>[Q-033] (k=3, running_product=557256278016) Before the streetlights went out, the public record logged that Brian &quot;Q&quot; Quinn played Traffic Cop in the 2000 film Vulgar [Q-033].</li>
+<li>[Q-034] (k=3, running_product=1671768834048) Check the back of the playbill and the record shows that Brian &quot;Q&quot; Quinn played Austin in the 2017 film Victor Crowley [Q-034].</li>
+<li>[Q-035] (k=3, running_product=5015306502144) In the quiet of the archive room, the roster shows that Brian &quot;Q&quot; Quinn played Ranger Wright in the 2026 film Don&#x27;t Move [Q-035].</li>
+<li>[Q-036] (k=3, running_product=15045919506432) Pull the microfilm from the cabinet and it reads that Brian &quot;Q&quot; Quinn credited as special makeup effects artist on 44 [Q-036].</li>
+<li>[Q-037] (k=3, running_product=45137758519296) The archive stamp carries one clear line: Brian &quot;Q&quot; Quinn credited for special makeup effects and creature effects on Metamorphosis [Q-037].</li>
+<li>[Q-038] (k=3, running_product=135413275557888) The precinct blotter of public credits notes that Brian &quot;Q&quot; Quinn played Soup Man in episode 6 Full Moon Fever of Tacoma FD in 2019 [Q-038].</li>
+<li>[Q-039] (k=3, running_product=406239826673664) Not a rumour on the wire, only a printed credit that Brian &quot;Q&quot; Quinn played Mitch McEverly in the 2025 film Screamboat [Q-039].</li>
+<li>[Q-040] (k=3, running_product=1218719480020992) The master sheet of credits leaves no blank space: Brian &quot;Q&quot; Quinn played Dale in the 2026 VisionQuest episode Deadlock [Q-040].</li>
+<li>[Q-041] (k=4, running_product=4874877920083968) The index card in drawer four states that Brian &quot;Q&quot; Quinn co-hosted the podcast Tell &#x27;Em Steve-Dave! with Bryan Johnson and Walt Flanagan starting in 2010 [Q-041].</li>
+<li>[Q-042] (k=4, running_product=19499511680335872) Nothing fancy in the filing cabinet, just proof that Brian &quot;Q&quot; Quinn started on Tell &#x27;Em Steve-Dave! in February 2010 as off-mic audio engineer before becoming co-host [Q-042].</li>
+<li>[Q-043] (k=4, running_product=77998046721343488) On the public marquee of the record, Brian &quot;Q&quot; Quinn accumulated 412 episodes listed on Apple Podcasts for Tell &#x27;Em Steve-Dave! across 2010 to 2026 [Q-043].</li>
+<li>[Q-044] (k=4, running_product=311992186885373952) Follow the credits back to the source and Brian &quot;Q&quot; Quinn recorded Tell &#x27;Em Steve-Dave! episode 700 titled Making Hay 4: Do You Partake? [Q-044].</li>
+<li>[Q-045] (k=4, running_product=1247968747541495808) The public roll call leaves it in ink that Brian &quot;Q&quot; Quinn hosted Tell &#x27;Em Steve-Dave! under SModcast [Q-045].</li>
+<li>[Q-046] (k=4, running_product=4991874990165983232) In plain black type, the listing establishes that Brian &quot;Q&quot; Quinn co-hosted The Tenderloins Podcast starting in April 2012 on iTunes and the troupe website [Q-046].</li>
+<li>[Q-047] (k=4, running_product=19967499960663932928) The paper trail makes no detours: Brian &quot;Q&quot; Quinn co-hosted the podcast What Say You? with Sal Vulcano [Q-047].</li>
+<li>[Q-048] (k=4, running_product=79869999842655731712) Out past the harbor fog, the published listing confirms that Brian &quot;Q&quot; Quinn debuted The Tenderloins Radio Show on SiriusXM Radio channel 94 Comedy Greats on August 17, 2017 [Q-048].</li>
+<li>[Q-049] (k=4, running_product=319479999370622926848) The city desk kept the receipt showing that Brian &quot;Q&quot; Quinn performed radio sketches in the Tenderloins Theatre segment on SiriusXM channel 94 [Q-049].</li>
+<li>[Q-050] (k=4, running_product=1277919997482491707392) The binder tab opens directly to the entry where Brian &quot;Q&quot; Quinn voiced Bystander in the 2013 animated feature Jay &amp; Silent Bob&#x27;s Super Groovy Cartoon Movie! [Q-050].</li>
+<li>[Q-051] (k=4, running_product=5111679989929966829568) Set the dossier on the mahogany desk—it records that Brian &quot;Q&quot; Quinn performed a voice role as himself in 2 episodes of Loafy in 2020 [Q-051].</li>
+<li>[Q-052] (k=4, running_product=20446719959719867318272) Every clerk on the beat can verify that Brian &quot;Q&quot; Quinn maintained a 4.9 out of 5 rating across 6,131 ratings on Apple Podcasts for Tell &#x27;Em Steve-Dave! [Q-052].</li>
+<li>[Q-053] (k=4, running_product=81786879838879469273088) Under a flickering desk lamp, the record notes that Brian &quot;Q&quot; Quinn appeared as the subject of The Official Impractical Jokers Podcast launched in 2017 [Q-053].</li>
+<li>[Q-054] (k=5, running_product=408934399194397346365440) The typed carbon copy confirms that Brian &quot;Q&quot; Quinn joined the comedy troupe The Tenderloins in 2006 replacing original member Mike Boccio [Q-054].</li>
+<li>[Q-055] (k=5, running_product=2044671995971986731827200) Slip the exhibit under the glass and it confirms that Brian &quot;Q&quot; Quinn performed on live Impractical Jokers comedy tours in the US and UK starting in 2012 [Q-055].</li>
+<li>[Q-056] (k=5, running_product=10223359979859933659136000) In the margin of the midnight ledger, the entry notes that Brian &quot;Q&quot; Quinn toured with The Tenderloins on the Where&#x27;s Larry? live comedy tour [Q-056].</li>
+<li>[Q-057] (k=5, running_product=51116799899299668295680000) The reference shelf holds a plain entry showing that Brian &quot;Q&quot; Quinn toured with The Tenderloins on the Santiago Sent Us live tour [Q-057].</li>
+<li>[Q-058] (k=5, running_product=255583999496498341478400000) Down in the public archive, the ink confirms that Brian &quot;Q&quot; Quinn toured with The Tenderloins on the Cranjis McBasketball live tour [Q-058].</li>
+<li>[Q-059] (k=5, running_product=1277919997482491707392000000) A cold look at the credits proves that Brian &quot;Q&quot; Quinn performed on the 2023 DRIVE DRIVE DRIVE DRIVE DRIVE Tour [Q-059].</li>
+<li>[Q-060] (k=5, running_product=6389599987412458536960000000) Every line of the schedule checks out: Brian &quot;Q&quot; Quinn sold out Radio City Music Hall on live Tenderloins comedy tours [Q-060].</li>
+<li>[Q-061] (k=5, running_product=31947999937062292684800000000) Check the midnight manifest and you will find that Brian &quot;Q&quot; Quinn sold out Madison Square Garden with The Tenderloins [Q-061].</li>
+<li>[Q-062] (k=5, running_product=159739999685311463424000000000) The stamped exhibit leaves no ambiguity: Brian &quot;Q&quot; Quinn sold out London&#x27;s O2 Arena on international Tenderloins tours [Q-062].</li>
+<li>[Q-063] (k=5, running_product=798699998426557317120000000000) Every public directory in the stack agrees that Brian &quot;Q&quot; Quinn hosted the Impractical Jokers comedy cruise aboard Norwegian Cruise Lines from Miami from 2016 to 2020 [Q-063].</li>
+<li>[Q-064] (k=5, running_product=3993499992132786585600000000000) Read the fine print in the catalog and you learn that Brian &quot;Q&quot; Quinn returned to host the Impractical Jokers comedy cruise in 2024 with Eric Andre [Q-064].</li>
+<li>[Q-065] (k=5, running_product=19967499960663932928000000000000) Under the green banker&#x27;s shade, the tally records that Brian &quot;Q&quot; Quinn launched the two-day comedy festival Q West: Comedy Escape in Key West, Florida in 2025 [Q-065].</li>
+<li>[Q-066] (k=5, running_product=99837499803319664640000000000000) No alibi erases the docket entry showing that Brian &quot;Q&quot; Quinn returned for the second annual Q West: Comedy Escape festival in Key West in April 2026 [Q-066].</li>
+<li>[Q-067] (k=5, running_product=499187499016598323200000000000000) Pull the ticker tape from the archive—it confirms that Brian &quot;Q&quot; Quinn performed a sold-out televised stand-up show in Torrington, Connecticut for One Night Stand Up in 2015 [Q-067].</li>
+<li>[Q-068] (k=5, running_product=2495937495082991616000000000000000) Even the night watchman could read the stamp saying Brian &quot;Q&quot; Quinn performed at the Grand Opera House in Wilmington, DE for the 2016 special One Night at the Grand [Q-068].</li>
+<li>[Q-069] (k=5, running_product=12479687475414958080000000000000000) Turn the page of the case binder and see that Brian &quot;Q&quot; Quinn belonged to the Monsignor Farrell High School Improvisation Club on Staten Island [Q-069].</li>
+<li>[Q-070] (k=6, running_product=74878124852489748480000000000000000) The rain-slicked ledger shows that Brian &quot;Q&quot; Quinn starred in 50 episodes of The Misery Index from 2019 to 2021 [Q-070].</li>
+<li>[Q-071] (k=6, running_product=449268749114938490880000000000000000) Cross-file the clippings and you see that Brian &quot;Q&quot; Quinn made an uncredited appearance as Man in Airport in the 1999 film Dogma [Q-071].</li>
+<li>[Q-072] (k=6, running_product=2695612494689630945280000000000000000) A second pass through the clippings shows that Brian &quot;Q&quot; Quinn made a cameo as Dale in Season 2 episode Year of the Monkey of 12 Monkeys in 2016 [Q-072].</li>
+<li>[Q-073] (k=6, running_product=16173674968137785671680000000000000000) The final drawer of the archive holds the receipt that Brian &quot;Q&quot; Quinn appeared on Drunk History in 2017 for Alexander Graham Bell &amp; James Garfield/The Dambusters [Q-073].</li>
+<li>[Q-074] (k=6, running_product=97042049808826714030080000000000000000) The public registry keeps a straight face and logs that Brian &quot;Q&quot; Quinn appeared as Convention Attendee in the 2019 film Jay and Silent Bob Reboot [Q-074].</li>
+<li>[Q-075] (k=6, running_product=582252298852960284180480000000000000000) The clerk&#x27;s rubber stamp seals the line showing that Brian &quot;Q&quot; Quinn appeared as Dale in the 2020 MacGyver episode Mac + Desi + Riley + Aubrey [Q-075].</li>
+<li>[Q-076] (k=6, running_product=3493513793117761705082880000000000000000) The chronological log enters a clean line noting that Brian &quot;Q&quot; Quinn made a cameo as Dale in the second season episode Watcher of Star Trek: Picard in 2022 [Q-076].</li>
+<li>[Q-077] (k=6, running_product=20961082758706570230497280000000000000000) The documented timeline places it on record that Brian &quot;Q&quot; Quinn made a cameo as Auditioner in the 2022 film Clerks III [Q-077].</li>
+<li>[Q-078] (k=6, running_product=125766496552239421382983680000000000000000) Open the manila folder and the first line reads that Brian &quot;Q&quot; Quinn appeared on the February 10, 2023 episode of AEW Rampage with James Murray and Chris Jericho [Q-078].</li>
+<li>[Q-079] (k=6, running_product=754598979313436528297902080000000000000000) No guesswork on the wire—the listing states that Brian &quot;Q&quot; Quinn credited on All Elite Wrestling: Dynamite as Self [Q-079].</li>
+<li>[Q-080] (k=6, running_product=4527593875880619169787412480000000000000000) There is no smoke in the margin—only the fact that Brian &quot;Q&quot; Quinn credited on Late Night With Seth Meyers as Self [Q-080].</li>
+<li>[Q-081] (k=6, running_product=27165563255283715018724474880000000000000000) Before the streetlights went out, the public record logged that Brian &quot;Q&quot; Quinn credited on The Kelly Clarkson Show as Self [Q-081].</li>
+<li>[Q-082] (k=6, running_product=162993379531702290112346849280000000000000000) Check the back of the playbill and the record shows that Brian &quot;Q&quot; Quinn credited on Conan as Self [Q-082].</li>
+<li>[Q-083] (k=6, running_product=977960277190213740674081095680000000000000000) In the quiet of the archive room, the roster shows that Brian &quot;Q&quot; Quinn credited on Comic Book Men as Self [Q-083].</li>
+<li>[Q-084] (k=6, running_product=5867761663141282444044486574080000000000000000) Pull the microfilm from the cabinet and it reads that Brian &quot;Q&quot; Quinn credited on The Carbonaro Effect as Self [Q-084].</li>
+<li>[Q-085] (k=6, running_product=35206569978847694664266919444480000000000000000) The archive stamp carries one clear line: Brian &quot;Q&quot; Quinn credited on The Chris Gethard Show as Self [Q-085].</li>
+<li>[Q-086] (k=6, running_product=211239419873086167985601516666880000000000000000) The precinct blotter of public credits notes that Brian &quot;Q&quot; Quinn credited on The Last Drive-in With Joe Bob Briggs as Self [Q-086].</li>
+<li>[Q-087] (k=6, running_product=1267436519238517007913609100001280000000000000000) Not a rumour on the wire, only a printed credit that Brian &quot;Q&quot; Quinn credited as Actor in Don&#x27;t Move [Q-087].</li>
+<li>[Q-088] (k=7, running_product=8872055634669619055395263700008960000000000000000) The master sheet of credits leaves no blank space: Brian &quot;Q&quot; Quinn listed as a Famous Kentucky Colonel [Q-088].</li>
+<li>[Q-089] (k=7, running_product=62104389442687333387766845900062720000000000000000) The index card in drawer four states that Brian &quot;Q&quot; Quinn won the 2007 NBC It&#x27;s Your Show competition grand prize with The Tenderloins for the sketch Time Thugs [Q-089].</li>
+<li>[Q-090] (k=7, running_product=434730726098811333714367921300439040000000000000000) Nothing fancy in the filing cabinet, just proof that Brian &quot;Q&quot; Quinn won two 2010 Podcast Awards for People&#x27;s Choice and Best Comedy with Tell &#x27;Em Steve-Dave! [Q-090].</li>
+<li>[Q-091] (k=7, running_product=3043115082691679336000575449103073280000000000000000) On the public marquee of the record, Brian &quot;Q&quot; Quinn earned Best of 2010 audio podcast honors from iTunes for Tell &#x27;Em Steve-Dave! [Q-091].</li>
+<li>[Q-092] (k=7, running_product=21301805578841755352004028143721512960000000000000000) Follow the credits back to the source and Brian &quot;Q&quot; Quinn won the 2012 Stitcher Award for Best Entertainment &amp; Pop Culture with Tell &#x27;Em Steve-Dave! [Q-092].</li>
+<li>[Q-093] (k=7, running_product=149112639051892287464028197006050590720000000000000000) The public roll call leaves it in ink that Brian &quot;Q&quot; Quinn won the 2nd Annual Kevin Allison Excellence in Podcasting Award with Tell &#x27;Em Steve-Dave! [Q-093].</li>
+<li>[Q-094] (k=7, running_product=1043788473363246012248197379042354135040000000000000000) In plain black type, the listing establishes that Brian &quot;Q&quot; Quinn won Best New Show at the 2013 Stitcher Awards for What Say You? [Q-094].</li>
+<li>[Q-095] (k=7, running_product=7306519313542722085737381653296478945280000000000000000) The paper trail makes no detours: Brian &quot;Q&quot; Quinn earned three nominations at the 10th Annual Podcast Awards in 2015 for What Say You? [Q-095].</li>
+<li>[Q-096] (k=7, running_product=51145635194799054600161671573075352616960000000000000000) Out past the harbor fog, the published listing confirms that Brian &quot;Q&quot; Quinn won Best Comedy/Game Show at the 2021 MTV Movie &amp; TV Awards with Impractical Jokers [Q-096].</li>
+<li>[Q-097] (k=7, running_product=358019446363593382201131701011527468318720000000000000000) The city desk kept the receipt showing that Brian &quot;Q&quot; Quinn earned a 2018 Golden Trailer Award nomination for Most Innovative Advertising with Impractical Jokers [Q-097].</li>
+<li>[Q-098] (k=7, running_product=2506136124545153675407921907080692278231040000000000000000) The binder tab opens directly to the entry where Brian &quot;Q&quot; Quinn honored when Staten Island declared the first Monday of February Impractical Jokers Day in 2023 [Q-098].</li>
+<li>[Q-099] (k=7, running_product=17542952871816075727855453349564845947617280000000000000000) Set the dossier on the mahogany desk—it records that Brian &quot;Q&quot; Quinn featured in an official 2019 Mego Corporation line of retro-style action figures [Q-099].</li>
+<li>[Q-100] (k=7, running_product=122800670102712530094988173446953921633320960000000000000000) Every clerk on the beat can verify that Brian &quot;Q&quot; Quinn featured in the 2017 solo-spotlight TV special Critiquing Q on October 26, 2017 [Q-100].</li>
+<li>[Q-101] (k=7, running_product=859604690718987710664917214128677451433246720000000000000000) Under a flickering desk lamp, the record notes that Brian &quot;Q&quot; Quinn won the 2016 Impractical Jokers NCAA March Madness Showdown Sweet Sixteen bracket [Q-101].</li>
+<li>[Q-102] (k=7, running_product=6017232835032913974654420498900742160032727040000000000000000) The typed carbon copy confirms that Brian &quot;Q&quot; Quinn earned a 67% Rotten Tomatoes rating for Victor Crowley as highest-rated film credit [Q-102].</li>
+<li>[Q-103] (k=8, running_product=48137862680263311797235363991205937280261816320000000000000000) Slip the exhibit under the glass and it confirms that Brian &quot;Q&quot; Quinn served for eight years in the New York City Fire Department before full-time television work [Q-103].</li>
+<li>[Q-104] (k=8, running_product=385102901442106494377882911929647498242094530560000000000000000) In the margin of the midnight ledger, the entry notes that Brian &quot;Q&quot; Quinn serves on the advisory council for the Friends of Firefighters Gala in New York [Q-104].</li>
+<li>[Q-105] (k=8, running_product=3080823211536851955023063295437179985936756244480000000000000000) The reference shelf holds a plain entry showing that Brian &quot;Q&quot; Quinn revived the Rubsam &amp; Horrmann Brewing Company on Staten Island in August 2019 [Q-105].</li>
+<li>[Q-106] (k=8, running_product=24646585692294815640184506363497439887494049955840000000000000000) Down in the public archive, the ink confirms that Brian &quot;Q&quot; Quinn studied at Brooklyn College after attending Monsignor Farrell High School [Q-106].</li>
+<li>[Q-107] (k=8, running_product=197172685538358525121476050907979519099952399646720000000000000000) A cold look at the credits proves that Brian &quot;Q&quot; Quinn participated in drama and sports at Monsignor Farrell High School on Staten Island [Q-107].</li>
+<li>[Q-108] (k=8, running_product=1577381484306868200971808407263836152799619197173760000000000000000) Every line of the schedule checks out: Brian &quot;Q&quot; Quinn known publicly as Brian Q Quinn from Staten Island, New York [Q-108].</li>
+<li>[Q-109] (k=8, running_product=12619051874454945607774467258110689222396953577390080000000000000000) Check the midnight manifest and you will find that Brian &quot;Q&quot; Quinn documented as an improvisational comedian, actor, and producer from Staten Island [Q-109].</li>
+<li>[Q-110] (k=8, running_product=100952414995639564862195738064885513779175628619120640000000000000000) The stamped exhibit leaves no ambiguity: Brian &quot;Q&quot; Quinn placed Sal and Murr in Couples Therapy in the September 25, 2024 special Couple&#x27;s Therapy [Q-110].</li>
+<li>[Q-111] (k=8, running_product=807619319965116518897565904519084110233405028952965120000000000000000) Every public directory in the stack agrees that Brian &quot;Q&quot; Quinn hosted a behind-the-scenes look at Universal Appeal with Murr and Joey Fatone in May 2017 [Q-111].</li>
+<li>[Q-112] (k=8, running_product=6460954559720932151180527236152672881867240231623720960000000000000000) Read the fine print in the catalog and you learn that Brian &quot;Q&quot; Quinn won 3rd place Bronze medal in the 2018 special The Joker Games judged by Kayla Harrison and Soren Thompson [Q-112].</li>
+<li>[Q-113] (k=8, running_product=51687636477767457209444217889221383054937921852989767680000000000000000) Under the green banker&#x27;s shade, the tally records that Brian &quot;Q&quot; Quinn chosen by Enes Kanter as his number 1 pick in the 2018 special NCAA March Madness Breakdown [Q-113].</li>
+<li>[Q-114] (k=9, running_product=465188728299907114884997961002992447494441296676907909120000000000000000) No alibi erases the docket entry showing that Brian &quot;Q&quot; Quinn credited as Actor playing Private in Warshots in 1996 [Q-114].</li>
+<li>[Q-115] (k=9, running_product=4186698554699164033964981649026932027449971670092171182080000000000000000) Pull the ticker tape from the archive—it confirms that Brian &quot;Q&quot; Quinn debuted on truTV in the Impractical Jokers premiere on December 15, 2011 with 1.5 million viewers [Q-115].</li>
+<li>[Q-116] (k=9, running_product=37680286992292476305684834841242388247049745030829540638720000000000000000) Even the night watchman could read the stamp saying Brian &quot;Q&quot; Quinn reached over 32 million viewers during the first season of Impractical Jokers [Q-116].</li>
+<li>[Q-117] (k=9, running_product=339122582930632286751163513571181494223447705277465865748480000000000000000) Turn the page of the case binder and see that Brian &quot;Q&quot; Quinn filmed a 2008 scripted comedy pilot on Staten Island for Spike TV with The Tenderloins [Q-117].</li>
+<li>[Q-118] (k=9, running_product=3052103246375690580760471622140633448011029347497192791736320000000000000000) The rain-slicked ledger shows that Brian &quot;Q&quot; Quinn had a second Tenderloins pilot officially selected for the 2009 New York Television Festival [Q-118].</li>
+<li>[Q-119] (k=9, running_product=27468929217381215226844244599265701032099264127474735125626880000000000000000) Cross-file the clippings and you see that Brian &quot;Q&quot; Quinn starred in the February 21, 2020 theatrical release Impractical Jokers: The Movie [Q-119].</li>
+<li>[Q-120] (k=9, running_product=247220362956430937041598201393391309288893377147272616130641920000000000000000) A second pass through the clippings shows that Brian &quot;Q&quot; Quinn debuted his first solo two-day comedy festival Q West: Comedy Escape in 2025 [Q-120].</li>
+<li>[Q-121] (k=9, running_product=2224983266607878433374383812540521783600040394325453545175777280000000000000000) The final drawer of the archive holds the receipt that Brian &quot;Q&quot; Quinn celebrated 200 episodes of Impractical Jokers in the February 13, 2020 two-part television special [Q-121].</li>
+<li>[Q-122] (k=9, running_product=20024849399470905900369454312864696052400363548929081906581995520000000000000000) The public registry keeps a straight face and logs that Brian &quot;Q&quot; Quinn achieved 85% US television home clearance in syndication via Trifecta Entertainment &amp; Media in 2017 [Q-122].</li>
+<li>[Q-123] (k=9, running_product=180223644595238153103325088815782264471603271940361737159237959680000000000000000) The clerk&#x27;s rubber stamp seals the line showing that Brian &quot;Q&quot; Quinn appeared in the first episode of Impractical Jokers: Dinner Party on May 21, 2020 [Q-123].</li>
+</ol>
+<h2>Step-by-Step Arithmetic Derivation</h2>
+<ul class='deriv-list'>
+<li>Cell: `I1.W2.C1.A3` (Inclusion `I1`, Weights `W2`, Combine `C1`, Anchor `A3`)</li>
+<li>Kept links: `n = 122`</li>
+<li>Combine (`C1`: product of all 122 factors `k`): `combine = 180223644595238153103325088815782264471603271940361737159237959680000000000000000`</li>
+<li>Temporal gap (`Y`): target `T0` (Balanced Murranary, year 2026) minus anchor `A3` (birth year, year 1976): `Y = |2026 - 1976| = 50`</li>
+<li>Quinnteger (`Q* = combine * Y`): `180223644595238153103325088815782264471603271940361737159237959680000000000000000 * 50 = 9011182229761907655166254440789113223580163597018086857961897984000000000000000000`</li>
+</ul>
+<h2>Closing Statement</h2>
+<p>Close the ledger and lock the drawer. Every link held, every credit checked out, and the machine delivered one exact integer: Q* = 9011182229761907655166254440789113223580163597018086857961897984000000000000000000. On paper, under cell `I1.W2.C1.A3`, that is the proof.</p>
+<p class='m11b-footer'>Cell fact counts (arm U): Quinn=122, Vulcano=114, Gatto=99, Murray=116.</p>
+<p class='m16-footer'>Selected: cell I1.W2.C1.A3 of 192, by rule &quot;largest margin of Q*(Quinn) over the largest Q* of the three controls in the same cell (ties: larger Q*(Quinn), then lowest cell id)&quot; (see AUDIT.md). In this cell Q* is shared by 1 of 4 subjects.</p>
+  </section>
+
+  <section id="audit" class="audit-section">
+    <h2>What the machine did (Audit: M18–M22)</h2>
+    <div class="notice">
+      <strong>Disclosure (M11b):</strong> (i) Arm U's differences between subjects partly track how much is documented about each person, not what each did;
+      (ii) the formula's <code>Q*</code> depends only on the number of facts in each category, the anchor years, and the count of <code>VERIFIED</code> facts;
+      (iii) Arm E equalizes category counts across all four subjects and therefore ties by design in many cells.
+      The Brief and this Audit ship together and cannot be separated (M24).
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="lbl">Selected Cell (Arm U)</div><div class="val">I1.W2.C1.A3</div></div>
+      <div class="kpi"><div class="lbl">Multiverse Range (M18, T0)</div><div class="val">78.6715 log10</div></div>
+      <div class="kpi"><div class="lbl">Q* Percentile (M20)</div><div class="val">≥ 100.0% (&gt; 99.48%, ties=1)</div></div>
+      <div class="kpi"><div class="lbl">Independent Checker (M26)</div><div class="val">PASS (6912 cells) [SELF-CHECKED]</div></div>
+    </div>
+
+    <h3>Targets &amp; Anchors (from config)</h3>
+    <table>
+      <thead><tr><th>Target</th><th>Name</th><th>Year</th><th>Source Status</th></tr></thead>
+      <tbody><tr><td><code>T0</code></td><td>Balanced Murranary</td><td>2026</td><td>NOT RETRIEVED</td></tr><tr><td><code>T1</code></td><td>Setun (the balanced-ternary computer)</td><td>1958</td><td>RETRIEVED</td></tr><tr><td><code>T2</code></td><td>the slide rule</td><td>1622</td><td>RETRIEVED</td></tr></tbody>
+    </table>
+    <table>
+      <thead><tr><th>Subject</th><th>A1 (premiere)</th><th>A2 (first perf)</th><th>A3 (birth)</th><th>A4 (first show)</th></tr></thead>
+      <tbody><tr><td>Quinn</td><td>2011</td><td>1996</td><td>1976</td><td>2011</td></tr><tr><td>Vulcano</td><td>2011</td><td>1998</td><td>1976</td><td>2011</td></tr><tr><td>Gatto</td><td>2011</td><td>1998</td><td>1976</td><td>2011</td></tr><tr><td>Murray</td><td>2011</td><td>1997</td><td>1976</td><td>2011</td></tr></tbody>
+    </table>
+
+    <h3>Fact Pool Counts &amp; Scope (total / SPECIFIC, M11b)</h3>
+    <table>
+      <thead><tr><th>Subject</th><th>Total</th><th>SPECIFIC</th><th>VERIFIED</th><th>c1</th><th>c2</th><th>c3</th><th>c4</th><th>c5</th><th>c6</th><th>c7</th><th>c8</th></tr></thead>
+      <tbody><tr><td>Quinn</td><td>122</td><td>73</td><td>8</td><td>20/4</td><td>19/19</td><td>13/7</td><td>16/7</td><td>18/15</td><td>15/7</td><td>11/10</td><td>10/4</td></tr><tr><td>Vulcano</td><td>114</td><td>60</td><td>8</td><td>20/4</td><td>16/12</td><td>15/9</td><td>17/6</td><td>14/13</td><td>12/3</td><td>10/9</td><td>10/4</td></tr><tr><td>Gatto</td><td>99</td><td>62</td><td>5</td><td>14/5</td><td>15/11</td><td>12/8</td><td>15/8</td><td>12/12</td><td>12/5</td><td>9/8</td><td>10/5</td></tr><tr><td>Murray</td><td>116</td><td>73</td><td>14</td><td>19/3</td><td>20/19</td><td>12/6</td><td>17/9</td><td>15/13</td><td>13/7</td><td>10/9</td><td>10/7</td></tr></tbody>
+    </table>
+
+    <h3>Specificity &amp; Who Leads per Arm at T0 (Balanced Murranary, 2026) (M19)</h3>
+    <table>
+      <thead><tr><th>Arm</th><th>Quinn strict (weak)</th><th>Vulcano strict (weak)</th><th>Gatto strict (weak)</th><th>Murray strict (weak)</th><th>TIE SHARE</th><th>Who Leads (descriptive)</th></tr></thead>
+      <tbody><tr><td>Arm U (primary)</td><td>118/192 (148)</td><td>7/192 (37)</td><td>0/192 (27)</td><td>37/192 (67)</td><td>0.1406</td><td>Quinn (118/192 cells strictly first)</td></tr><tr><td>Arm S [DESCRIPTIVE]</td><td>49/192 (79)</td><td>7/192 (28)</td><td>0/192 (18)</td><td>106/192 (136)</td><td>0.0938</td><td>Murray (106/192 cells strictly first)</td></tr><tr><td>Arm E (equalized)</td><td>36/192 (144)</td><td>32/192 (152)</td><td>0/192 (108)</td><td>4/192 (124)</td><td>0.5625</td><td>Quinn (36/192 cells strictly first)</td></tr></tbody>
+    </table>
+    <p>Placebo permutations (24 label permutations, descriptive only): with four subjects the smallest p this test can give is 6/24 = 0.25.</p>
+
+    <h3>1,000-Draw Seeded Resampling across Arms U, S, and E (M19b)</h3>
+    <table>
+      <thead><tr><th>Arm</th><th>Draws</th><th>Mean P(Quinn strict)</th><th>Median</th><th>5th–95th pct</th><th>Distinct</th><th>Share &gt; 0.25</th><th>Selected-cell stability</th></tr></thead>
+      <tbody><tr><td>Arm U</td><td>1000</td><td>0.4337</td><td>0.5182</td><td>[0.0521, 0.6146]</td><td>118</td><td>0.7780</td><td>0.7460</td></tr><tr><td>Arm S</td><td>1000</td><td>0.2763</td><td>0.2344</td><td>[0.0312, 0.5938]</td><td>114</td><td>0.4500</td><td>0.3880</td></tr><tr><td>Arm E</td><td>1000</td><td>0.2007</td><td>0.1875</td><td>[0.1875, 0.3125]</td><td>31</td><td>0.0650</td><td>0.0000</td></tr></tbody>
+    </table>
+
+    <h3>Claim-Sensitivity — [DEMONSTRATION: follows from the formula by construction] (M21)</h3>
+    <p>
+      Comparing <code>T1</code> (Setun (the balanced-ternary computer), 1958) and
+      <code>T2</code> (the slide rule, 1622) against
+      <code>T0</code> (Balanced Murranary, 2026) across all 192 cells in Arm U:
+      <code>Q*(T1) &gt;= Q*(T0)</code> in <strong>144/192</strong> cells (75.00%, ratios 0.36–3.5333);
+      <code>Q*(T2) &gt;= Q*(T0)</code> in <strong>192/192</strong> cells (100.00%, ratios 7.08–25.9333).
+    </p>
+
+    <h3>Persuasion Packet (M22)</h3>
+    <p>Status: <strong>NOT YET RATED</strong> (8 masked Briefs in <code>raters/</code>, blank <code>raters/rate_sheet.csv</code>, scorer <code>raters/score_ratings.py</code>).</p>
+  </section>
+</div>
+</body>
+</html>

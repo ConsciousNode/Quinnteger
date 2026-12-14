@@ -1,0 +1,80 @@
+{
+  "subjects": [
+    "Quinn",
+    "Vulcano",
+    "Gatto",
+    "Murray"
+  ],
+  "case_subject": "Quinn",
+  "targets": [
+    "T0",
+    "T1",
+    "T2"
+  ],
+  "inclusion": {
+    "I1": {
+      "description": "all qualifying facts"
+    },
+    "I2": {
+      "description": "only VERIFIED facts"
+    },
+    "I3": {
+      "description": "exclude c7"
+    },
+    "I4": {
+      "description": "only c1-c5"
+    }
+  },
+  "weights": {
+    "W1": {
+      "c1": 2,
+      "c2": 2,
+      "c3": 2,
+      "c4": 2,
+      "c5": 2,
+      "c6": 2,
+      "c7": 2,
+      "c8": 2
+    },
+    "W2": {
+      "c1": 2,
+      "c2": 3,
+      "c3": 4,
+      "c4": 5,
+      "c5": 6,
+      "c6": 7,
+      "c7": 8,
+      "c8": 9
+    },
+    "W3": {
+      "c1": 2,
+      "c2": 2,
+      "c3": 3,
+      "c4": 3,
+      "c5": 4,
+      "c6": 4,
+      "c7": 9,
+      "c8": 9
+    }
+  },
+  "combine": {
+    "C1": {
+      "description": "product of k"
+    },
+    "C2": {
+      "description": "(sum of k) * n"
+    },
+    "C3": {
+      "description": "product of the 7 largest k (ties by ascending fact id; all if n < 7)"
+    },
+    "C4": {
+      "description": "(sum of k)^2"
+    }
+  },
+  "anchors": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ]
+}
