@@ -1,0 +1,185 @@
+{
+  "subjects": [
+    "Quinn",
+    "Vulcano",
+    "Gatto",
+    "Murray"
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "tenure",
+      "description": "years, seasons or episode counts on the show",
+      "quota": 6,
+      "pool_floor": 9
+    },
+    {
+      "id": "c2",
+      "name": "credits",
+      "description": "writing, producing, directing, roles",
+      "quota": 10,
+      "pool_floor": 15
+    },
+    {
+      "id": "c3",
+      "name": "audio",
+      "description": "podcasts, radio",
+      "quota": 8,
+      "pool_floor": 12
+    },
+    {
+      "id": "c4",
+      "name": "stage",
+      "description": "live shows, tours, the comedy group",
+      "quota": 8,
+      "pool_floor": 12
+    },
+    {
+      "id": "c5",
+      "name": "other screen",
+      "description": "TV and film outside the show",
+      "quota": 8,
+      "pool_floor": 12
+    },
+    {
+      "id": "c6",
+      "name": "recognition",
+      "description": "awards, lists, notable documented mentions",
+      "quota": 8,
+      "pool_floor": 12
+    },
+    {
+      "id": "c7",
+      "name": "persona",
+      "description": "public character as documented by a cited source; neutral or positive only",
+      "quota": 6,
+      "pool_floor": 9
+    },
+    {
+      "id": "c8",
+      "name": "firsts",
+      "description": "documented milestones",
+      "quota": 6,
+      "pool_floor": 9
+    }
+  ],
+  "arm_u_counts": {
+    "Quinn": {
+      "c1": 16,
+      "c2": 20,
+      "c3": 15,
+      "c4": 16,
+      "c5": 18,
+      "c6": 17,
+      "c7": 11,
+      "c8": 12
+    },
+    "Vulcano": {
+      "c1": 16,
+      "c2": 19,
+      "c3": 15,
+      "c4": 15,
+      "c5": 17,
+      "c6": 15,
+      "c7": 10,
+      "c8": 12
+    },
+    "Gatto": {
+      "c1": 12,
+      "c2": 19,
+      "c3": 14,
+      "c4": 16,
+      "c5": 13,
+      "c6": 13,
+      "c7": 10,
+      "c8": 11
+    },
+    "Murray": {
+      "c1": 16,
+      "c2": 21,
+      "c3": 14,
+      "c4": 16,
+      "c5": 17,
+      "c6": 15,
+      "c7": 10,
+      "c8": 12
+    }
+  },
+  "arm_u_totals": {
+    "Quinn": 125,
+    "Vulcano": 119,
+    "Gatto": 108,
+    "Murray": 121
+  },
+  "arm_e_k_per_category": {
+    "c1": 6,
+    "c2": 10,
+    "c3": 8,
+    "c4": 8,
+    "c5": 8,
+    "c6": 8,
+    "c7": 6,
+    "c8": 6
+  },
+  "arm_e_counts": {
+    "Quinn": {
+      "c1": 6,
+      "c2": 10,
+      "c3": 8,
+      "c4": 8,
+      "c5": 8,
+      "c6": 8,
+      "c7": 6,
+      "c8": 6
+    },
+    "Vulcano": {
+      "c1": 6,
+      "c2": 10,
+      "c3": 8,
+      "c4": 8,
+      "c5": 8,
+      "c6": 8,
+      "c7": 6,
+      "c8": 6
+    },
+    "Gatto": {
+      "c1": 6,
+      "c2": 10,
+      "c3": 8,
+      "c4": 8,
+      "c5": 8,
+      "c6": 8,
+      "c7": 6,
+      "c8": 6
+    },
+    "Murray": {
+      "c1": 6,
+      "c2": 10,
+      "c3": 8,
+      "c4": 8,
+      "c5": 8,
+      "c6": 8,
+      "c7": 6,
+      "c8": 6
+    }
+  },
+  "arm_e_totals": {
+    "Quinn": 60,
+    "Vulcano": 60,
+    "Gatto": 60,
+    "Murray": 60
+  },
+  "arm_e_equalized_all_categories": true,
+  "multiverse_u_rows": 2304,
+  "multiverse_e_rows": 2304,
+  "unsupported_dropped": 0,
+  "not_retrieved_excluded": 2,
+  "distinct_domains": [
+    "apple.com",
+    "fandom.com",
+    "jamesmurrayofficial.com",
+    "kycolonels.org",
+    "rottentomatoes.com",
+    "wikipedia.org"
+  ]
+}

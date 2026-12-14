@@ -1,0 +1,20 @@
+{
+  "tag": "[SELF-CHECKED]",
+  "arms": {
+    "U": {
+      "rows_checked": 2304,
+      "rows_observed": 2304,
+      "mismatches": 0,
+      "sample_mismatches": [],
+      "passed": true
+    },
+    "E": {
+      "rows_checked": 2304,
+      "rows_observed": 2304,
+      "mismatches": 0,
+      "sample_mismatches": [],
+      "passed": true
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "categories": [
+    {"id": "c1", "name": "tenure", "description": "years, seasons or episode counts on the show", "quota": 6, "pool_floor": 9},
+    {"id": "c2", "name": "credits", "description": "writing, producing, directing, roles", "quota": 10, "pool_floor": 15},
+    {"id": "c3", "name": "audio", "description": "podcasts, radio", "quota": 8, "pool_floor": 12},
+    {"id": "c4", "name": "stage", "description": "live shows, tours, the comedy group", "quota": 8, "pool_floor": 12},
+    {"id": "c5", "name": "other screen", "description": "TV and film outside the show", "quota": 8, "pool_floor": 12},
+    {"id": "c6", "name": "recognition", "description": "awards, lists, notable documented mentions", "quota": 8, "pool_floor": 12},
+    {"id": "c7", "name": "persona", "description": "public character as documented by a cited source; neutral or positive only", "quota": 6, "pool_floor": 9},
+    {"id": "c8", "name": "firsts", "description": "documented milestones", "quota": 6, "pool_floor": 9}
+  ],
+  "total_quota": 60,
+  "total_pool_floor": 90
+}

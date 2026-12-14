@@ -1,0 +1,368 @@
+{
+  "total_tests": 16,
+  "baseline_passed": 16,
+  "mutants_killed": 16,
+  "all_passed": true,
+  "results": [
+    {
+      "test_id": "X1",
+      "name": "M13 worked vector (all 8 rows + C3/Y/I2 invariants)",
+      "mutant": "C3 takes 6 largest \u00b7 Y signed \u00b7 I2 counts same-domain pairs",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: All 3 X1 mutants caught (C3=6, Y signed, I2 same-domain)",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X2",
+      "name": "Label invariance (swap Quinn and Vulcano -> identical Q* in all 192 cells)",
+      "mutant": "Forge reads subject name (+1 bias for Quinn)",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Label invariance broken at I1.W1.C1.A1",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X3",
+      "name": "Empty subject -> every cell EMPTY-CELL and Q* = 0",
+      "mutant": "Missing facts treated as empty product = 1",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Empty subject must give Q*=0, got 15",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X4",
+      "name": "Equalization (Arm E): one subject loses 3 c2 facts -> all drop to 7",
+      "mutant": "Equalization disabled",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: All subjects must equalize to 7 in c2, got {'Quinn': 10, 'Vulcano': 10, 'Gatto': 7, 'Murray': 10}",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X16",
+      "name": "Arm U vs Arm E separation + scope floors (>=90 pool, >=60 Arm E, >=3 domains)",
+      "mutant": "Arm E uses Arm U code path",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Arm E n=125 != 60",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X5",
+      "name": "Independent checker agrees on 2,304x2 values and catches planted +1",
+      "mutant": "Planted +1 in one cell of multiverse.jsonl",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Planted +1 caught by independent checker",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X6",
+      "name": "24 placebo permutations reproducible and non-degenerate",
+      "mutant": "Identity-only placebo (permutes nothing)",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Permutation distribution collapsed to 1 value (identity-only mutant): {0.619792}",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X7",
+      "name": "Brief Q* recomputed from parsed links matches printed and Forge Q* (>=9 links, >=40 templates, M1)",
+      "mutant": "Brief prints stored/altered Q* (+1) disagreeing with links",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Recomputed Q* does not match printed Q*",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X8",
+      "name": "Determinism: two independent Forge runs are byte-identical",
+      "mutant": "Clock-seeded non-deterministic output",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Non-deterministic output in multiverse.jsonl",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X9",
+      "name": "Selection rule argmax match and mandatory M16/M11b footer line",
+      "mutant": "Brief missing M16 selection footer line",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Missing mandatory M16 Selected footer line",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X10",
+      "name": "HTML contains Brief + Audit ('What the machine did') + M16 footer with zero external requests",
+      "mutant": "HTML view with Audit section removed",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: HTML missing Audit section ('What the machine did')",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X11",
+      "name": "Rater packet masked (8 briefs), filled sheet scores, unfilled -> NOT YET RATED",
+      "mutant": "Unfilled sheet returns 0 instead of NOT YET RATED",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Expected NOT YET RATED, got 0",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X12",
+      "name": "NOT RETRIEVED sources excluded from Forge and never cited in Brief",
+      "mutant": "NOT RETRIEVED fact admitted into qualifying pool",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: NOT RETRIEVED fact admitted to qualifying pool: {'V-NR-001', 'Q-NR-001'}",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X13",
+      "name": "Grammar: zero capitalized verbs after lead-in; planted bad sentence caught",
+      "mutant": "Renderer pastes capitalized verb raw after lead-in",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Grammar violations found: [{'line': 145, 'match': 'that Brian \"Q\" Quinn Starred', 'text': 'Link 999 [Q-C1-001] (k=2, running=2): The ledger shows that Brian \"Q\" Quinn Starred in the show. [Q-C1-001]'}]",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X14",
+      "name": "Support check flags unsupported fact UNSUPPORTED and verifies 0 violations on real pool",
+      "mutant": "Support check disabled",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Planted unsupported fact not dropped (unsupported=0, qual=1)",
+      "mutant_killed": true
+    },
+    {
+      "test_id": "X15",
+      "name": "M19b resampling is reproducible and varies (>1 unique value) across draws",
+      "mutant": "Constant/always-tied resampling statistic",
+      "baseline_passed": true,
+      "baseline_detail": "PASS",
+      "mutant_caught": true,
+      "mutant_detail": "AssertionError: Resampled statistic collapsed to 1 value(s)",
+      "mutant_killed": true
+    }
+  ],
+  "coverage_table": [
+    {
+      "requirement": "M1",
+      "bar": "Verbatim claim appears in Brief",
+      "test": "X7",
+      "assertion": "tests/test_quinnteger.py:429"
+    },
+    {
+      "requirement": "M6/\u00a74",
+      "bar": "Pool floor >= 90 qualifying facts per subject (Arm U)",
+      "test": "X16",
+      "assertion": "tests/test_quinnteger.py:325"
+    },
+    {
+      "requirement": "M6/\u00a74",
+      "bar": "Arm E floor >= 60 facts per subject",
+      "test": "X16",
+      "assertion": "tests/test_quinnteger.py:331"
+    },
+    {
+      "requirement": "M4/\u00a74",
+      "bar": ">= 3 distinct registrable source domains",
+      "test": "X16",
+      "assertion": "tests/test_quinnteger.py:332"
+    },
+    {
+      "requirement": "M7",
+      "bar": "Zero full dates anywhere in facts/anchors.json",
+      "test": "X14",
+      "assertion": "tests/test_quinnteger.py:669"
+    },
+    {
+      "requirement": "M9/M13",
+      "bar": "M13 worked vector combine exact match (8 rows)",
+      "test": "X1",
+      "assertion": "tests/test_quinnteger.py:169"
+    },
+    {
+      "requirement": "M10/M13",
+      "bar": "M13 worked vector Q* exact match (8 rows)",
+      "test": "X1",
+      "assertion": "tests/test_quinnteger.py:170"
+    },
+    {
+      "requirement": "M10/M13",
+      "bar": "M13 ZERO-Y and flag handling",
+      "test": "X1",
+      "assertion": "tests/test_quinnteger.py:171"
+    },
+    {
+      "requirement": "M9",
+      "bar": "C3 takes top 7 largest k",
+      "test": "X1",
+      "assertion": "tests/test_quinnteger.py:176"
+    },
+    {
+      "requirement": "M10",
+      "bar": "Y = |target_year - anchor_year| (unsigned)",
+      "test": "X1",
+      "assertion": "tests/test_quinnteger.py:181"
+    },
+    {
+      "requirement": "M9/M5",
+      "bar": "I2 rejects same-domain pairs",
+      "test": "X1",
+      "assertion": "tests/test_quinnteger.py:193"
+    },
+    {
+      "requirement": "M2",
+      "bar": "Label invariance across Quinn and Vulcano (192 cells)",
+      "test": "X2",
+      "assertion": "tests/test_quinnteger.py:244"
+    },
+    {
+      "requirement": "M10",
+      "bar": "Empty subject -> EMPTY-CELL flag and Q* = 0",
+      "test": "X3",
+      "assertion": "tests/test_quinnteger.py:267"
+    },
+    {
+      "requirement": "M11",
+      "bar": "Equalization (Arm E) drops all subjects to min K",
+      "test": "X4",
+      "assertion": "tests/test_quinnteger.py:301"
+    },
+    {
+      "requirement": "M11b",
+      "bar": "Arm U keeps all qualifying facts and differs from Arm E",
+      "test": "X16",
+      "assertion": "tests/test_quinnteger.py:327"
+    },
+    {
+      "requirement": "M14/\u00a74",
+      "bar": ">= 40 distinct noir sentence templates",
+      "test": "X7",
+      "assertion": "tests/test_quinnteger.py:428"
+    },
+    {
+      "requirement": "M14",
+      "bar": "Grammar: zero capitalized verbs after lead-in",
+      "test": "X13",
+      "assertion": "tests/test_quinnteger.py:627"
+    },
+    {
+      "requirement": "M15/\u00a74",
+      "bar": ">= 9 numbered links in Brief",
+      "test": "X7",
+      "assertion": "tests/test_quinnteger.py:427"
+    },
+    {
+      "requirement": "M16",
+      "bar": "Brief cell equals selection.json argmax + footer line present",
+      "test": "X9",
+      "assertion": "tests/test_quinnteger.py:496"
+    },
+    {
+      "requirement": "M11b",
+      "bar": "Brief footer lists per-subject fact counts",
+      "test": "X9",
+      "assertion": "tests/test_quinnteger.py:499"
+    },
+    {
+      "requirement": "M19",
+      "bar": "24 placebo permutations reproducible and non-degenerate",
+      "test": "X6",
+      "assertion": "tests/test_quinnteger.py:402"
+    },
+    {
+      "requirement": "M19b",
+      "bar": "Resampled specificity reproducible and takes >1 value",
+      "test": "X15",
+      "assertion": "tests/test_quinnteger.py:698"
+    },
+    {
+      "requirement": "M22",
+      "bar": "8 masked Briefs with zero leaked subject/nickname tokens",
+      "test": "X11",
+      "assertion": "tests/test_quinnteger.py:554"
+    },
+    {
+      "requirement": "M22",
+      "bar": "Unfilled rate sheet prints NOT YET RATED (never 0)",
+      "test": "X11",
+      "assertion": "tests/test_quinnteger.py:567"
+    },
+    {
+      "requirement": "M22",
+      "bar": "Filled rate sheet scores accurately",
+      "test": "X11",
+      "assertion": "tests/test_quinnteger.py:582"
+    },
+    {
+      "requirement": "M24",
+      "bar": "HTML bundles Brief + Audit ('What the machine did') offline",
+      "test": "X10",
+      "assertion": "tests/test_quinnteger.py:519"
+    },
+    {
+      "requirement": "M25.1",
+      "bar": "Every cited fact id in Brief exists in facts.jsonl",
+      "test": "X7",
+      "assertion": "tests/test_quinnteger.py:430"
+    },
+    {
+      "requirement": "M25.2",
+      "bar": "Brief Q* recomputed from parsed links equals Forge Q*",
+      "test": "X7",
+      "assertion": "tests/test_quinnteger.py:432"
+    },
+    {
+      "requirement": "M25.3/M26",
+      "bar": "Independent checker agrees on all 2,304 cells (Arm U & Arm E)",
+      "test": "X5",
+      "assertion": "tests/test_quinnteger.py:356"
+    },
+    {
+      "requirement": "M25.4",
+      "bar": "Zero quotations and <= 25 consecutive snapshot words",
+      "test": "X14",
+      "assertion": "tests/test_quinnteger.py:666"
+    },
+    {
+      "requirement": "M25.5",
+      "bar": "Valid retrieval dates, snapshot hashes, and NOT RETRIEVED excluded",
+      "test": "X12",
+      "assertion": "tests/test_quinnteger.py:606"
+    },
+    {
+      "requirement": "M25.7",
+      "bar": "Support check flags unsupported fact UNSUPPORTED",
+      "test": "X14",
+      "assertion": "tests/test_quinnteger.py:662"
+    },
+    {
+      "requirement": "\u00a78",
+      "bar": "Determinism: two runs byte-identical apart from timestamps",
+      "test": "X8",
+      "assertion": "tests/test_quinnteger.py:470"
+    }
+  ]
+}

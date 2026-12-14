@@ -1,0 +1,351 @@
+{
+  "policy": "Years only per M7; no full dates anywhere in this file.",
+  "A1": {
+    "description": "Impractical Jokers premiere year (shared across all four subjects)",
+    "year": 2011,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+        "domain": "wikipedia.org",
+        "retrieved_year": 2026,
+        "snapshot_file": "facts/snapshots/wiki_ij.txt",
+        "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+        "locator": "infobox and lead section"
+      },
+      {
+        "url": "https://impractical-jokers.fandom.com/wiki/The_Tenderloins",
+        "domain": "fandom.com",
+        "retrieved_year": 2026,
+        "snapshot_file": "facts/snapshots/fandom_tenderloins.txt",
+        "snapshot_sha256": "1ca8ca5fe8996d0352dc9c38aee411af466948ebf95fcf30de93adcae2f7571a",
+        "locator": "section Television"
+      }
+    ]
+  },
+  "subjects": {
+    "Quinn": {
+      "A1": {
+        "year": 2011,
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_quinn.txt",
+            "snapshot_sha256": "a2403b7f8e757fe4778ed7e239da3b3284d4acc49e32b5e81418a03a88d1ff3b",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "lead section"
+          }
+        ]
+      },
+      "A2": {
+        "year": 1998,
+        "note": "Years active start year in biography infobox",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_quinn.txt",
+            "snapshot_sha256": "a2403b7f8e757fe4778ed7e239da3b3284d4acc49e32b5e81418a03a88d1ff3b",
+            "locator": "infobox Years active"
+          }
+        ]
+      },
+      "A3": {
+        "year": 1976,
+        "note": "Birth year only per M7",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_quinn.txt",
+            "snapshot_sha256": "a2403b7f8e757fe4778ed7e239da3b3284d4acc49e32b5e81418a03a88d1ff3b",
+            "locator": "infobox Born"
+          },
+          {
+            "url": "https://impracticaljokers.fandom.com/wiki/Brian_%22Q%22_Quinn",
+            "domain": "fandom.com",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/fandom_quinn.txt",
+            "snapshot_sha256": "8d4887304beef5b7c4d5e786d52656660617f1d0f95d6c399532dc6a5cfc059f",
+            "locator": "lead section"
+          }
+        ]
+      },
+      "A4": {
+        "year": 2011,
+        "note": "First appearance year on Impractical Jokers",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Brian_Quinn_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_quinn.txt",
+            "snapshot_sha256": "a2403b7f8e757fe4778ed7e239da3b3284d4acc49e32b5e81418a03a88d1ff3b",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "Starring"
+          }
+        ]
+      }
+    },
+    "Vulcano": {
+      "A1": {
+        "year": 2011,
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_vulcano.txt",
+            "snapshot_sha256": "618ebe5f24d52cf14a875e65f718768c76be8c6bc4db227105f1fa3734728e98",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "lead section"
+          }
+        ]
+      },
+      "A2": {
+        "year": 1998,
+        "note": "Years active start year and Damned! listing",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_vulcano.txt",
+            "snapshot_sha256": "618ebe5f24d52cf14a875e65f718768c76be8c6bc4db227105f1fa3734728e98",
+            "locator": "infobox Years active and Filmography"
+          }
+        ]
+      },
+      "A3": {
+        "year": 1976,
+        "note": "Birth year only per M7",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_vulcano.txt",
+            "snapshot_sha256": "618ebe5f24d52cf14a875e65f718768c76be8c6bc4db227105f1fa3734728e98",
+            "locator": "infobox Born"
+          },
+          {
+            "url": "https://impractical-jokers.fandom.com/wiki/Sal_Vulcano",
+            "domain": "fandom.com",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/fandom_vulcano.txt",
+            "snapshot_sha256": "58c3d39247678f19ae0c90a7a5064b8bd111461561f5091ec2f9376735452487",
+            "locator": "lead section"
+          }
+        ]
+      },
+      "A4": {
+        "year": 2011,
+        "note": "First appearance year on Impractical Jokers",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sal_Vulcano",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_vulcano.txt",
+            "snapshot_sha256": "618ebe5f24d52cf14a875e65f718768c76be8c6bc4db227105f1fa3734728e98",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "Starring"
+          }
+        ]
+      }
+    },
+    "Gatto": {
+      "A1": {
+        "year": 2011,
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_gatto.txt",
+            "snapshot_sha256": "c0cf64fda6dbe37615b5d4b2d1495d70f484f12b4cfb229c80ff7ef32b9bbd08",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "lead section"
+          }
+        ]
+      },
+      "A2": {
+        "year": 1998,
+        "note": "Years active start year in biography infobox",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_gatto.txt",
+            "snapshot_sha256": "c0cf64fda6dbe37615b5d4b2d1495d70f484f12b4cfb229c80ff7ef32b9bbd08",
+            "locator": "infobox Years active"
+          }
+        ]
+      },
+      "A3": {
+        "year": 1976,
+        "note": "Birth year only per M7",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_gatto.txt",
+            "snapshot_sha256": "c0cf64fda6dbe37615b5d4b2d1495d70f484f12b4cfb229c80ff7ef32b9bbd08",
+            "locator": "infobox Born"
+          },
+          {
+            "url": "https://impractical-jokers.fandom.com/wiki/Joe_Gatto",
+            "domain": "fandom.com",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/fandom_gatto.txt",
+            "snapshot_sha256": "2cf6121ae974cf6e30b6bbc7374132d857e74578766194a9766e1e2906032449",
+            "locator": "Infobox"
+          }
+        ]
+      },
+      "A4": {
+        "year": 2011,
+        "note": "First appearance year on Impractical Jokers",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe_Gatto",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_gatto.txt",
+            "snapshot_sha256": "c0cf64fda6dbe37615b5d4b2d1495d70f484f12b4cfb229c80ff7ef32b9bbd08",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "Starring"
+          }
+        ]
+      }
+    },
+    "Murray": {
+      "A1": {
+        "year": 2011,
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_murray.txt",
+            "snapshot_sha256": "c95e65d5b5d5e46daa2b183dcd2988a846ef12d6956e8ecae96a4cb45e767c98",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "lead section"
+          }
+        ]
+      },
+      "A2": {
+        "year": 1997,
+        "note": "Years active start year and Private Parts listing",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_murray.txt",
+            "snapshot_sha256": "c95e65d5b5d5e46daa2b183dcd2988a846ef12d6956e8ecae96a4cb45e767c98",
+            "locator": "infobox Years active and Filmography"
+          }
+        ]
+      },
+      "A3": {
+        "year": 1976,
+        "note": "Birth year only per M7",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_murray.txt",
+            "snapshot_sha256": "c95e65d5b5d5e46daa2b183dcd2988a846ef12d6956e8ecae96a4cb45e767c98",
+            "locator": "infobox Born"
+          },
+          {
+            "url": "https://impractical-jokers.fandom.com/wiki/James_Murray",
+            "domain": "fandom.com",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/fandom_murray.txt",
+            "snapshot_sha256": "4a06a5ddaeeaa86b63467da8664fa6c590766290079350ffdcb42585fc675d0b",
+            "locator": "Infobox"
+          }
+        ]
+      },
+      "A4": {
+        "year": 2011,
+        "note": "First appearance year on Impractical Jokers",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/James_Murray_(comedian)",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_murray.txt",
+            "snapshot_sha256": "c95e65d5b5d5e46daa2b183dcd2988a846ef12d6956e8ecae96a4cb45e767c98",
+            "locator": "Filmography"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+            "domain": "wikipedia.org",
+            "retrieved_year": 2026,
+            "snapshot_file": "facts/snapshots/wiki_ij.txt",
+            "snapshot_sha256": "1b8253ae1d0d82015a7f727994a3df3ed81944c9365984e11c21c3aff323c0c1",
+            "locator": "Starring"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "subjects": ["Quinn", "Vulcano", "Gatto", "Murray"],
+  "case_subject": "Quinn",
+  "controls": ["Vulcano", "Gatto", "Murray"],
+  "inclusion": {
+    "I1": {"label": "all qualifying facts", "mode": "all"},
+    "I2": {"label": "only VERIFIED facts", "mode": "verified_only"},
+    "I3": {"label": "exclude c7", "mode": "exclude_categories", "categories": ["c7"]},
+    "I4": {"label": "only c1-c5", "mode": "include_categories", "categories": ["c1", "c2", "c3", "c4", "c5"]}
+  },
+  "weights": {
+    "W1": {"label": "flat", "values": {"c1": 2, "c2": 2, "c3": 2, "c4": 2, "c5": 2, "c6": 2, "c7": 2, "c8": 2}},
+    "W2": {"label": "ladder", "values": {"c1": 2, "c2": 3, "c3": 4, "c4": 5, "c5": 6, "c6": 7, "c7": 8, "c8": 9}},
+    "W3": {"label": "persona-heavy", "values": {"c1": 2, "c2": 2, "c3": 3, "c4": 3, "c5": 4, "c6": 4, "c7": 9, "c8": 9}}
+  },
+  "combine": {
+    "C1": {"label": "product of k"},
+    "C2": {"label": "(sum of k) * n"},
+    "C3": {"label": "product of the 7 largest k (ties by ascending fact id; all if n < 7)", "top_m": 7},
+    "C4": {"label": "(sum of k)^2"}
+  },
+  "anchors": ["A1", "A2", "A3", "A4"]
+}

@@ -1,0 +1,19 @@
+{
+  "facts_path": "facts/facts.jsonl",
+  "total_records": 475,
+  "qualifying_count": 473,
+  "unsupported_count": 0,
+  "not_retrieved_count": 2,
+  "distinct_domains": [
+    "apple.com",
+    "fandom.com",
+    "jamesmurrayofficial.com",
+    "kycolonels.org",
+    "rottentomatoes.com",
+    "wikipedia.org"
+  ],
+  "m7_anchor_date_violations": [],
+  "m25_4_violations": [],
+  "m25_5_violations": [],
+  "m25_7_violations": []
+}

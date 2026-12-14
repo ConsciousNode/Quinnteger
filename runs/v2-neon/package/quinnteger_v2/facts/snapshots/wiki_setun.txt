@@ -1,0 +1,14 @@
+Setun - Wikipedia
+URL: https://en.wikipedia.org/wiki/Setun
+Retrieved: 2026-12-13
+
+Setun (Russian: Сетунь ) was a computer developed in 1958 at Moscow State University. It was built under the leadership of Sergei Sobolev and Nikolay Brusentsov. It was the first modern ternary computer, using the balanced ternary numeral system and three-valued ternary logic instead of the two-valued binary logic prevalent in other computers.
+
+Developer: Sergei Sobolev and Nikolay Brusentsov at Moscow State University
+Manufacturer: Kazan Mathematical plant
+Released: 1959; 67 years ago (1959)
+Lifespan: 1959–1965
+Units sold: 50
+Successor: Setun-70
+
+In 1958, the team grew to 20 people, and the first model of the Setun computer was assembled. The name Setun comes from the eponymous river near the University.

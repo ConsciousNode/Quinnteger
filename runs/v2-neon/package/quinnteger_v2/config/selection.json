@@ -1,0 +1,8 @@
+{
+  "arm": "U",
+  "subject": "Quinn",
+  "target": "T0",
+  "rule_name": "argmax_margin_over_best_control",
+  "rule_description": "In arm U at T0, choose the cell maximizing Q*(Quinn) - max(Q*(controls)); break ties by larger Q*(Quinn), then lowest cell id.",
+  "tie_breakers": ["larger_Q_star_Quinn", "lowest_cell_id"]
+}

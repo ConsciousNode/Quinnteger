@@ -1,0 +1,55 @@
+{
+  "targets": [
+    {
+      "id": "T0",
+      "name": "Balanced Murranary",
+      "year": 2026,
+      "spec_year": 2026,
+      "verified_year": null,
+      "verification_status": "NOT RETRIEVED",
+      "note": "Spec states 2026 (repo https://github.com/ConsciousNode/Murranary, PREREGISTRATION.md). Live retrieval of GitHub URL was denied by browse policy; spec year 2026 used per M3.",
+      "source": {
+        "url": "https://github.com/ConsciousNode/Murranary",
+        "domain": "github.com",
+        "retrieved": "2026-12-13",
+        "snapshot_file": null,
+        "snapshot_sha256": null,
+        "locator": "PREREGISTRATION.md"
+      }
+    },
+    {
+      "id": "T1",
+      "name": "Setun (the balanced-ternary computer)",
+      "year": 1958,
+      "spec_year": 1958,
+      "verified_year": 1958,
+      "verification_status": "VERIFIED_BY_SOURCE",
+      "note": "Anachronism control: developed in 1958 at Moscow State University under Sergei Sobolev and Nikolay Brusentsov.",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Setun",
+        "domain": "wikipedia.org",
+        "retrieved": "2026-12-13",
+        "snapshot_file": "facts/snapshots/wiki_setun.txt",
+        "locator": "lead section and History",
+        "snapshot_sha256": "70e37707de2c10f975d7a1b388b29d2a12d39babea7d85cab087ab112b8a8cee"
+      }
+    },
+    {
+      "id": "T2",
+      "name": "the slide rule",
+      "year": 1622,
+      "spec_year": 1622,
+      "verified_year": 1622,
+      "verification_status": "VERIFIED_BY_SOURCE",
+      "note": "Anachronism control: c. 1622, William Oughtred combined two handheld Gunter rules.",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Slide_rule",
+        "domain": "wikipedia.org",
+        "retrieved": "2026-12-13",
+        "snapshot_file": "facts/snapshots/wiki_slide_rule.txt",
+        "locator": "section 'History'",
+        "snapshot_sha256": "299c7b2eb255df52ade8a81ead5413f6c4d48a9ec3dbd899ce90b5163b912fdc"
+      }
+    }
+  ]
+}

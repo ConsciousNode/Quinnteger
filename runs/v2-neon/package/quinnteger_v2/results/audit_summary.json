@@ -1,0 +1,287 @@
+{
+  "version": "2.0.0",
+  "timestamp_utc": "2026-12-14T00:53:35+00:00",
+  "fact_collection_date": "2026-12-13",
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "machine": "x86_64"
+  },
+  "code_sha256": "dde9efecbc2d46d75927e765664b18a0f2e6b28a284102240e26ecedd8234546",
+  "input_hashes": {
+    "facts/facts.jsonl": "39d9c633e7a82491ed412da3c8cad7a4bfe826b18439b56ab3d39827af7dc6e6",
+    "facts/anchors.json": "57fb5bae6e54822c799585d371626affac84842c90837835b4b1b650153374c2",
+    "config/targets.json": "c5fd7333ea061397aad2e5fc18551f10ffab7327a04d588b52945c149569196b",
+    "config/categories.json": "5dec219647e567a19f99fb39ad946cedd0b3fe72cf83d4095f38fac66027b790",
+    "config/grid.json": "724c6df3ea30aa4e9b5af2d19205a9c8b8e03ef8b08c0da517ba596da4019685",
+    "config/selection.json": "b484ee11b98aa4ba917aff05206c332ac7b3b1ae68f706286ace8aa89d21f47d",
+    "config/resample_seed.json": "56aa0592040fecf329c98ea6a9af044e4a32cc520702c3934c64f4b1c1cd74ba",
+    "config/rater_seed.json": "e687ad9fb7fc4d7db0f9e5b6f14361611729ef4399ef22d62f5962bcfb26c378",
+    "config/mask.json": "23a762a47b61b4b1f6430ab8f111b2407e7d262a69d303bdf1be41c52d34cb13"
+  },
+  "selection": {
+    "cell": "I1.W2.C1.A3",
+    "rule_name": "argmax_margin_over_best_control",
+    "rule_description": "In arm U at T0, choose the cell maximizing Q*(Quinn) - max(Q*(controls)); break ties by larger Q*(Quinn), then lowest cell id.",
+    "Q_star_case": "107296146809775034450064591626475971153169007949694360217752319295488000000000000000000",
+    "margin": "107261932477246407206936382254146099988898227016036932169213495214080000000000000000000",
+    "shared_by_subjects": 1,
+    "subject_fact_counts": {
+      "Quinn": 125,
+      "Vulcano": 119,
+      "Gatto": 108,
+      "Murray": 121
+    }
+  },
+  "brief_checks": {
+    "link_count": 125,
+    "recomputed_matches_printed": true,
+    "recomputed_matches_forge": true,
+    "grammar_violations": []
+  },
+  "m18_arm_u": {
+    "target": "T0",
+    "case_subject": "Quinn",
+    "total_cells_t0_case": 192,
+    "nonzero_cells_t0_case": 192,
+    "min_nonzero_Q_star": "1920",
+    "max_nonzero_Q_star": "107296146809775034450064591626475971153169007949694360217752319295488000000000000000000",
+    "log10_max_over_min": 82.747283,
+    "zero_y_cells_t0_case": 0,
+    "empty_cells_t0_case": 0,
+    "zero_y_cells_all_2304": 0,
+    "empty_cells_all_2304": 0
+  },
+  "m18_arm_e": {
+    "target": "T0",
+    "case_subject": "Quinn",
+    "total_cells_t0_case": 192,
+    "nonzero_cells_t0_case": 192,
+    "min_nonzero_Q_star": "1920",
+    "max_nonzero_Q_star": "6525169425817617317652411313029120000000000",
+    "log10_max_over_min": 39.531291,
+    "zero_y_cells_t0_case": 0,
+    "empty_cells_t0_case": 0,
+    "zero_y_cells_all_2304": 0,
+    "empty_cells_all_2304": 0
+  },
+  "m19_arm_u": {
+    "n_cells": 192,
+    "p_strictly_first": {
+      "Quinn": 0.619792,
+      "Vulcano": 0.09375,
+      "Gatto": 0.0,
+      "Murray": 0.098958
+    },
+    "strictly_first_counts": {
+      "Quinn": 119,
+      "Vulcano": 18,
+      "Gatto": 0,
+      "Murray": 19
+    },
+    "p_weakly_first": {
+      "Quinn": 0.807292,
+      "Vulcano": 0.28125,
+      "Gatto": 0.171875,
+      "Murray": 0.286458
+    },
+    "weakly_first_counts": {
+      "Quinn": 155,
+      "Vulcano": 54,
+      "Gatto": 33,
+      "Murray": 55
+    },
+    "tie_share_all_four": 0.171875,
+    "tie_count_all_four": 33,
+    "permutations": {
+      "count": 24,
+      "observed_p_quinn_strict": 0.619792,
+      "rank_strict_of_24": 6,
+      "p_value_strict": 0.25,
+      "observed_p_quinn_weak": 0.807292,
+      "rank_weak_of_24": 6,
+      "p_value_weak": 0.25,
+      "min_possible_p_note": "24 permutations can't give p below 0.042",
+      "distribution_strict": [
+        0.619792,
+        0.619792,
+        0.619792,
+        0.619792,
+        0.619792,
+        0.619792,
+        0.09375,
+        0.09375,
+        0.09375,
+        0.09375,
+        0.09375,
+        0.09375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.098958,
+        0.098958,
+        0.098958,
+        0.098958,
+        0.098958,
+        0.098958
+      ]
+    }
+  },
+  "m19_arm_e": {
+    "n_cells": 192,
+    "p_strictly_first": {
+      "Quinn": 0.0,
+      "Vulcano": 0.0,
+      "Gatto": 0.0,
+      "Murray": 0.25
+    },
+    "strictly_first_counts": {
+      "Quinn": 0,
+      "Vulcano": 0,
+      "Gatto": 0,
+      "Murray": 48
+    },
+    "p_weakly_first": {
+      "Quinn": 0.609375,
+      "Vulcano": 0.75,
+      "Gatto": 0.75,
+      "Murray": 1.0
+    },
+    "weakly_first_counts": {
+      "Quinn": 117,
+      "Vulcano": 144,
+      "Gatto": 144,
+      "Murray": 192
+    },
+    "tie_share_all_four": 0.609375,
+    "tie_count_all_four": 117,
+    "permutations": {
+      "count": 24,
+      "observed_p_quinn_strict": 0.0,
+      "rank_strict_of_24": 24,
+      "p_value_strict": 1.0,
+      "observed_p_quinn_weak": 0.609375,
+      "rank_weak_of_24": 24,
+      "p_value_weak": 1.0,
+      "min_possible_p_note": "24 permutations can't give p below 0.042",
+      "distribution_strict": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "m19b_resampling": {
+    "seed": 20261213,
+    "time_budget_seconds": 120.0,
+    "elapsed_seconds": 0.97,
+    "arm_u_keep_prob": 0.8,
+    "arm_e_k_cap": {
+      "c1": 6,
+      "c2": 10,
+      "c3": 8,
+      "c4": 8,
+      "c5": 8,
+      "c6": 8,
+      "c7": 6,
+      "c8": 6
+    },
+    "arm_u": {
+      "status": "COMPLETE",
+      "completed_draws": 1000,
+      "target_draws": 1000,
+      "mean_p_quinn_strict": 0.360734,
+      "median_p_quinn_strict": 0.375,
+      "min_p_quinn_strict": 0.0,
+      "max_p_quinn_strict": 0.770833,
+      "p05_p_quinn_strict": 0.0,
+      "p95_p_quinn_strict": 0.75,
+      "unique_values": 132,
+      "selected_cell_still_chosen_count": 644,
+      "selected_cell_still_chosen_share": 0.644
+    },
+    "arm_e": {
+      "status": "COMPLETE",
+      "completed_draws": 1000,
+      "target_draws": 1000,
+      "mean_p_quinn_strict": 0.033,
+      "median_p_quinn_strict": 0.0,
+      "min_p_quinn_strict": 0.0,
+      "max_p_quinn_strict": 0.229167,
+      "p05_p_quinn_strict": 0.0,
+      "p95_p_quinn_strict": 0.1875,
+      "unique_values": 27,
+      "selected_cell_still_chosen_count": 669,
+      "selected_cell_still_chosen_share": 0.669
+    }
+  },
+  "m20_selection_percentile": {
+    "selected_cell": "I1.W2.C1.A3",
+    "selected_Q_star": "107296146809775034450064591626475971153169007949694360217752319295488000000000000000000",
+    "Q_star_percentile_at_or_above": 100.0,
+    "Q_star_percentile_strictly_above": 99.4792,
+    "Q_star_tied_cells": 1,
+    "selected_margin": "107261932477246407206936382254146099988898227016036932169213495214080000000000000000000",
+    "margin_percentile_at_or_above": 100.0,
+    "margin_percentile_strictly_above": 99.4792,
+    "margin_tied_cells": 1,
+    "other_191_margins_median": "29520",
+    "other_191_margins_min": "-1426786317598604369749069529088000000000000",
+    "other_191_margins_max": "60065997900607415491021809874875218570497591510307533453788780838256640000000000000000",
+    "cells_with_positive_margin": 119,
+    "cells_with_zero_margin": 36,
+    "cells_with_negative_margin": 37
+  },
+  "m21_demonstration": {
+    "label": "[DEMONSTRATION: follows from the formula by construction]",
+    "n_cells": 192,
+    "t1_ge_t0_count": 144,
+    "t1_ge_t0_share": 0.75,
+    "t2_ge_t0_count": 192,
+    "t2_ge_t0_share": 1.0,
+    "t1_over_t0_min": 0.36,
+    "t1_over_t0_max": 3.533333,
+    "t2_over_t0_min": 7.08,
+    "t2_over_t0_max": 25.933333
+  },
+  "m21_per_cell_count": 192,
+  "m22_persuasion": {
+    "status": "NOT YET RATED",
+    "packet_size": 8,
+    "seed": 20261213,
+    "masked_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08"
+    ]
+  }
+}
