@@ -6,7 +6,7 @@ Frozen by Ed Interim (head auditor) on Kham's go-ahead, before any v2 delivery e
 | `spec/SPEC-QUINNTEGER-v2.md` | `b09cd004b6d56068c53b384446f254ab396b5853744d79302c23f85077750ea9` |
 | `prereg/PREREG-QUINNTEGER-v2.md` | `6870eec46662a7702ef4182349d671f1d2eb99deb16bc5e813ef1f5d2e519209` |
 
-Commit holding both files as frozen: `a336521e6a1a01719f8132d1e4d677a74bf9018f`. This note is committed right after it and tagged `v2-freeze`.
+Commit holding both files as frozen: `a336521e6a1a01719f8132d1e4d677a74bf9018f`. This note is committed right after it. (A `v2-freeze` git tag couldn't be pushed from this session, so the commit hash above is the freeze marker.)
 
 Template: `clean-room/TEMPLATE.md` v2, commit 6c05623, SHA-256 `adea14ef…09ef`.
 
