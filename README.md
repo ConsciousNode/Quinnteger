@@ -17,7 +17,7 @@ It has nothing to do with the maths of [Murranary](https://github.com/ConsciousN
 
 ## Notes
 - Facts only, no quotations, nothing about family, relationships, health, money, addresses or legal matters, nothing disparaging.
-- Nothing here is to be sent or posted to any subject of the show or their representatives. That is the PI's decision.
+- Kham intends to share the finished repos with the Tenderloins' PR team, and the contents are written with that in mind: facts only, kind, nothing disparaging.
 
 History before this repo lives in [The Office](https://github.com/ConsciousNode/The-Office) under `dev/quinnteger/` and `dev/2026-12-12_ed_q-integer-*` (an earlier, misread study using Murranary maths, kept as a labelled miss).
 
